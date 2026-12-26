@@ -1,0 +1,9 @@
+# Only focal/, configs/, data/workload/ and deploy/ go into the image.
+*
+!focal/
+!configs/
+!data/workload/
+!deploy/requirements-dashboard.txt
+**/__pycache__
+**/*.pyc
+.env

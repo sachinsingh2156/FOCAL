@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>FOCAL · Staff alerts</title>
+<link rel="stylesheet" href="/app.css">
+<style>
+  html,body{height:auto;min-height:100%}
+  .wrap{max-width:760px;margin:0 auto;padding:18px 16px 60px}
+  .bar{display:flex;align-items:center;gap:12px;margin-bottom:14px} .bar .sp{flex:1}
+  .bar b{display:block;line-height:1.25} .bar small{color:var(--muted)}
+  .box{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:14px 16px;margin:12px 0}
+  .box.open{border-color:var(--bad)}
+  .meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--muted)}
+  .state{font-weight:600;color:var(--bad)} .handled .state{color:var(--ok)}
+  .msg{white-space:pre-wrap;overflow-wrap:anywhere;font-size:16px;margin:8px 0 12px}
+  .kvs{font-size:14px;margin:6px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+  label{display:block;font-size:13.5px;font-weight:600;margin:10px 0 4px}
+  textarea,input[type=password]{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:9px;padding:9px 11px}
+  .btn{border:1px solid var(--line);background:var(--panel);border-radius:9px;padding:8px 14px;font-weight:500}
+  .btn.main{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)} .btn:disabled{opacity:.5}
+  .err{color:var(--bad);font-size:13.5px;min-height:1.5em;margin:6px 0 0}
+  .login{max-width:380px;margin:12vh auto 0} .inline{display:inline-flex;gap:6px;align-items:center;font-weight:400;margin:0}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <form id="login" class="box login" hidden>
+    <div class="bar"><div class="logo">F</div><div><b>FOCAL</b><small>Staff alerts</small></div></div>
+    <label for="pw">Staff password</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <p class="err" id="loginErr" role="alert"></p>
+    <button class="btn main" type="submit">Sign in</button>
+  </form>
+  <div id="app" hidden>
+    <div class="bar"><div class="logo">F</div><div><b>Staff alerts</b><small id="checked"></small></div><span class="sp"></span>
+      <label class="inline"><input type="checkbox" id="all"> Show handled</label>
+      <button class="btn" id="out">Sign out</button></div>
+    <div class="notice">Messages that show distress are listed here. No model answers them: the student sees a supportive reply that says staff were alerted. Your reply appears in the student's chat, but you may not see what they write back, so say where and when they can speak to you.</div>
+    <div class="notice bad" id="lost" role="alert" hidden>The connection to the server is lost, so new alerts are not shown. Trying again.</div>
+    <div id="list" aria-live="polite"></div>
+  </div>
+</div>
+<div id="toast" class="toast"></div>
+<script src="/staff.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Python 3.13. Versions used for the recorded results.
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+sympy==1.14.0
+simpy==4.1.2
+PyYAML==6.0.4
+httpx==0.29.0
+openpyxl==3.1.5
+google-genai==3.6.1
+pytest==9.2.0

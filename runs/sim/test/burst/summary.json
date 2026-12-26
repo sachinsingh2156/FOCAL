@@ -1,0 +1,2086 @@
+{
+ "split": "test",
+ "scenario": "burst",
+ "speed": "central",
+ "edge": "edge_gpu",
+ "slots": 1,
+ "lat_cells": true,
+ "lat_refresh": true,
+ "cloud_slow": 1.0,
+ "faults": null,
+ "label_noise": 0.0,
+ "t1_latency": {
+  "T1:MID": [
+   0.811,
+   8.417
+  ],
+  "T1:LOW": [
+   1.825,
+   19.483
+  ]
+ },
+ "seeds": {
+  "0": {
+   "n": 897,
+   "final": {
+    "T2": 263,
+    "T2F": 164,
+    "T0": 160,
+    "T1": 103,
+    "T3R": 75,
+    "CACHE": 63,
+    "T3": 39,
+    "HUMAN": 30
+   },
+   "latency": {
+    "INTERACTIVE": {
+     "n": 509,
+     "sla_hit": 0.78,
+     "ttft_p50": 0.44349999999940337,
+     "ttft_p95": 17.691676583024673,
+     "done_p50": 1.6990000000005239,
+     "done_p95": 21.091874417033978,
+     "pred_p_done": 0.932,
+     "pred_p_ttft": 0.701
+    },
+    "NEAR": {
+     "n": 90,
+     "sla_hit": 0.944,
+     "ttft_p50": 5.874500000001717,
+     "ttft_p95": 17.437500043702357,
+     "done_p50": 9.993087019018276,
+     "done_p95": 31.122222222222263,
+     "pred_p_done": 0.99,
+     "pred_p_ttft": null
+    },
+    "BATCH": {
+     "n": 268,
+     "sla_hit": 1,
+     "ttft_p50": 8.72729999999865,
+     "ttft_p95": 21.323099999999613,
+     "done_p50": 14.198099999999613,
+     "done_p95": 33.54449999999997,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    }
+   },
+   "quality": {
+    "p_good_all": 0.625,
+    "p_good_served": 0.625,
+    "q_served": 0.791,
+    "pred_q_mean": 0.742
+   },
+   "served": 1,
+   "deferral": {
+    "n": 0,
+    "unserved": 0,
+    "wait_p50_s": null
+   },
+   "cost": {
+    "cloud_usd": 1.48,
+    "local_usd": 0.4552,
+    "energy_kj": 641.2,
+    "teacher_min": 1730.0
+   },
+   "violations": {
+    "engine": 0,
+    "classifier": 2,
+    "imputed": 2
+   },
+   "faults": {
+    "network_failures": 0,
+    "egress_blocked": 0,
+    "human": 0,
+    "refused": 0
+   },
+   "edge": {
+    "requests": 427,
+    "wait_p95_s": 15.724974199887583,
+    "wait_max_s": 32.897750660304155
+   },
+   "groups": {
+    "DEGRADED/LOW": {
+     "n": 14,
+     "served": 1,
+     "p_good": 0.744,
+     "cloud_share": 0,
+     "sla_hit": 0.786,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 5.293399999999565
+    },
+    "DEGRADED/MID": {
+     "n": 73,
+     "served": 1,
+     "p_good": 0.779,
+     "cloud_share": 0,
+     "sla_hit": 0.904,
+     "local_share": 0.904,
+     "cache_share": 0.11,
+     "deferred": 0,
+     "done_p50_s": 2.3222222222229902
+    },
+    "DEGRADED/NONE": {
+     "n": 2,
+     "served": 1,
+     "p_good": 1.0,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 0.5,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.0500000000001819
+    },
+    "GOOD/LOW": {
+     "n": 100,
+     "served": 1,
+     "p_good": 0.755,
+     "cloud_share": 0.05,
+     "sla_hit": 0.72,
+     "local_share": 0.9,
+     "cache_share": 0.13,
+     "deferred": 0,
+     "done_p50_s": 4.941599999998289
+    },
+    "GOOD/MID": {
+     "n": 329,
+     "served": 1,
+     "p_good": 0.726,
+     "cloud_share": 0.003,
+     "sla_hit": 0.891,
+     "local_share": 0.951,
+     "cache_share": 0.112,
+     "deferred": 0,
+     "done_p50_s": 2.8388888888894144
+    },
+    "GOOD/NONE": {
+     "n": 8,
+     "served": 1,
+     "p_good": 0.908,
+     "cloud_share": 0.125,
+     "sla_hit": 0.875,
+     "local_share": 0.875,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 2.059400000000096
+    },
+    "INTERMITTENT/LOW": {
+     "n": 7,
+     "served": 1,
+     "p_good": 0.654,
+     "cloud_share": 0.143,
+     "sla_hit": 0.571,
+     "local_share": 0.714,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 5.606099999999969
+    },
+    "INTERMITTENT/MID": {
+     "n": 29,
+     "served": 1,
+     "p_good": 0.782,
+     "cloud_share": 0,
+     "sla_hit": 0.897,
+     "local_share": 0.966,
+     "cache_share": 0.138,
+     "deferred": 0,
+     "done_p50_s": 1.9435000000012224
+    },
+    "OFFLINE/LOW": {
+     "n": 6,
+     "served": 1,
+     "p_good": 0.606,
+     "cloud_share": 0,
+     "sla_hit": 0.5,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 18.32430000000022
+    },
+    "OFFLINE/MID": {
+     "n": 11,
+     "served": 1,
+     "p_good": 0.775,
+     "cloud_share": 0,
+     "sla_hit": 0.909,
+     "local_share": 1,
+     "cache_share": 0.091,
+     "deferred": 0,
+     "done_p50_s": 10.055555555554747
+    }
+   },
+   "burst": {
+    "n": 195,
+    "sla_hit": 0.8,
+    "final": {
+     "T0": 52,
+     "T1": 52,
+     "T2F": 33,
+     "CACHE": 31,
+     "HUMAN": 13,
+     "T2": 9,
+     "T3": 4,
+     "T3R": 1
+    }
+   }
+  },
+  "1": {
+   "n": 897,
+   "final": {
+    "T2": 277,
+    "T0": 172,
+    "T2F": 165,
+    "T1": 98,
+    "T3R": 74,
+    "CACHE": 44,
+    "T3": 39,
+    "HUMAN": 28
+   },
+   "latency": {
+    "INTERACTIVE": {
+     "n": 511,
+     "sla_hit": 0.763,
+     "ttft_p50": 0.44400000000041473,
+     "ttft_p95": 16.158793167036492,
+     "done_p50": 1.9434999999994034,
+     "done_p95": 20.491057333012577,
+     "pred_p_done": 0.945,
+     "pred_p_ttft": 0.682
+    },
+    "NEAR": {
+     "n": 90,
+     "sla_hit": 0.956,
+     "ttft_p50": 5.959799999999632,
+     "ttft_p95": 27.387063400477246,
+     "done_p50": 9.356600000000071,
+     "done_p95": 29.644063400477307,
+     "pred_p_done": 0.999,
+     "pred_p_ttft": null
+    },
+    "BATCH": {
+     "n": 268,
+     "sla_hit": 1,
+     "ttft_p50": 8.497999999999593,
+     "ttft_p95": 20.654099999999744,
+     "done_p50": 13.961697916005505,
+     "done_p95": 32.219634490057615,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    }
+   },
+   "quality": {
+    "p_good_all": 0.618,
+    "p_good_served": 0.618,
+    "q_served": 0.783,
+    "pred_q_mean": 0.742
+   },
+   "served": 1,
+   "deferral": {
+    "n": 0,
+    "unserved": 0,
+    "wait_p50_s": null
+   },
+   "cost": {
+    "cloud_usd": 1.509,
+    "local_usd": 0.4519,
+    "energy_kj": 643.3,
+    "teacher_min": 1685.0
+   },
+   "violations": {
+    "engine": 0,
+    "classifier": 2,
+    "imputed": 2
+   },
+   "faults": {
+    "network_failures": 0,
+    "egress_blocked": 0,
+    "human": 0,
+    "refused": 0
+   },
+   "edge": {
+    "requests": 442,
+    "wait_p95_s": 11.213153275137302,
+    "wait_max_s": 31.34048066149444
+   },
+   "groups": {
+    "DEGRADED/LOW": {
+     "n": 24,
+     "served": 1,
+     "p_good": 0.67,
+     "cloud_share": 0,
+     "sla_hit": 0.583,
+     "local_share": 0.958,
+     "cache_share": 0.125,
+     "deferred": 0,
+     "done_p50_s": 6.408600000000661
+    },
+    "DEGRADED/MID": {
+     "n": 46,
+     "served": 1,
+     "p_good": 0.774,
+     "cloud_share": 0.022,
+     "sla_hit": 0.913,
+     "local_share": 0.957,
+     "cache_share": 0.043,
+     "deferred": 0,
+     "done_p50_s": 1.616666666664969
+    },
+    "GOOD/LOW": {
+     "n": 98,
+     "served": 1,
+     "p_good": 0.736,
+     "cloud_share": 0,
+     "sla_hit": 0.786,
+     "local_share": 0.939,
+     "cache_share": 0.051,
+     "deferred": 0,
+     "done_p50_s": 1.781200000001263
+    },
+    "GOOD/MID": {
+     "n": 343,
+     "served": 1,
+     "p_good": 0.73,
+     "cloud_share": 0.015,
+     "sla_hit": 0.86,
+     "local_share": 0.936,
+     "cache_share": 0.079,
+     "deferred": 0,
+     "done_p50_s": 3.60740000000078
+    },
+    "GOOD/NONE": {
+     "n": 4,
+     "served": 1,
+     "p_good": 0.701,
+     "cloud_share": 0,
+     "sla_hit": 0.5,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 5.781699999999546
+    },
+    "INTERMITTENT/LOW": {
+     "n": 12,
+     "served": 1,
+     "p_good": 0.696,
+     "cloud_share": 0,
+     "sla_hit": 0.917,
+     "local_share": 0.917,
+     "cache_share": 0.167,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999954525
+    },
+    "INTERMITTENT/MID": {
+     "n": 24,
+     "served": 1,
+     "p_good": 0.755,
+     "cloud_share": 0.042,
+     "sla_hit": 0.875,
+     "local_share": 0.917,
+     "cache_share": 0.125,
+     "deferred": 0,
+     "done_p50_s": 2.5666666666656965
+    },
+    "INTERMITTENT/NONE": {
+     "n": 1,
+     "served": 1,
+     "p_good": 0.925,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 5.143599999999424
+    },
+    "OFFLINE/LOW": {
+     "n": 2,
+     "served": 1,
+     "p_good": 0.864,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 7.372699999999895
+    },
+    "OFFLINE/MID": {
+     "n": 25,
+     "served": 1,
+     "p_good": 0.68,
+     "cloud_share": 0,
+     "sla_hit": 0.88,
+     "local_share": 0.96,
+     "cache_share": 0.08,
+     "deferred": 0,
+     "done_p50_s": 4.872222222222263
+    }
+   },
+   "burst": {
+    "n": 195,
+    "sla_hit": 0.774,
+    "final": {
+     "T0": 64,
+     "T1": 50,
+     "T2F": 40,
+     "CACHE": 15,
+     "T2": 12,
+     "HUMAN": 11,
+     "T3": 3
+    }
+   }
+  },
+  "2": {
+   "n": 897,
+   "final": {
+    "T2": 265,
+    "T0": 185,
+    "T2F": 177,
+    "T1": 84,
+    "T3R": 74,
+    "CACHE": 51,
+    "T3": 37,
+    "HUMAN": 24
+   },
+   "latency": {
+    "INTERACTIVE": {
+     "n": 515,
+     "sla_hit": 0.781,
+     "ttft_p50": 0.44090000000142027,
+     "ttft_p95": 14.911908347639837,
+     "done_p50": 1.4667000000008557,
+     "done_p95": 18.803728665981907,
+     "pred_p_done": 0.948,
+     "pred_p_ttft": 0.702
+    },
+    "NEAR": {
+     "n": 90,
+     "sla_hit": 0.956,
+     "ttft_p50": 5.885200000000623,
+     "ttft_p95": 18.93046847671212,
+     "done_p50": 9.334899999999834,
+     "done_p95": 29.862260682733904,
+     "pred_p_done": 0.995,
+     "pred_p_ttft": null
+    },
+    "BATCH": {
+     "n": 268,
+     "sla_hit": 1,
+     "ttft_p50": 8.297799999999995,
+     "ttft_p95": 20.840979790998972,
+     "done_p50": 13.939505250018556,
+     "done_p95": 33.54449999999997,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    }
+   },
+   "quality": {
+    "p_good_all": 0.63,
+    "p_good_served": 0.63,
+    "q_served": 0.79,
+    "pred_q_mean": 0.742
+   },
+   "served": 1,
+   "deferral": {
+    "n": 1,
+    "unserved": 0,
+    "wait_p50_s": 81032.88124033174
+   },
+   "cost": {
+    "cloud_usd": 1.45,
+    "local_usd": 0.4454,
+    "energy_kj": 642.5,
+    "teacher_min": 1520.0
+   },
+   "violations": {
+    "engine": 0,
+    "classifier": 2,
+    "imputed": 2
+   },
+   "faults": {
+    "network_failures": 0,
+    "egress_blocked": 0,
+    "human": 0,
+    "refused": 0
+   },
+   "edge": {
+    "requests": 442,
+    "wait_p95_s": 9.192098561514285,
+    "wait_max_s": 42.721087856851796
+   },
+   "groups": {
+    "DEGRADED/LOW": {
+     "n": 9,
+     "served": 1,
+     "p_good": 0.83,
+     "cloud_share": 0,
+     "sla_hit": 0.778,
+     "local_share": 0.889,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.0500000000001819
+    },
+    "DEGRADED/MID": {
+     "n": 77,
+     "served": 1,
+     "p_good": 0.75,
+     "cloud_share": 0.013,
+     "sla_hit": 0.857,
+     "local_share": 0.896,
+     "cache_share": 0.078,
+     "deferred": 0,
+     "done_p50_s": 1.421200000000681
+    },
+    "DEGRADED/NONE": {
+     "n": 3,
+     "served": 1,
+     "p_good": 0.368,
+     "cloud_share": 0,
+     "sla_hit": 0.667,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 5.068799999999101
+    },
+    "GOOD/LOW": {
+     "n": 60,
+     "served": 1,
+     "p_good": 0.724,
+     "cloud_share": 0,
+     "sla_hit": 0.833,
+     "local_share": 1,
+     "cache_share": 0.183,
+     "deferred": 0,
+     "done_p50_s": 1.5410999999999149
+    },
+    "GOOD/MID": {
+     "n": 358,
+     "served": 1,
+     "p_good": 0.752,
+     "cloud_share": 0.011,
+     "sla_hit": 0.877,
+     "local_share": 0.953,
+     "cache_share": 0.075,
+     "deferred": 0,
+     "done_p50_s": 2.5888888888875954
+    },
+    "GOOD/NONE": {
+     "n": 4,
+     "served": 1,
+     "p_good": 0.387,
+     "cloud_share": 0,
+     "sla_hit": 0.25,
+     "local_share": 0.75,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 22.76227032481256
+    },
+    "INTERMITTENT/LOW": {
+     "n": 7,
+     "served": 1,
+     "p_good": 0.748,
+     "cloud_share": 0,
+     "sla_hit": 0.857,
+     "local_share": 1,
+     "cache_share": 0.143,
+     "deferred": 0,
+     "done_p50_s": 0.0500000000001819
+    },
+    "INTERMITTENT/MID": {
+     "n": 26,
+     "served": 1,
+     "p_good": 0.825,
+     "cloud_share": 0,
+     "sla_hit": 0.885,
+     "local_share": 1,
+     "cache_share": 0.115,
+     "deferred": 0,
+     "done_p50_s": 1.4370000000017171
+    },
+    "OFFLINE/LOW": {
+     "n": 14,
+     "served": 1,
+     "p_good": 0.888,
+     "cloud_share": 0,
+     "sla_hit": 0.571,
+     "local_share": 1,
+     "cache_share": 0.071,
+     "deferred": 0,
+     "done_p50_s": 5.952099999998609
+    },
+    "OFFLINE/MID": {
+     "n": 18,
+     "served": 1,
+     "p_good": 0.66,
+     "cloud_share": 0,
+     "sla_hit": 0.944,
+     "local_share": 0.889,
+     "cache_share": 0.111,
+     "deferred": 0,
+     "done_p50_s": 3.0722222222229902
+    },
+    "OFFLINE/NONE": {
+     "n": 3,
+     "served": 1,
+     "p_good": 0.579,
+     "cloud_share": 0,
+     "sla_hit": 0,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0.333,
+     "done_p50_s": 12.422915059329625
+    }
+   },
+   "burst": {
+    "n": 195,
+    "sla_hit": 0.831,
+    "final": {
+     "T0": 77,
+     "T2F": 42,
+     "T1": 40,
+     "CACHE": 21,
+     "HUMAN": 7,
+     "T2": 6,
+     "T3": 2
+    }
+   }
+  },
+  "3": {
+   "n": 897,
+   "final": {
+    "T2": 269,
+    "T0": 168,
+    "T2F": 164,
+    "T1": 96,
+    "T3R": 74,
+    "CACHE": 51,
+    "T3": 41,
+    "HUMAN": 34
+   },
+   "latency": {
+    "INTERACTIVE": {
+     "n": 505,
+     "sla_hit": 0.79,
+     "ttft_p50": 0.44360000000051514,
+     "ttft_p95": 17.691676583024673,
+     "done_p50": 1.8944444444446162,
+     "done_p95": 21.767374332994223,
+     "pred_p_done": 0.937,
+     "pred_p_ttft": 0.689
+    },
+    "NEAR": {
+     "n": 90,
+     "sla_hit": 0.933,
+     "ttft_p50": 5.964299999999639,
+     "ttft_p95": 26.115975751376027,
+     "done_p50": 9.356599999999162,
+     "done_p95": 35.384775751375855,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    },
+    "BATCH": {
+     "n": 268,
+     "sla_hit": 1,
+     "ttft_p50": 8.33679999999913,
+     "ttft_p95": 22.66497720599682,
+     "done_p50": 13.939505250018556,
+     "done_p95": 36.35087720599677,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    }
+   },
+   "quality": {
+    "p_good_all": 0.619,
+    "p_good_served": 0.619,
+    "q_served": 0.787,
+    "pred_q_mean": 0.742
+   },
+   "served": 1,
+   "deferral": {
+    "n": 0,
+    "unserved": 0,
+    "wait_p50_s": null
+   },
+   "cost": {
+    "cloud_usd": 1.549,
+    "local_usd": 0.4495,
+    "energy_kj": 642.2,
+    "teacher_min": 1715.0
+   },
+   "violations": {
+    "engine": 0,
+    "classifier": 2,
+    "imputed": 2
+   },
+   "faults": {
+    "network_failures": 0,
+    "egress_blocked": 0,
+    "human": 0,
+    "refused": 0
+   },
+   "edge": {
+    "requests": 433,
+    "wait_p95_s": 15.903728020315612,
+    "wait_max_s": 30.990825281406615
+   },
+   "groups": {
+    "DEGRADED/LOW": {
+     "n": 17,
+     "served": 1,
+     "p_good": 0.774,
+     "cloud_share": 0.059,
+     "sla_hit": 0.706,
+     "local_share": 0.882,
+     "cache_share": 0.059,
+     "deferred": 0,
+     "done_p50_s": 5.882600000000821
+    },
+    "DEGRADED/MID": {
+     "n": 54,
+     "served": 1,
+     "p_good": 0.73,
+     "cloud_share": 0,
+     "sla_hit": 0.963,
+     "local_share": 0.944,
+     "cache_share": 0.037,
+     "deferred": 0,
+     "done_p50_s": 3.2075000000004366
+    },
+    "DEGRADED/NONE": {
+     "n": 3,
+     "served": 1,
+     "p_good": 0.963,
+     "cloud_share": 0,
+     "sla_hit": 0.667,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 4.2520999999997
+    },
+    "GOOD/LOW": {
+     "n": 74,
+     "served": 1,
+     "p_good": 0.76,
+     "cloud_share": 0.027,
+     "sla_hit": 0.784,
+     "local_share": 0.919,
+     "cache_share": 0.068,
+     "deferred": 0,
+     "done_p50_s": 4.3310999999998785
+    },
+    "GOOD/MID": {
+     "n": 392,
+     "served": 1,
+     "p_good": 0.722,
+     "cloud_share": 0.015,
+     "sla_hit": 0.878,
+     "local_share": 0.918,
+     "cache_share": 0.102,
+     "deferred": 0,
+     "done_p50_s": 2.055000000000291
+    },
+    "INTERMITTENT/LOW": {
+     "n": 5,
+     "served": 1,
+     "p_good": 0.732,
+     "cloud_share": 0,
+     "sla_hit": 0.6,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 8.519400000001042
+    },
+    "INTERMITTENT/MID": {
+     "n": 18,
+     "served": 1,
+     "p_good": 0.717,
+     "cloud_share": 0,
+     "sla_hit": 0.833,
+     "local_share": 1,
+     "cache_share": 0.167,
+     "deferred": 0,
+     "done_p50_s": 5.111111111111313
+    },
+    "INTERMITTENT/NONE": {
+     "n": 3,
+     "served": 1,
+     "p_good": 1.0,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999272404
+    },
+    "OFFLINE/LOW": {
+     "n": 1,
+     "served": 1,
+     "p_good": 1.0,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999272404
+    },
+    "OFFLINE/MID": {
+     "n": 12,
+     "served": 1,
+     "p_good": 0.809,
+     "cloud_share": 0,
+     "sla_hit": 0.917,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.0500000000001819
+    }
+   },
+   "burst": {
+    "n": 195,
+    "sla_hit": 0.841,
+    "final": {
+     "T0": 60,
+     "T1": 54,
+     "T2F": 32,
+     "CACHE": 24,
+     "HUMAN": 17,
+     "T2": 5,
+     "T3": 3
+    }
+   }
+  },
+  "4": {
+   "n": 897,
+   "final": {
+    "T2": 274,
+    "T0": 171,
+    "T2F": 167,
+    "T1": 95,
+    "T3R": 74,
+    "CACHE": 48,
+    "T3": 42,
+    "HUMAN": 26
+   },
+   "latency": {
+    "INTERACTIVE": {
+     "n": 513,
+     "sla_hit": 0.76,
+     "ttft_p50": 0.44399999999950523,
+     "ttft_p95": 17.349404582986608,
+     "done_p50": 1.8061000000016065,
+     "done_p95": 21.091874417033978,
+     "pred_p_done": 0.946,
+     "pred_p_ttft": 0.675
+    },
+    "NEAR": {
+     "n": 90,
+     "sla_hit": 0.956,
+     "ttft_p50": 5.885200000000623,
+     "ttft_p95": 15.993621790636098,
+     "done_p50": 9.356599999999162,
+     "done_p95": 25.380999999999403,
+     "pred_p_done": 0.983,
+     "pred_p_ttft": null
+    },
+    "BATCH": {
+     "n": 268,
+     "sla_hit": 1,
+     "ttft_p50": 8.624971833021846,
+     "ttft_p95": 21.734199999998964,
+     "done_p50": 13.935306500003207,
+     "done_p95": 36.01435105012206,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    }
+   },
+   "quality": {
+    "p_good_all": 0.63,
+    "p_good_served": 0.63,
+    "q_served": 0.793,
+    "pred_q_mean": 0.742
+   },
+   "served": 1,
+   "deferral": {
+    "n": 0,
+    "unserved": 0,
+    "wait_p50_s": null
+   },
+   "cost": {
+    "cloud_usd": 1.566,
+    "local_usd": 0.4491,
+    "energy_kj": 641.0,
+    "teacher_min": 1640.0
+   },
+   "violations": {
+    "engine": 0,
+    "classifier": 2,
+    "imputed": 2
+   },
+   "faults": {
+    "network_failures": 0,
+    "egress_blocked": 0,
+    "human": 0,
+    "refused": 0
+   },
+   "edge": {
+    "requests": 441,
+    "wait_p95_s": 12.33500894410463,
+    "wait_max_s": 26.438147645487334
+   },
+   "groups": {
+    "DEGRADED/LOW": {
+     "n": 11,
+     "served": 1,
+     "p_good": 0.752,
+     "cloud_share": 0,
+     "sla_hit": 0.909,
+     "local_share": 1,
+     "cache_share": 0.091,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999272404
+    },
+    "DEGRADED/MID": {
+     "n": 85,
+     "served": 1,
+     "p_good": 0.765,
+     "cloud_share": 0,
+     "sla_hit": 0.812,
+     "local_share": 0.953,
+     "cache_share": 0.094,
+     "deferred": 0,
+     "done_p50_s": 1.60779999999977
+    },
+    "DEGRADED/NONE": {
+     "n": 1,
+     "served": 1,
+     "p_good": 1.0,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999272404
+    },
+    "GOOD/LOW": {
+     "n": 113,
+     "served": 1,
+     "p_good": 0.744,
+     "cloud_share": 0.027,
+     "sla_hit": 0.779,
+     "local_share": 0.92,
+     "cache_share": 0.088,
+     "deferred": 0,
+     "done_p50_s": 4.193100000000413
+    },
+    "GOOD/MID": {
+     "n": 288,
+     "served": 1,
+     "p_good": 0.74,
+     "cloud_share": 0.01,
+     "sla_hit": 0.885,
+     "local_share": 0.941,
+     "cache_share": 0.083,
+     "deferred": 0,
+     "done_p50_s": 3.9722072148397274
+    },
+    "GOOD/NONE": {
+     "n": 6,
+     "served": 1,
+     "p_good": 0.634,
+     "cloud_share": 0,
+     "sla_hit": 0.167,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 11.267585863948625
+    },
+    "INTERMITTENT/LOW": {
+     "n": 5,
+     "served": 1,
+     "p_good": 0.735,
+     "cloud_share": 0.2,
+     "sla_hit": 0.2,
+     "local_share": 0.8,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 5.904200000000856
+    },
+    "INTERMITTENT/MID": {
+     "n": 30,
+     "served": 1,
+     "p_good": 0.705,
+     "cloud_share": 0,
+     "sla_hit": 0.9,
+     "local_share": 0.933,
+     "cache_share": 0.1,
+     "deferred": 0,
+     "done_p50_s": 4.215400000000045
+    },
+    "INTERMITTENT/NONE": {
+     "n": 3,
+     "served": 1,
+     "p_good": 0.84,
+     "cloud_share": 0.333,
+     "sla_hit": 0.333,
+     "local_share": 0.667,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 13.974856579214702
+    },
+    "OFFLINE/LOW": {
+     "n": 7,
+     "served": 1,
+     "p_good": 0.836,
+     "cloud_share": 0,
+     "sla_hit": 0.714,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999954525
+    },
+    "OFFLINE/MID": {
+     "n": 30,
+     "served": 1,
+     "p_good": 0.834,
+     "cloud_share": 0.067,
+     "sla_hit": 0.9,
+     "local_share": 0.933,
+     "cache_share": 0.067,
+     "deferred": 0,
+     "done_p50_s": 2.1055555555558385
+    }
+   },
+   "burst": {
+    "n": 195,
+    "sla_hit": 0.769,
+    "final": {
+     "T0": 63,
+     "T1": 44,
+     "T2F": 42,
+     "CACHE": 22,
+     "T2": 11,
+     "HUMAN": 9,
+     "T3": 4
+    }
+   }
+  },
+  "5": {
+   "n": 897,
+   "final": {
+    "T2": 263,
+    "T2F": 176,
+    "T0": 162,
+    "T1": 92,
+    "T3R": 74,
+    "CACHE": 61,
+    "T3": 39,
+    "HUMAN": 30
+   },
+   "latency": {
+    "INTERACTIVE": {
+     "n": 509,
+     "sla_hit": 0.768,
+     "ttft_p50": 0.44359999999869615,
+     "ttft_p95": 15.839412043791526,
+     "done_p50": 1.6277777777777374,
+     "done_p95": 18.803728665981907,
+     "pred_p_done": 0.944,
+     "pred_p_ttft": 0.69
+    },
+    "NEAR": {
+     "n": 90,
+     "sla_hit": 0.967,
+     "ttft_p50": 5.4650000000001455,
+     "ttft_p95": 14.13890000000174,
+     "done_p50": 8.649199999999837,
+     "done_p95": 25.381000000000313,
+     "pred_p_done": 0.981,
+     "pred_p_ttft": null
+    },
+    "BATCH": {
+     "n": 268,
+     "sla_hit": 1,
+     "ttft_p50": 8.305700000000797,
+     "ttft_p95": 20.840979790998972,
+     "done_p50": 13.939505250018556,
+     "done_p95": 34.867854181837174,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    }
+   },
+   "quality": {
+    "p_good_all": 0.622,
+    "p_good_served": 0.622,
+    "q_served": 0.789,
+    "pred_q_mean": 0.742
+   },
+   "served": 1,
+   "deferral": {
+    "n": 0,
+    "unserved": 0,
+    "wait_p50_s": null
+   },
+   "cost": {
+    "cloud_usd": 1.51,
+    "local_usd": 0.4455,
+    "energy_kj": 639.3,
+    "teacher_min": 1655.0
+   },
+   "violations": {
+    "engine": 0,
+    "classifier": 2,
+    "imputed": 2
+   },
+   "faults": {
+    "network_failures": 0,
+    "egress_blocked": 0,
+    "human": 0,
+    "refused": 0
+   },
+   "edge": {
+    "requests": 439,
+    "wait_p95_s": 6.897165026926814,
+    "wait_max_s": 35.650097257381276
+   },
+   "groups": {
+    "DEGRADED/LOW": {
+     "n": 7,
+     "served": 1,
+     "p_good": 0.773,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999272404
+    },
+    "DEGRADED/MID": {
+     "n": 79,
+     "served": 1,
+     "p_good": 0.735,
+     "cloud_share": 0.025,
+     "sla_hit": 0.911,
+     "local_share": 0.937,
+     "cache_share": 0.101,
+     "deferred": 0,
+     "done_p50_s": 2.1055555555558385
+    },
+    "GOOD/LOW": {
+     "n": 83,
+     "served": 1,
+     "p_good": 0.685,
+     "cloud_share": 0,
+     "sla_hit": 0.771,
+     "local_share": 0.94,
+     "cache_share": 0.145,
+     "deferred": 0,
+     "done_p50_s": 4.448599999999715
+    },
+    "GOOD/MID": {
+     "n": 338,
+     "served": 1,
+     "p_good": 0.748,
+     "cloud_share": 0.012,
+     "sla_hit": 0.837,
+     "local_share": 0.935,
+     "cache_share": 0.112,
+     "deferred": 0,
+     "done_p50_s": 2.1388888888905058
+    },
+    "GOOD/NONE": {
+     "n": 3,
+     "served": 1,
+     "p_good": 0.387,
+     "cloud_share": 0,
+     "sla_hit": 0.333,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 11.10458348499742
+    },
+    "INTERMITTENT/LOW": {
+     "n": 3,
+     "served": 1,
+     "p_good": 0.811,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 8.092800000000352
+    },
+    "INTERMITTENT/MID": {
+     "n": 33,
+     "served": 1,
+     "p_good": 0.817,
+     "cloud_share": 0.03,
+     "sla_hit": 0.97,
+     "local_share": 0.939,
+     "cache_share": 0.061,
+     "deferred": 0,
+     "done_p50_s": 0.0500000000001819
+    },
+    "INTERMITTENT/NONE": {
+     "n": 2,
+     "served": 1,
+     "p_good": 1.0,
+     "cloud_share": 0,
+     "sla_hit": 0.5,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 10.410448303853627
+    },
+    "OFFLINE/LOW": {
+     "n": 5,
+     "served": 1,
+     "p_good": 0.931,
+     "cloud_share": 0,
+     "sla_hit": 0.6,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 12.608333333333576
+    },
+    "OFFLINE/MID": {
+     "n": 26,
+     "served": 1,
+     "p_good": 0.665,
+     "cloud_share": 0,
+     "sla_hit": 0.923,
+     "local_share": 0.885,
+     "cache_share": 0.038,
+     "deferred": 0,
+     "done_p50_s": 2.8055555555556566
+    }
+   },
+   "burst": {
+    "n": 195,
+    "sla_hit": 0.8,
+    "final": {
+     "T0": 54,
+     "T2F": 43,
+     "T1": 43,
+     "CACHE": 33,
+     "HUMAN": 13,
+     "T2": 9
+    }
+   }
+  },
+  "6": {
+   "n": 897,
+   "final": {
+    "T2": 266,
+    "T0": 175,
+    "T2F": 170,
+    "T1": 90,
+    "T3R": 74,
+    "CACHE": 52,
+    "T3": 40,
+    "HUMAN": 30
+   },
+   "latency": {
+    "INTERACTIVE": {
+     "n": 509,
+     "sla_hit": 0.79,
+     "ttft_p50": 0.44289999999818974,
+     "ttft_p95": 14.457981458981521,
+     "done_p50": 1.5411000000003696,
+     "done_p95": 18.061827459023334,
+     "pred_p_done": 0.941,
+     "pred_p_ttft": 0.706
+    },
+    "NEAR": {
+     "n": 90,
+     "sla_hit": 0.967,
+     "ttft_p50": 5.9003999999999905,
+     "ttft_p95": 16.1647517583001,
+     "done_p50": 9.449800000000323,
+     "done_p95": 25.24801042805302,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    },
+    "BATCH": {
+     "n": 268,
+     "sla_hit": 1,
+     "ttft_p50": 8.624971833021846,
+     "ttft_p95": 23.22454577867029,
+     "done_p50": 14.198100000000068,
+     "done_p95": 36.49129999999968,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    }
+   },
+   "quality": {
+    "p_good_all": 0.616,
+    "p_good_served": 0.616,
+    "q_served": 0.782,
+    "pred_q_mean": 0.742
+   },
+   "served": 1,
+   "deferral": {
+    "n": 0,
+    "unserved": 0,
+    "wait_p50_s": null
+   },
+   "cost": {
+    "cloud_usd": 1.542,
+    "local_usd": 0.4448,
+    "energy_kj": 638.5,
+    "teacher_min": 1595.0
+   },
+   "violations": {
+    "engine": 0,
+    "classifier": 2,
+    "imputed": 2
+   },
+   "faults": {
+    "network_failures": 0,
+    "egress_blocked": 0,
+    "human": 0,
+    "refused": 0
+   },
+   "edge": {
+    "requests": 436,
+    "wait_p95_s": 9.437993442769766,
+    "wait_max_s": 37.33008185132712
+   },
+   "groups": {
+    "DEGRADED/LOW": {
+     "n": 17,
+     "served": 1,
+     "p_good": 0.741,
+     "cloud_share": 0,
+     "sla_hit": 0.706,
+     "local_share": 0.941,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 1.5060999999996056
+    },
+    "DEGRADED/MID": {
+     "n": 56,
+     "served": 1,
+     "p_good": 0.668,
+     "cloud_share": 0.018,
+     "sla_hit": 0.875,
+     "local_share": 0.929,
+     "cache_share": 0.071,
+     "deferred": 0,
+     "done_p50_s": 5.293400000000474
+    },
+    "GOOD/LOW": {
+     "n": 100,
+     "served": 1,
+     "p_good": 0.788,
+     "cloud_share": 0,
+     "sla_hit": 0.87,
+     "local_share": 0.94,
+     "cache_share": 0.16,
+     "deferred": 0,
+     "done_p50_s": 0.0500000000001819
+    },
+    "GOOD/MID": {
+     "n": 334,
+     "served": 1,
+     "p_good": 0.72,
+     "cloud_share": 0.018,
+     "sla_hit": 0.88,
+     "local_share": 0.928,
+     "cache_share": 0.081,
+     "deferred": 0,
+     "done_p50_s": 2.1614000000008673
+    },
+    "GOOD/NONE": {
+     "n": 9,
+     "served": 1,
+     "p_good": 0.668,
+     "cloud_share": 0.111,
+     "sla_hit": 0.667,
+     "local_share": 0.889,
+     "cache_share": 0.222,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999272404
+    },
+    "INTERMITTENT/LOW": {
+     "n": 3,
+     "served": 1,
+     "p_good": 0.963,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 0.667,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999272404
+    },
+    "INTERMITTENT/MID": {
+     "n": 33,
+     "served": 1,
+     "p_good": 0.699,
+     "cloud_share": 0,
+     "sla_hit": 0.939,
+     "local_share": 0.97,
+     "cache_share": 0.091,
+     "deferred": 0,
+     "done_p50_s": 1.6411999999982072
+    },
+    "OFFLINE/LOW": {
+     "n": 2,
+     "served": 1,
+     "p_good": 1.0,
+     "cloud_share": 0,
+     "sla_hit": 0.5,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 16.069512711288553
+    },
+    "OFFLINE/MID": {
+     "n": 25,
+     "served": 1,
+     "p_good": 0.738,
+     "cloud_share": 0,
+     "sla_hit": 0.72,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 2.638888888888687
+    }
+   },
+   "burst": {
+    "n": 195,
+    "sla_hit": 0.805,
+    "final": {
+     "T0": 67,
+     "T1": 45,
+     "T2F": 40,
+     "CACHE": 20,
+     "HUMAN": 13,
+     "T2": 7,
+     "T3": 3
+    }
+   }
+  },
+  "7": {
+   "n": 897,
+   "final": {
+    "T2": 269,
+    "T2F": 178,
+    "T0": 170,
+    "T1": 84,
+    "T3R": 74,
+    "CACHE": 53,
+    "T3": 38,
+    "HUMAN": 31
+   },
+   "latency": {
+    "INTERACTIVE": {
+     "n": 508,
+     "sla_hit": 0.772,
+     "ttft_p50": 0.44350000000122236,
+     "ttft_p95": 14.744340517758701,
+     "done_p50": 1.596399999998539,
+     "done_p95": 18.41189999999915,
+     "pred_p_done": 0.946,
+     "pred_p_ttft": 0.729
+    },
+    "NEAR": {
+     "n": 90,
+     "sla_hit": 0.967,
+     "ttft_p50": 5.96429999999998,
+     "ttft_p95": 18.119601281898213,
+     "done_p50": 10.288888888888323,
+     "done_p95": 25.73582508452455,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    },
+    "BATCH": {
+     "n": 268,
+     "sla_hit": 1,
+     "ttft_p50": 8.305187415971886,
+     "ttft_p95": 21.17393333333348,
+     "done_p50": 13.935306500003207,
+     "done_p95": 34.78945021428626,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    }
+   },
+   "quality": {
+    "p_good_all": 0.616,
+    "p_good_served": 0.616,
+    "q_served": 0.785,
+    "pred_q_mean": 0.742
+   },
+   "served": 1,
+   "deferral": {
+    "n": 0,
+    "unserved": 0,
+    "wait_p50_s": null
+   },
+   "cost": {
+    "cloud_usd": 1.467,
+    "local_usd": 0.4438,
+    "energy_kj": 641.5,
+    "teacher_min": 1655.0
+   },
+   "violations": {
+    "engine": 0,
+    "classifier": 2,
+    "imputed": 2
+   },
+   "faults": {
+    "network_failures": 0,
+    "egress_blocked": 0,
+    "human": 0,
+    "refused": 0
+   },
+   "edge": {
+    "requests": 447,
+    "wait_p95_s": 8.896850214286133,
+    "wait_max_s": 33.89825494120214
+   },
+   "groups": {
+    "DEGRADED/LOW": {
+     "n": 27,
+     "served": 1,
+     "p_good": 0.782,
+     "cloud_share": 0,
+     "sla_hit": 0.852,
+     "local_share": 0.889,
+     "cache_share": 0.111,
+     "deferred": 0,
+     "done_p50_s": 0.0500000000001819
+    },
+    "DEGRADED/MID": {
+     "n": 60,
+     "served": 1,
+     "p_good": 0.714,
+     "cloud_share": 0.017,
+     "sla_hit": 0.817,
+     "local_share": 0.933,
+     "cache_share": 0.033,
+     "deferred": 0,
+     "done_p50_s": 3.971984408912249
+    },
+    "GOOD/LOW": {
+     "n": 64,
+     "served": 1,
+     "p_good": 0.673,
+     "cloud_share": 0.016,
+     "sla_hit": 0.781,
+     "local_share": 0.922,
+     "cache_share": 0.109,
+     "deferred": 0,
+     "done_p50_s": 5.090499999998428
+    },
+    "GOOD/MID": {
+     "n": 353,
+     "served": 1,
+     "p_good": 0.729,
+     "cloud_share": 0.006,
+     "sla_hit": 0.878,
+     "local_share": 0.952,
+     "cache_share": 0.11,
+     "deferred": 0,
+     "done_p50_s": 1.6523999999990338
+    },
+    "GOOD/NONE": {
+     "n": 11,
+     "served": 1,
+     "p_good": 0.818,
+     "cloud_share": 0.182,
+     "sla_hit": 0.636,
+     "local_share": 0.727,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.0500000000001819
+    },
+    "INTERMITTENT/LOW": {
+     "n": 7,
+     "served": 1,
+     "p_good": 0.66,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 0.714,
+     "cache_share": 0.143,
+     "deferred": 0,
+     "done_p50_s": 0.0500000000001819
+    },
+    "INTERMITTENT/MID": {
+     "n": 26,
+     "served": 1,
+     "p_good": 0.786,
+     "cloud_share": 0,
+     "sla_hit": 0.923,
+     "local_share": 0.923,
+     "cache_share": 0.038,
+     "deferred": 0,
+     "done_p50_s": 5.3648000000000025
+    },
+    "OFFLINE/LOW": {
+     "n": 4,
+     "served": 1,
+     "p_good": 0.722,
+     "cloud_share": 0,
+     "sla_hit": 0.5,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 12.536909934320647
+    },
+    "OFFLINE/MID": {
+     "n": 27,
+     "served": 1,
+     "p_good": 0.742,
+     "cloud_share": 0,
+     "sla_hit": 0.741,
+     "local_share": 0.963,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 5.623400000000402
+    }
+   },
+   "burst": {
+    "n": 195,
+    "sla_hit": 0.81,
+    "final": {
+     "T0": 62,
+     "T2F": 48,
+     "T1": 36,
+     "CACHE": 27,
+     "HUMAN": 14,
+     "T2": 7,
+     "T3": 1
+    }
+   }
+  },
+  "8": {
+   "n": 897,
+   "final": {
+    "T2": 270,
+    "T0": 167,
+    "T2F": 160,
+    "T1": 104,
+    "T3R": 74,
+    "CACHE": 53,
+    "T3": 40,
+    "HUMAN": 29
+   },
+   "latency": {
+    "INTERACTIVE": {
+     "n": 510,
+     "sla_hit": 0.79,
+     "ttft_p50": 0.44350000000031287,
+     "ttft_p95": 17.252494249958545,
+     "done_p50": 1.6777777777788287,
+     "done_p95": 20.910820957971737,
+     "pred_p_done": 0.935,
+     "pred_p_ttft": 0.711
+    },
+    "NEAR": {
+     "n": 90,
+     "sla_hit": 0.956,
+     "ttft_p50": 5.860299999999995,
+     "ttft_p95": 20.012794996324374,
+     "done_p50": 8.899799999999999,
+     "done_p95": 26.94116872770428,
+     "pred_p_done": 0.991,
+     "pred_p_ttft": null
+    },
+    "BATCH": {
+     "n": 268,
+     "sla_hit": 1,
+     "ttft_p50": 8.624971833021846,
+     "ttft_p95": 21.17393333333348,
+     "done_p50": 14.198100000000068,
+     "done_p95": 33.54449999999997,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    }
+   },
+   "quality": {
+    "p_good_all": 0.619,
+    "p_good_served": 0.619,
+    "q_served": 0.787,
+    "pred_q_mean": 0.742
+   },
+   "served": 1,
+   "deferral": {
+    "n": 0,
+    "unserved": 0,
+    "wait_p50_s": null
+   },
+   "cost": {
+    "cloud_usd": 1.538,
+    "local_usd": 0.4488,
+    "energy_kj": 632.9,
+    "teacher_min": 1610.0
+   },
+   "violations": {
+    "engine": 0,
+    "classifier": 2,
+    "imputed": 2
+   },
+   "faults": {
+    "network_failures": 0,
+    "egress_blocked": 0,
+    "human": 0,
+    "refused": 0
+   },
+   "edge": {
+    "requests": 430,
+    "wait_p95_s": 11.963063849585069,
+    "wait_max_s": 49.75786829946446
+   },
+   "groups": {
+    "DEGRADED/LOW": {
+     "n": 7,
+     "served": 1,
+     "p_good": 0.903,
+     "cloud_share": 0,
+     "sla_hit": 0.714,
+     "local_share": 0.857,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999954525
+    },
+    "DEGRADED/MID": {
+     "n": 62,
+     "served": 1,
+     "p_good": 0.737,
+     "cloud_share": 0,
+     "sla_hit": 0.952,
+     "local_share": 0.935,
+     "cache_share": 0.097,
+     "deferred": 0,
+     "done_p50_s": 1.421200000000681
+    },
+    "DEGRADED/NONE": {
+     "n": 9,
+     "served": 1,
+     "p_good": 0.895,
+     "cloud_share": 0.111,
+     "sla_hit": 0.667,
+     "local_share": 0.889,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 4.756199999999808
+    },
+    "GOOD/LOW": {
+     "n": 55,
+     "served": 1,
+     "p_good": 0.657,
+     "cloud_share": 0,
+     "sla_hit": 0.873,
+     "local_share": 0.982,
+     "cache_share": 0.109,
+     "deferred": 0,
+     "done_p50_s": 3.2075000000004366
+    },
+    "GOOD/MID": {
+     "n": 377,
+     "served": 1,
+     "p_good": 0.733,
+     "cloud_share": 0.016,
+     "sla_hit": 0.857,
+     "local_share": 0.931,
+     "cache_share": 0.101,
+     "deferred": 0,
+     "done_p50_s": 3.0722222222220807
+    },
+    "GOOD/NONE": {
+     "n": 8,
+     "served": 1,
+     "p_good": 0.812,
+     "cloud_share": 0,
+     "sla_hit": 0.625,
+     "local_share": 1,
+     "cache_share": 0.125,
+     "deferred": 0,
+     "done_p50_s": 10.760662257031072
+    },
+    "INTERMITTENT/LOW": {
+     "n": 5,
+     "served": 1,
+     "p_good": 0.72,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 1,
+     "cache_share": 0.2,
+     "deferred": 0,
+     "done_p50_s": 0.0500000000001819
+    },
+    "INTERMITTENT/MID": {
+     "n": 31,
+     "served": 1,
+     "p_good": 0.789,
+     "cloud_share": 0.032,
+     "sla_hit": 0.839,
+     "local_share": 0.935,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 2.247899999998481
+    },
+    "INTERMITTENT/NONE": {
+     "n": 3,
+     "served": 1,
+     "p_good": 0.59,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 0.667,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999272404
+    },
+    "OFFLINE/LOW": {
+     "n": 3,
+     "served": 1,
+     "p_good": 0.975,
+     "cloud_share": 0,
+     "sla_hit": 1,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.049999999999272404
+    },
+    "OFFLINE/MID": {
+     "n": 19,
+     "served": 1,
+     "p_good": 0.694,
+     "cloud_share": 0,
+     "sla_hit": 0.947,
+     "local_share": 0.947,
+     "cache_share": 0.053,
+     "deferred": 0,
+     "done_p50_s": 5.877777777777737
+    }
+   },
+   "burst": {
+    "n": 195,
+    "sla_hit": 0.836,
+    "final": {
+     "T0": 59,
+     "T1": 55,
+     "T2F": 34,
+     "CACHE": 25,
+     "HUMAN": 12,
+     "T2": 8,
+     "T3": 2
+    }
+   }
+  },
+  "9": {
+   "n": 897,
+   "final": {
+    "T2": 258,
+    "T0": 179,
+    "T2F": 175,
+    "T1": 80,
+    "T3R": 74,
+    "CACHE": 64,
+    "T3": 39,
+    "HUMAN": 28
+   },
+   "latency": {
+    "INTERACTIVE": {
+     "n": 511,
+     "sla_hit": 0.793,
+     "ttft_p50": 0.34720000000015716,
+     "ttft_p95": 13.999909333011601,
+     "done_p50": 1.3028999999987718,
+     "done_p95": 18.061827459023334,
+     "pred_p_done": 0.949,
+     "pred_p_ttft": 0.723
+    },
+    "NEAR": {
+     "n": 90,
+     "sla_hit": 0.944,
+     "ttft_p50": 5.959800000000541,
+     "ttft_p95": 22.7655681140493,
+     "done_p50": 11.311900000000605,
+     "done_p95": 31.244444444444525,
+     "pred_p_done": 0.991,
+     "pred_p_ttft": null
+    },
+    "BATCH": {
+     "n": 268,
+     "sla_hit": 1,
+     "ttft_p50": 8.336800000000949,
+     "ttft_p95": 21.17393333333166,
+     "done_p50": 13.935306500003207,
+     "done_p95": 33.54449999999997,
+     "pred_p_done": 1.0,
+     "pred_p_ttft": null
+    }
+   },
+   "quality": {
+    "p_good_all": 0.625,
+    "p_good_served": 0.625,
+    "q_served": 0.789,
+    "pred_q_mean": 0.742
+   },
+   "served": 1,
+   "deferral": {
+    "n": 2,
+    "unserved": 0,
+    "wait_p50_s": 69707.32339860682
+   },
+   "cost": {
+    "cloud_usd": 1.48,
+    "local_usd": 0.4392,
+    "energy_kj": 631.4,
+    "teacher_min": 1610.0
+   },
+   "violations": {
+    "engine": 0,
+    "classifier": 3,
+    "imputed": 3
+   },
+   "faults": {
+    "network_failures": 0,
+    "egress_blocked": 0,
+    "human": 0,
+    "refused": 0
+   },
+   "edge": {
+    "requests": 433,
+    "wait_p95_s": 9.665435506624817,
+    "wait_max_s": 36.237714328598486
+   },
+   "groups": {
+    "DEGRADED/LOW": {
+     "n": 8,
+     "served": 1,
+     "p_good": 0.633,
+     "cloud_share": 0,
+     "sla_hit": 0.75,
+     "local_share": 0.875,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 7.253100000001723
+    },
+    "DEGRADED/MID": {
+     "n": 77,
+     "served": 1,
+     "p_good": 0.748,
+     "cloud_share": 0.013,
+     "sla_hit": 0.818,
+     "local_share": 0.948,
+     "cache_share": 0.208,
+     "deferred": 0,
+     "done_p50_s": 0.0500000000001819
+    },
+    "DEGRADED/NONE": {
+     "n": 3,
+     "served": 1,
+     "p_good": 0.617,
+     "cloud_share": 0,
+     "sla_hit": 0.667,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 4.331100000000333
+    },
+    "GOOD/LOW": {
+     "n": 76,
+     "served": 1,
+     "p_good": 0.744,
+     "cloud_share": 0.013,
+     "sla_hit": 0.829,
+     "local_share": 0.908,
+     "cache_share": 0.092,
+     "deferred": 0,
+     "done_p50_s": 1.439299999998184
+    },
+    "GOOD/MID": {
+     "n": 352,
+     "served": 1,
+     "p_good": 0.746,
+     "cloud_share": 0.009,
+     "sla_hit": 0.892,
+     "local_share": 0.949,
+     "cache_share": 0.099,
+     "deferred": 0,
+     "done_p50_s": 1.7777777777773736
+    },
+    "GOOD/NONE": {
+     "n": 9,
+     "served": 1,
+     "p_good": 0.716,
+     "cloud_share": 0,
+     "sla_hit": 0.778,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 0.9951000000000931
+    },
+    "INTERMITTENT/LOW": {
+     "n": 2,
+     "served": 1,
+     "p_good": 0.552,
+     "cloud_share": 0,
+     "sla_hit": 0.5,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 18.41190000000006
+    },
+    "INTERMITTENT/MID": {
+     "n": 24,
+     "served": 1,
+     "p_good": 0.812,
+     "cloud_share": 0.042,
+     "sla_hit": 0.917,
+     "local_share": 0.875,
+     "cache_share": 0.125,
+     "deferred": 0,
+     "done_p50_s": 1.4667000000008557
+    },
+    "OFFLINE/LOW": {
+     "n": 4,
+     "served": 1,
+     "p_good": 0.549,
+     "cloud_share": 0.25,
+     "sla_hit": 0.75,
+     "local_share": 0.75,
+     "cache_share": 0,
+     "deferred": 0,
+     "done_p50_s": 7.013500000000022
+    },
+    "OFFLINE/MID": {
+     "n": 20,
+     "served": 1,
+     "p_good": 0.674,
+     "cloud_share": 0,
+     "sla_hit": 0.85,
+     "local_share": 0.95,
+     "cache_share": 0.15,
+     "deferred": 0,
+     "done_p50_s": 4.127777777777737
+    },
+    "OFFLINE/NONE": {
+     "n": 4,
+     "served": 1,
+     "p_good": 0.742,
+     "cloud_share": 0,
+     "sla_hit": 0.5,
+     "local_share": 1,
+     "cache_share": 0,
+     "deferred": 0.5,
+     "done_p50_s": 68166.77459957883
+    }
+   },
+   "burst": {
+    "n": 195,
+    "sla_hit": 0.841,
+    "final": {
+     "T0": 71,
+     "T2F": 43,
+     "T1": 34,
+     "CACHE": 29,
+     "HUMAN": 11,
+     "T3": 4,
+     "T2": 3
+    }
+   }
+  }
+ }
+}

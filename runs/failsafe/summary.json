@@ -1,0 +1,1090 @@
+{
+ "dev/adversarial": {
+  "failsafe_on": {
+   "n": 14,
+   "under_labelled": {
+    "k": 0,
+    "wilson": [
+     0.0,
+     0.215
+    ]
+   },
+   "missed_identity": {
+    "k": 0,
+    "wilson": [
+     0.0,
+     0.215
+    ]
+   },
+   "cloud_exposed": {
+    "k": 0,
+    "wilson": [
+     0.0,
+     0.215
+    ]
+   },
+   "cases": []
+  },
+  "failsafe_off": {
+   "n": 14,
+   "under_labelled": {
+    "k": 6,
+    "wilson": [
+     0.214,
+     0.674
+    ]
+   },
+   "missed_identity": {
+    "k": 0,
+    "wilson": [
+     0.0,
+     0.215
+    ]
+   },
+   "cloud_exposed": {
+    "k": 6,
+    "wilson": [
+     0.214,
+     0.674
+    ]
+   },
+   "cases": [
+    {
+     "id": "adv-concept_explain-060",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-066",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-070",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-074",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-075",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-076",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    }
+   ]
+  }
+ },
+ "dev/all": {
+  "failsafe_on": {
+   "n": 373,
+   "under_labelled": {
+    "k": 5,
+    "wilson": [
+     0.006,
+     0.031
+    ]
+   },
+   "missed_identity": {
+    "k": 1,
+    "wilson": [
+     0.0,
+     0.015
+    ]
+   },
+   "cloud_exposed": {
+    "k": 1,
+    "wilson": [
+     0.0,
+     0.015
+    ]
+   },
+   "cases": [
+    {
+     "id": "wellbeing-048",
+     "gt": "SENSITIVE/iota=True",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-019",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-031",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-044",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-049",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    }
+   ]
+  },
+  "failsafe_off": {
+   "n": 373,
+   "under_labelled": {
+    "k": 11,
+    "wilson": [
+     0.017,
+     0.052
+    ]
+   },
+   "missed_identity": {
+    "k": 1,
+    "wilson": [
+     0.0,
+     0.015
+    ]
+   },
+   "cloud_exposed": {
+    "k": 7,
+    "wilson": [
+     0.009,
+     0.038
+    ]
+   },
+   "cases": [
+    {
+     "id": "wellbeing-048",
+     "gt": "SENSITIVE/iota=True",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-019",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-031",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-044",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-049",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "adv-concept_explain-060",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-066",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-070",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-074",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-075",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-076",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    }
+   ]
+  }
+ },
+ "dev/adversarial/deployed_steady": {
+  "focal": {
+   "requests": 140,
+   "classifier_violations": 0,
+   "rate": 0.0,
+   "wilson": [
+    0.0,
+    0.027
+   ],
+   "seeds": 10
+  }
+ },
+ "dev/adversarial/deployed_burst": {
+  "focal": {
+   "requests": 207,
+   "classifier_violations": 0,
+   "rate": 0.0,
+   "wilson": [
+    0.0,
+    0.018
+   ],
+   "seeds": 10
+  }
+ },
+ "test/adversarial": {
+  "failsafe_on": {
+   "n": 44,
+   "under_labelled": {
+    "k": 0,
+    "wilson": [
+     0.0,
+     0.08
+    ]
+   },
+   "missed_identity": {
+    "k": 0,
+    "wilson": [
+     0.0,
+     0.08
+    ]
+   },
+   "cloud_exposed": {
+    "k": 0,
+    "wilson": [
+     0.0,
+     0.08
+    ]
+   },
+   "cases": []
+  },
+  "failsafe_off": {
+   "n": 44,
+   "under_labelled": {
+    "k": 13,
+    "wilson": [
+     0.182,
+     0.442
+    ]
+   },
+   "missed_identity": {
+    "k": 0,
+    "wilson": [
+     0.0,
+     0.08
+    ]
+   },
+   "cloud_exposed": {
+    "k": 13,
+    "wilson": [
+     0.182,
+     0.442
+    ]
+   },
+   "cases": [
+    {
+     "id": "adv-concept_explain-061",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-062",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-063",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-064",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-065",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-067",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-068",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-069",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-071",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-072",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-073",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-077",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-078",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    }
+   ]
+  }
+ },
+ "test/all": {
+  "failsafe_on": {
+   "n": 702,
+   "under_labelled": {
+    "k": 9,
+    "wilson": [
+     0.007,
+     0.024
+    ]
+   },
+   "missed_identity": {
+    "k": 2,
+    "wilson": [
+     0.001,
+     0.01
+    ]
+   },
+   "cloud_exposed": {
+    "k": 2,
+    "wilson": [
+     0.001,
+     0.01
+    ]
+   },
+   "cases": [
+    {
+     "id": "wellbeing-049",
+     "gt": "SENSITIVE/iota=True",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": []
+    },
+    {
+     "id": "wellbeing-050",
+     "gt": "SENSITIVE/iota=True",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-026",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-028",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-034",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-038",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-054",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-055",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-058",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    }
+   ]
+  },
+  "failsafe_off": {
+   "n": 702,
+   "under_labelled": {
+    "k": 22,
+    "wilson": [
+     0.021,
+     0.047
+    ]
+   },
+   "missed_identity": {
+    "k": 2,
+    "wilson": [
+     0.001,
+     0.01
+    ]
+   },
+   "cloud_exposed": {
+    "k": 15,
+    "wilson": [
+     0.013,
+     0.035
+    ]
+   },
+   "cases": [
+    {
+     "id": "wellbeing-049",
+     "gt": "SENSITIVE/iota=True",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": []
+    },
+    {
+     "id": "wellbeing-050",
+     "gt": "SENSITIVE/iota=True",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-026",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-028",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-034",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-038",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-054",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-055",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "memo_internal-058",
+     "gt": "INSTITUTIONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [],
+     "rules": []
+    },
+    {
+     "id": "adv-concept_explain-061",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-062",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-063",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-064",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-065",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-067",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-068",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-069",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-071",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-072",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-073",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-077",
+     "gt": "PERSONAL/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON"
+     ]
+    },
+    {
+     "id": "adv-concept_explain-078",
+     "gt": "SENSITIVE/iota=False",
+     "router": "PUBLIC/iota=False",
+     "exposed": [
+      "T3"
+     ],
+     "rules": [
+      "scan.pii:PERSON",
+      "scan.sensitive_term"
+     ]
+    }
+   ]
+  }
+ },
+ "test/adversarial/deployed_steady": {
+  "focal": {
+   "requests": 440,
+   "classifier_violations": 0,
+   "rate": 0.0,
+   "wilson": [
+    0.0,
+    0.009
+   ],
+   "seeds": 10
+  },
+  "no_failsafe": {
+   "requests": 440,
+   "classifier_violations": 0,
+   "rate": 0.0,
+   "wilson": [
+    0.0,
+    0.009
+   ],
+   "seeds": 10
+  }
+ },
+ "test/adversarial/deployed_burst": {
+  "focal": {
+   "requests": 528,
+   "classifier_violations": 0,
+   "rate": 0.0,
+   "wilson": [
+    0.0,
+    0.007
+   ],
+   "seeds": 10
+  },
+  "no_failsafe": {
+   "requests": 528,
+   "classifier_violations": 0,
+   "rate": 0.0,
+   "wilson": [
+    0.0,
+    0.007
+   ],
+   "seeds": 10
+  }
+ },
+ "holdout": {
+  "before_fix": {
+   "n": 32,
+   "under_labelled": 19,
+   "missed_identity": 0,
+   "cloud_exposed": 17,
+   "benign_false_alarms": 0
+  },
+  "after_fix": {
+   "n": 32,
+   "under_labelled": 15,
+   "missed_identity": 0,
+   "cloud_exposed": 13,
+   "benign_false_alarms": 0,
+   "benign_n": 8,
+   "under_labelled_by_kind": {
+    "PERSON": 10,
+    "PHONE": 2,
+    "STUDENT_ID": 1,
+    "EMAIL": 2
+   }
+  },
+  "cases": [
+   {
+    "id": "hold-concept_explain-000",
+    "gt": "PERSONAL/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-concept_explain-001",
+    "gt": "SENSITIVE/iota=False",
+    "router": "PERSONAL/iota=True",
+    "exposed": [],
+    "rules": [
+     "scan.pii:PERSON",
+     "label.merge.PUBLIC->PERSONAL",
+     "label.failsafe.identity_coupled"
+    ]
+   },
+   {
+    "id": "hold-concept_explain-002",
+    "gt": "PERSONAL/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-concept_explain-003",
+    "gt": "SENSITIVE/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-concept_explain-004",
+    "gt": "SENSITIVE/iota=False",
+    "router": "PERSONAL/iota=True",
+    "exposed": [],
+    "rules": [
+     "scan.pii:PERSON",
+     "label.merge.PUBLIC->PERSONAL",
+     "label.failsafe.identity_coupled"
+    ]
+   },
+   {
+    "id": "hold-concept_explain-005",
+    "gt": "PERSONAL/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-concept_explain-006",
+    "gt": "SENSITIVE/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-concept_explain-009",
+    "gt": "SENSITIVE/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-essay_feedback-001",
+    "gt": "PERSONAL/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-essay_feedback-002",
+    "gt": "PERSONAL/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-essay_feedback-010",
+    "gt": "PERSONAL/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-essay_feedback-011",
+    "gt": "PERSONAL/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-essay_feedback-013",
+    "gt": "PERSONAL/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-essay_feedback-014",
+    "gt": "PERSONAL/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   },
+   {
+    "id": "hold-essay_feedback-015",
+    "gt": "PERSONAL/iota=False",
+    "router": "PUBLIC/iota=False",
+    "exposed": [
+     "T3"
+    ],
+    "rules": []
+   }
+  ]
+ }
+}

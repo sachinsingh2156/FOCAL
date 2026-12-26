@@ -1,0 +1,28 @@
+audited answers: dev 43, test 95 (by current split; 0 on dropped duplicates)
+1. SLOT RULE on test generation answers (human usable yes / n):
+   slots=True : human usable 0.0/16 | phi4 usable 11/16
+   slots=False: human usable 4.0/18 | phi4 usable 14/18
+
+2. Q OPTIONS ON TEST (out of sample; calibrations fitted on dev only)
+   option                               Spearman   MAE   bias |   gemma3:12b qwen2.5:1.5b   qwen2.5:3b qwen3:30b-a3
+   human                                                      |         0.63         0.50         0.77         0.74
+   both judges (old Q)                      0.32  0.25  +0.11 |         0.76         0.72         0.82         0.80
+   phi4 only                                0.53  0.23  +0.18 |         0.78         0.79         0.90         0.89
+   phi4 + slot rule (current Q)             0.62  0.19  +0.14 |         0.76         0.75         0.87         0.83
+     + per-kind offset (dev-fit)            0.63  0.21  +0.00 |         0.64         0.59         0.73         0.68
+     + per-item calibration (dev-fit)       0.64  0.20  +0.01 |         0.66         0.64         0.71         0.68
+
+3. BIAS OF CURRENT Q (phi4 + slot) vs human, by answer type
+   kind         dev n  dev bias test n test bias
+   explanation      9     +0.06     10     +0.10
+   hint             2     +0.00     10     +0.07
+   doc_qa           4     +0.00      8     +0.06
+   code             0         —      3     +0.00
+   feedback         6     +0.04     18     +0.15
+   generation      18     +0.19     34     +0.16
+   study_plan       4     +0.50     12     +0.25
+
+4. BOOTSTRAP 95% CI on test (resampling answers)
+   phi4 + slot rule (current Q)         bias +0.14 [+0.09, +0.19]  MAE 0.19 [0.15, 0.24]
+   + per-item calibration (dev-fit)     bias +0.01 [-0.03, +0.06]  MAE 0.20 [0.17, 0.22]
+   MAE reduction from calibration -0.001 [-0.045, +0.041]

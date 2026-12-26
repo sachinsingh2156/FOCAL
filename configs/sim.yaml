@@ -1,0 +1,145 @@
+# Discrete-event simulator settings. focal/sim.py.
+# Sourced 8 Dec 2026. The default population is the connected school; the
+# low-connectivity profiles are used for RQ3 (scripts/simulate.py --population NAME).
+
+day_s: 28800                 # one school day, 08:00-16:00
+horizon_s: 100800            # to 12:00 next day, so requests deferred to the next school morning can drain
+next_day_school_s: 86400     # when off-site OFFLINE users are next at school (deferral retry)
+
+population:
+  students: 300
+  teachers: 25
+  admins: 5
+  # Student groups (equity manager: home connectivity × device profile. Connected school
+  # (OECD average): 95% have home internet (NCES ACS 2021 97%); inside that, PISA 2022 Vol II
+  # Table II.B1.2.30 "problems with Internet access": never / a few times = GOOD, weekly =
+  # DEGRADED, (almost) daily = INTERMITTENT. Devices: 92% have a computer for schoolwork at home
+  # (PISA 2022 Vol V; cut to 0.80 for shared or low-spec machines, an assumption), 98% a
+  # smartphone (PISA in Focus 124).
+  connectivity: { GOOD: 0.74, DEGRADED: 0.15, INTERMITTENT: 0.06, OFFLINE: 0.05,
+                  source: "PISA 2022 Vol II Table II.B1.2.30 (OECD average); NCES Children's Internet Access at Home (2023)" }
+  device:       { MID: 0.80, LOW: 0.18, NONE: 0.02,
+                  source: "PISA 2022 Vol V (92% computer for schoolwork); PISA in Focus 124 (98% smartphone); MID cut to 0.80 is an assumption" }
+  # Share of a student's requests sent from school: PISA 2022 learning time with digital
+  # resources, 9.9 h at school of 20.5 h a week (OECD EWP 340, Dec 2025) = 0.48.
+  p_at_school: 0.48
+  # RQ3 profiles (connectivity, device) replacing the two mixes above.
+  profiles:
+    connected_school: {}     # the defaults above
+    low_connectivity:        # e.g. Latin America / East Asia-Pacific: UNICEF-ITU 2020 (49% / 32% of
+                             # school-age children with no home internet), Philippines PISA problem shares;
+                             # devices from ITU Facts & Figures 2019 (developing: 38.5% households with a computer)
+      connectivity: { GOOD: 0.37, DEGRADED: 0.11, INTERMITTENT: 0.07, OFFLINE: 0.45 }
+      device:       { MID: 0.35, LOW: 0.45, NONE: 0.20 }
+    very_low_connectivity:   # South Asia / sub-Saharan Africa: UNICEF-ITU 2020 (88% no home internet),
+                             # Cambodia PISA problem shares; ITU FF2019 LDCs 9.5% computer; GSMA 2025 smartphones
+      connectivity: { GOOD: 0.07, DEGRADED: 0.03, INTERMITTENT: 0.03, OFFLINE: 0.87 }
+      device:       { MID: 0.10, LOW: 0.55, NONE: 0.35 }
+  # Teachers and admins: always at school, MID device.
+
+# T1 device speed, applied to each request's own measured token counts:
+#   ttft = in_tokens / prefill_tps;  total = ttft + out_tokens / decode_tps.
+# LOW: 1.5B model at 4-bit on a phone or old laptop. MID: 3B model on an 8-16 GB laptop.
+# llama.cpp-class runtimes at 4-bit. Benchmarks of other model sizes are scaled to 1.5B / 3B
+# (decode by GGUF file size, prefill by parameter count).
+device_speed:
+  LOW: { prefill_tps: { low: 10, central: 40, high: 85 }, decode_tps: { low: 6, central: 12, high: 22 },
+         source: "Snapdragon 680 phone, Qwen3-0.6B (HF neykosa/phone-llamacpp-bench, Oct 2026); Intel N150 Vulkan, Qwen3-4B (Home Assistant forum, May 2026); i7-8550U / i7-2640M Llama 7B (mgroeber.de, 2026); i7-8700 Qwen2.5-1.5B tg 22.4 (InventiveHQ, Jun 2026)" }
+  MID: { prefill_tps: { low: 35, central: 90, high: 300 }, decode_tps: { low: 12, central: 20, high: 40 },
+         source: "llama.cpp discussion #4167 (Apple M1/M2, Llama-2-7B); Ryzen AI 7 350 and i7-8550U CPU-only (mgroeber.de); i7-8700 Qwen2.5-3B tg 11.8 (InventiveHQ)" }
+
+# Edge server: each slot serves one request at the speed measured on the Mac (M4 Pro, model
+# alone). `speed` divides measured times (1.0 = one-GPU server ≈ the Mac; CPU lab PC slower).
+# One slot, as measured: Ollama on the Mac serves concurrent requests one after another, so
+# aggregate tokens/s stays flat at 2 and 4 clients (runs/edge_bench/concurrency.txt).
+# `--slots 4` is a what-if for a server that batches requests (vLLM-style), not a measurement.
+edge:
+  slots: 1
+  admission_limit: 16        # waiting requests; T2F/T2 are infeasible at or above it
+  profiles:
+    edge_gpu: { speed: 1.0, source: "measured (Mac M4 Pro stand-in)" }
+    # CPU lab server vs the M4 Pro: decode ≈ memory-bandwidth ratio (dual-channel DDR5 89.6 / 273 GB/s
+    # = 0.33; i7-8700 DDR4 on Qwen3-30B-A3B ≈ 0.2), prefill 0.08-0.15. Weighted by a typical request's
+    # prefill and decode time this is ≈ 0.3 (a 12-channel EPYC matches the Mac on decode).
+    edge_cpu: { speed: 0.3, source: "llama.cpp issue #17936 (EPYC 9454P, Qwen3-30B-A3B); InventiveHQ i7-8700 (Jun 2026); llama.cpp discussion #4167 (M4 Pro); bandwidth ratio" }
+
+# Cloud latency = the request's own measured cloud latency (real network, GOOD) × mult + add.
+# Same table as the planner's (focal/planner.py Estimates.latency_mean).
+network:
+  GOOD:         { mult: 1.0, add_s: 0.0 }
+  DEGRADED:     { mult: 1.5, add_s: 1.0 }
+  INTERMITTENT: { mult: 2.0, add_s: 3.0 }
+  # INTERMITTENT links alternate up/down with exponential periods. While down, the user is
+  # OFFLINE (no WAN; off-site users also lose the edge). A call in flight when the link drops fails.
+  # Central: short drops of mean 188 s (Li et al., SIGCOMM 2021: nationwide cellular failures,
+  # 70.8% under 30 s, heavy-tailed) at least once per study session (PISA "daily or almost
+  # daily problems": one per ~2 h of evening use). The old 1,200 s up / 300 s down (20% of the
+  # time offline, harsher than any measured average) is kept as a stress case (--outages stress).
+  intermittent: { mean_up_s: 7200, mean_down_s: 188,
+                  source: "Li et al. SIGCOMM 2021 (cellular failure durations); PISA 2022 Table II.B1.2.30 (daily problems)" }
+  intermittent_stress: { mean_up_s: 1200, mean_down_s: 300 }
+
+deferral:
+  retry_s: 60
+
+# Semantic cache and offline packs. PUBLIC answers only; admitted if tool-verified or
+# passed by the judge. The cache sits on the edge (needs the LAN); packs are pushed overnight
+# to every device and work offline. Pack coverage, the share of the day's PUBLIC questions the
+# syllabus calendar anticipates, is an assumption (RQ3 reports 0, 0.25, 0.5 and 1).
+cache:
+  enabled: true
+  hit_s: 0.05
+  packs: { enabled: true, coverage: 0.5 }                # re-plan a deferred request this often while its blocker lasts
+
+# Arrival scenarios. Every scenario replays each request of the split once, at a uniformly
+# random time in the school day (Poisson process). `bursts` add class bursts on top: n
+# INTERACTIVE student requests drawn (with replacement) from the split, within window_s, all
+# from one class at school.
+scenarios:
+  steady: { bursts: [] }
+  burst:
+    bursts:
+      - { at_s: 3600,  n: 45, window_s: 60 }
+      - { at_s: 10800, n: 60, window_s: 60 }
+      - { at_s: 18000, n: 30, window_s: 60 }
+      - { at_s: 25200, n: 60, window_s: 60 }
+  # Exam week (8 Dec 2026; an assumption, not sourced): a revision surge of `extra_revision` ×
+  # the split's student requests, drawn from revision tasks, and two exams at school. During
+  # an exam, `n` students in the hall send requests in exam mode (policy: no cloud, hints
+  # only). Exam-hall requests are drawn from the Socratic-hint items, whose measured answers
+  # are already hints; full-solution answers cannot be replayed as hints.
+  exam_week:
+    bursts: []
+    extra_revision: 0.5
+    revision_tasks: [concept_explain, socratic_hint, mcq_check, arith_check, code_debug, essay_feedback, study_plan]
+    exams:
+      - { at_s: 3600,  dur_s: 7200, n: 60 }
+      - { at_s: 18000, dur_s: 7200, n: 60 }
+
+# Fault injection (RQ2, scripts/simulate.py --faults NAME). Designed stress scenarios, not
+# estimates: one-hour outages in the middle of the school day (11:00-12:00), plus a compound
+# day. The state monitor notices a fault after detect_s; calls in flight when it starts fail.
+# Equity manager, off unless the allocator turns it on (`focal_equity`). Every
+# `window_s` the controller compares audited P(good) per group (connectivity × device; groups
+# with ≥ `min_audits` audits today). If the best − worst gap exceeds `delta`, the worst group
+# goes up one level (max `max_level`); after a window with the gap ≤ `delta`, every group
+# relaxes one level. A level raises the group's quality bar by `bar_step`, gives its edge
+# requests queue priority, and divides its deferral retry interval by (1 + level).
+# `audit_share`: the share of student answers a teacher audits (the outcome signal).
+equity:
+  window_s: 900
+  delta: 0.05
+  max_level: 3
+  bar_step: 0.03
+  audit_share: 0.2
+  min_audits: 10
+
+faults:
+  detect_s: 30
+  events: []
+fault_scenarios:
+  edge_outage:  [{ kind: edge_down,  at_s: 10800, dur_s: 3600 }]
+  cloud_outage: [{ kind: cloud_down, at_s: 10800, dur_s: 3600 }]
+  wan_outage:   [{ kind: wan_down,   at_s: 10800, dur_s: 3600 }]   # school's internet link: no cloud at school, no edge from home
+  compound:     [{ kind: edge_down,  at_s: 7200,  dur_s: 1800 }, { kind: wan_down, at_s: 14400, dur_s: 3600 },
+                 { kind: cloud_down, at_s: 21600, dur_s: 1800 }]

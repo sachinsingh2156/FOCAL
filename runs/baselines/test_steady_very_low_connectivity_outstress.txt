@@ -1,0 +1,5 @@
+test steady_very_low_connectivity_outstress, 10 seeds (means per day). Δ = FOCAL − policy, paired cluster-bootstrap 95% CI.
+policy             P(good)           Δ P(good) [CI]  cloud$ local$         Δ $/100 req [CI]     kJ  teach  SLA-I  SLA-B  SLA-N wait95 unsrv eng.v sg.AI cls.v imput
+focal                0.570                        —    1.85   0.41                        —    535   1010  0.659      —  0.661   24.2   0.0   0.0   0.0   1.6   1.6
+abl_no_defer         0.533   +0.037 [+0.032,+0.043]    1.45   0.40   +0.060 [+0.050,+0.071]    511    972  0.719      —  0.788   11.0  36.5   0.0   0.0   1.5   1.5
+abl_no_cache         0.567   +0.003 [+0.002,+0.005]    1.86   0.42   -0.003 [-0.005,-0.001]    541   1010  0.642      —  0.661   23.7   0.0   0.0   0.0   1.6   1.6

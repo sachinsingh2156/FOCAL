@@ -1,0 +1,3 @@
+test steady_connected_school_nopacks, 10 seeds (means per day). Δ = FOCAL − policy, paired cluster-bootstrap 95% CI.
+policy             P(good)           Δ P(good) [CI]  cloud$ local$         Δ $/100 req [CI]     kJ  teach  SLA-I  SLA-B  SLA-N wait95 unsrv eng.v sg.AI cls.v imput
+focal                0.581                        —    1.52   0.41                        —    622   1010  0.748      —  0.953    9.8   0.0   0.0   0.0   2.0   2.0

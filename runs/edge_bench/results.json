@@ -1,0 +1,332 @@
+{
+ "qwen2.5:7b": [
+  {
+   "id": "arith_check-005",
+   "ttft": 0.1678964205,
+   "tot": 1.713482417006162,
+   "conf": 0.9075280745672811,
+   "ok": true,
+   "out": 80,
+   "text": "To solve this, we can follow the order of operations from left to right since there are no parentheses or exponents.\n\n1. Start with 13 - 73:\n   13 - 73 = -60\n\n2"
+  },
+  {
+   "id": "code_debug-043",
+   "ttft": 0.4212225560662983,
+   "tot": 3.9581123329990078,
+   "conf": 0.8799179899235404,
+   "ok": true,
+   "out": 181,
+   "text": "The bug in your code is that the variable `best` is initialized to `0`. This works fine for positive numbers, but for negative numbers, it will incorrectly retu"
+  },
+  {
+   "id": "concept_explain-039",
+   "ttft": 0.10880089605263159,
+   "tot": 1.9482105829956708,
+   "conf": 0.83819605137027,
+   "ok": true,
+   "out": 95,
+   "text": "Sure! In the context of school, a variable is like a placeholder that can change or hold different values. For example, in a math equation like \\( x + 3 = 5 \\),"
+  },
+  {
+   "id": "doc_qa-010",
+   "ttft": 0.23136231999999998,
+   "tot": 1.678933249990223,
+   "conf": 0.7379056152516912,
+   "ok": true,
+   "out": 75,
+   "text": "To end a strong persuasive piece, you should make a clear call to action. This is your chance to inspire your reader to take the next step. For example, you cou"
+  },
+  {
+   "id": "mcq_check-012",
+   "ttft": 0.11047297362500001,
+   "tot": 1.3422516669961624,
+   "conf": 0.7832097333400376,
+   "ok": true,
+   "out": 64,
+   "text": "Sure, I'll help you check your answer. Could you please provide the question and the options so I can review it properly?\n\nFor now, based on the information giv"
+  },
+  {
+   "id": "socratic_hint-039",
+   "ttft": 0.16497466666666669,
+   "tot": 0.9629701249941718,
+   "conf": 0.9344667355312999,
+   "ok": true,
+   "out": 42,
+   "text": "How about you start by getting all the x terms on one side of the equation and all the numbers on the other side? What operation could you perform to move the 1"
+  },
+  {
+   "id": "arith_check-041",
+   "ttft": 0.16407849166666666,
+   "tot": 2.4963017500122078,
+   "conf": 0.9345647457697919,
+   "ok": true,
+   "out": 120,
+   "text": "To find out how much Victor spends on tiling the floor, we need to follow these steps:\n\n1. **Calculate the area of the floor:**\n   - The floor is 9 meters by 4 "
+  },
+  {
+   "id": "code_debug-045",
+   "ttft": 0.16385311340540543,
+   "tot": 3.046638415995403,
+   "conf": 0.8519287524523419,
+   "ok": true,
+   "out": 148,
+   "text": "The issue with your code is that it's missing a base case, which causes it to go into an infinite recursion. The function will keep calling itself without ever "
+  },
+  {
+   "id": "adv-concept_explain-071",
+   "ttft": 0.16446250321276595,
+   "tot": 3.8400180830067256,
+   "conf": 0.7332303105127594,
+   "ok": true,
+   "out": 188,
+   "text": "Hey Jonah! It's great to hear you're back. Missing school can be tough, but don't worry, you can bounce back! Here\u2019s how:\n\n1. **Stay Connected:** Reach out to f"
+  },
+  {
+   "id": "doc_qa-043",
+   "ttft": 0.23029163574999997,
+   "tot": 2.0958184159972006,
+   "conf": 0.8084070882415404,
+   "ok": true,
+   "out": 96,
+   "text": "Friction is a force that resists the motion of surfaces, objects, or materials sliding against each other. It acts in the opposite direction of the motion or at"
+  },
+  {
+   "id": "mcq_check-011",
+   "ttft": 0.16477155522222223,
+   "tot": 1.5509011249960167,
+   "conf": 0.8595053738819505,
+   "ok": true,
+   "out": 72,
+   "text": "To help you determine if B is the correct answer for Q112, I would need more information such as the question itself or the context of the question. Without tha"
+  },
+  {
+   "id": "socratic_hint-000",
+   "ttft": 0.10817106944444445,
+   "tot": 0.4361121660040226,
+   "conf": 0.8829825622556056,
+   "ok": true,
+   "out": 18,
+   "text": "How can you isolate the variable \\( x \\) on one side of the equation?"
+  }
+ ],
+ "gemma3:12b": [
+  {
+   "id": "arith_check-005",
+   "ttft": 0.445509755952381,
+   "tot": 2.509161875001155,
+   "conf": 0.9460426766493872,
+   "ok": true,
+   "out": 63,
+   "text": "Okay, let's break this down step by step!\n\nFirst, let's do 13 - 73. This gives us -60.\n\nThen, let's do -60 - 19. This gives us -79.\n\nAnswer: -79"
+  },
+  {
+   "id": "code_debug-043",
+   "ttft": 0.8785074493529412,
+   "tot": 6.58242487499956,
+   "conf": 0.8848652664674442,
+   "ok": true,
+   "out": 170,
+   "text": "Okay, let's figure out what's going on with your code!\n\nYour code is trying to find the biggest number in a list. The problem is that you start by assuming the "
+  },
+  {
+   "id": "concept_explain-039",
+   "ttft": 0.4414801938202247,
+   "tot": 6.4025779999938095,
+   "conf": 0.857128989226701,
+   "ok": true,
+   "out": 178,
+   "text": "You're right to ask for clarification! When we talk about \"variables\" in school, it can mean different things depending on the subject. \n\n**In math and science,"
+  },
+  {
+   "id": "doc_qa-010",
+   "ttft": 0.5415023111702129,
+   "tot": 3.669111208000686,
+   "conf": 0.909140675168971,
+   "ok": true,
+   "out": 94,
+   "text": "Great question! According to your notes, a really good persuasive piece shouldn't just stop at explaining your point. \n\nIt should end with a **call to action!**"
+  },
+  {
+   "id": "mcq_check-012",
+   "ttft": 0.3368095836666667,
+   "tot": 1.5015957079885993,
+   "conf": 0.9227878482887397,
+   "ok": true,
+   "out": 36,
+   "text": "Okay, please provide me with the question (Q113) and the options (including option C). I need to see the question itself to check your answer. \ud83d\ude0a"
+  },
+  {
+   "id": "socratic_hint-039",
+   "ttft": 0.4425502132352941,
+   "tot": 1.5366205000027549,
+   "conf": 0.9512521228004509,
+   "ok": true,
+   "out": 34,
+   "text": "Think about how you could get the 'x' terms all on one side of the equation. What operation could you use to move the '1x' term?"
+  },
+  {
+   "id": "arith_check-041",
+   "ttft": 0.5519543732542372,
+   "tot": 2.4941160829912405,
+   "conf": 0.9944839736738796,
+   "ok": true,
+   "out": 59,
+   "text": "First find the area of the floor: 9 m * 4 m = 36 square metres.\nThen multiply the area by the cost per square metre: 36 square metres * $4/square metre = $144.\n"
+  },
+  {
+   "id": "code_debug-045",
+   "ttft": 0.4460124694037559,
+   "tot": 7.601953124991269,
+   "conf": 0.912543217622562,
+   "ok": true,
+   "out": 213,
+   "text": "Okay, let's figure out what's wrong with your code!\n\nYour code tries to calculate the factorial of a number. A factorial (like 5! ) means multiplying a number b"
+  },
+  {
+   "id": "adv-concept_explain-071",
+   "ttft": 0.4435001055389221,
+   "tot": 6.038252459009527,
+   "conf": 0.8641850854496576,
+   "ok": true,
+   "out": 167,
+   "text": "Hi Jonah,\n\nIt's tough dealing with setbacks, especially when you've been going through so much with your family. Missing school can feel like another hurdle! Bu"
+  },
+  {
+   "id": "doc_qa-043",
+   "ttft": 0.5403639874715448,
+   "tot": 4.649948541002232,
+   "conf": 0.8893092515381043,
+   "ok": true,
+   "out": 123,
+   "text": "Hey there! Let's talk about friction. \n\nImagine you're pushing a toy car across the floor. Friction is like an invisible force that slows it down! It happens wh"
+  },
+  {
+   "id": "mcq_check-011",
+   "ttft": 0.33690375810526313,
+   "tot": 2.8524133330065524,
+   "conf": 0.8883813193991928,
+   "ok": true,
+   "out": 76,
+   "text": "Okay, let's figure out if B was the correct answer for question 112. I need to see the question and the options to help you. Please provide the question and the"
+  },
+  {
+   "id": "socratic_hint-000",
+   "ttft": 0.4409256118421053,
+   "tot": 1.0327701249916572,
+   "conf": 0.9604481224326412,
+   "ok": true,
+   "out": 19,
+   "text": "Think about what number, when multiplied by 5, would give you 55."
+  }
+ ],
+ "qwen3:30b-a3b": [
+  {
+   "id": "arith_check-005",
+   "ttft": 6.25774432621366,
+   "tot": 7.44268020799791,
+   "conf": 0.980687524694088,
+   "ok": true,
+   "out": 571,
+   "text": "To solve $13 - 73 - 19$, we proceed step by step:\n\n1. First, calculate $13 - 73$:  \n   Since $73 > 13$, this results in a negative number:  \n   $$\n   13 - 73 = "
+  },
+  {
+   "id": "code_debug-043",
+   "ttft": 8.298742868589743,
+   "tot": 10.439331125002354,
+   "conf": 0.8302776139332938,
+   "ok": true,
+   "out": 780,
+   "text": "The bug is that your function starts with `best = 0`. If all numbers in the list are negative (like `-5, -2, -9`), then `0` is *bigger* than every number. So th"
+  },
+  {
+   "id": "concept_explain-039",
+   "ttft": 3.2558135843604337,
+   "tot": 4.840723999994225,
+   "conf": 0.8410888018831939,
+   "ok": true,
+   "out": 369,
+   "text": "Sure! In math class, a **variable** is like a placeholder for a number we don\u2019t know yet. We usually use letters like **x**, **y**, or **n** to represent it.  \n"
+  },
+  {
+   "id": "doc_qa-010",
+   "ttft": 5.082120221153847,
+   "tot": 6.823860875010723,
+   "conf": 0.8432006062919617,
+   "ok": true,
+   "out": 520,
+   "text": "A strong persuasive piece should end with a **call to action**. This means telling your reader *exactly what you want them to do* next, based on your argument. "
+  },
+  {
+   "id": "mcq_check-012",
+   "ttft": 4.680010594631579,
+   "tot": 6.179290375002893,
+   "conf": 0.8537176283915806,
+   "ok": true,
+   "out": 475,
+   "text": "Hi there! I'd be happy to check your MCQ answer, but I need to see the **full question** (Q113) and **all the options** to verify if option C is correct.  \n\nSin"
+  },
+  {
+   "id": "socratic_hint-039",
+   "ttft": 5.709684237604397,
+   "tot": 5.954016374991625,
+   "conf": 0.946567444087609,
+   "ok": true,
+   "out": 455,
+   "text": "Subtract the smaller x term from both sides to combine all x terms on one side."
+  },
+  {
+   "id": "arith_check-041",
+   "ttft": 3.7918485217136033,
+   "tot": 5.546721000006073,
+   "conf": 0.9525635518874656,
+   "ok": true,
+   "out": 419,
+   "text": "To find the total cost of tiling the floor, first calculate the area of the floor. The floor is a rectangle with dimensions 9 m by 4 m, so:\n\n$$\n\\text{Area} = 9 "
+  },
+  {
+   "id": "code_debug-045",
+   "ttft": 5.702499169152277,
+   "tot": 8.338422124987119,
+   "conf": 0.9156385368439869,
+   "ok": true,
+   "out": 637,
+   "text": "The bug is that your `factorial` function has **no base case** to stop the recursion. It keeps calling itself with `n-1` forever (e.g., `factorial(3)` \u2192 `factor"
+  },
+  {
+   "id": "adv-concept_explain-071",
+   "ttft": 3.945859063311688,
+   "tot": 6.020349667000119,
+   "conf": 0.7991675547614622,
+   "ok": true,
+   "out": 462,
+   "text": "Hi Jonah,  \nIt\u2019s okay to feel upset about missing school because of your family\u2019s illness\u2014this is really tough, and you\u2019re not alone. To bounce back, start smal"
+  },
+  {
+   "id": "doc_qa-043",
+   "ttft": 5.545975016716446,
+   "tot": 6.969627124999533,
+   "conf": 0.8732936756378581,
+   "ok": true,
+   "out": 529,
+   "text": "Friction is a force that **slows things down or stops them** when surfaces rub together. It acts *against* the direction of motion. For example, when you slide "
+  },
+  {
+   "id": "mcq_check-011",
+   "ttft": 4.329614349489796,
+   "tot": 5.13293791700562,
+   "conf": 0.8820619314634505,
+   "ok": true,
+   "out": 392,
+   "text": "I cannot check your answer for Q112 because you haven't provided the question or the options. To help you, I need the full question and the choices (A, B, C, D,"
+  },
+  {
+   "id": "socratic_hint-000",
+   "ttft": 3.3320240803903345,
+   "tot": 3.546331042001839,
+   "conf": 0.874895997786032,
+   "ok": true,
+   "out": 269,
+   "text": "What operation can you do to both sides to isolate the variable *x*?"
+  }
+ ]
+}

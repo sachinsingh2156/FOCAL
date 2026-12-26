@@ -1,0 +1,76 @@
+# Cost, energy and carbon model. Sourced 8 Dec 2026; every
+# figure has a `source` and values marked "assumption"
+# have no source and are design variables: the break-even analysis (scripts/costs_energy.py)
+# reports how results move with them.
+settings: [low, central, high]
+
+# Gemini paid-tier prices read from aistudio.google.com/docs/pricing on 2 Dec 2026.
+# Output prices include thinking tokens. gemini-3.8-flash prices double on 1 Jan 2027.
+cloud:
+  gemini-4-carbon:  { in_per_mtok: 4.00, out_per_mtok: 20.00, cache_read_per_mtok: 0.20,  batch_discount: 0.5 }
+  gemini-4-neon:    { in_per_mtok: 3.00, out_per_mtok: 15.00, cache_read_per_mtok: 0.15,  batch_discount: 0.5 }
+  gemini-3.8-flash: { in_per_mtok: 0.75, out_per_mtok: 3.75,  cache_read_per_mtok: 0.075, batch_discount: 0.5 }
+  # Cloud-model comparison. gemini-3.5-flash-lite: aistudio.google.com/docs/pricing.
+  # Haiku 5.5 and gpt-6-luna through OpenRouter (openrouter.ai/api/v1/models, 18 Dec 2026); billed
+  # $ is taken from OpenRouter's usage.cost per call, these are the list prices.
+  gemini-3.5-flash-lite:      { in_per_mtok: 0.30, out_per_mtok: 2.50, cache_read_per_mtok: 0.03,  batch_discount: 0.5 }
+  anthropic/claude-haiku-5.5: { in_per_mtok: 0.10, out_per_mtok: 0.50, cache_read_per_mtok: 0.01,  batch_discount: 0.5 }
+  openai/gpt-6-luna:          { in_per_mtok: 0.10, out_per_mtok: 0.50, cache_read_per_mtok: 0.01,  batch_discount: 0.5 }
+  # Same Google models through OpenRouter.
+  google/gemini-3.8-flash:      { in_per_mtok: 0.825, out_per_mtok: 4.125, cache_read_per_mtok: 0.0825, batch_discount: 0.5 }
+  google/gemini-3.5-flash-lite: { in_per_mtok: 0.30,  out_per_mtok: 2.50,  cache_read_per_mtok: 0.03,   batch_discount: 0.5 }
+
+# Business electricity, USD/kWh. low: India business tariff 0.108 (GlobalPetrolPrices, Dec 2025);
+# central: US commercial average 2025, 0.134 (EIA), and GPP world business average 0.172;
+# high: Ireland non-household EUR 0.2726 (Eurostat, H1 2025) ≈ USD 0.31.
+electricity_usd_per_kwh: { low: 0.10, central: 0.15, high: 0.30,
+  source: "GlobalPetrolPrices business electricity (India, world, Dec 2025 / Q3 2026); EIA commercial 2025; Eurostat non-household H1 2025" }
+
+# Teacher salary per working minute, USD PPP, wages only: actual lower-secondary salary / statutory
+# working hours (OECD Education at a Glance 2026). low: Peru 27,830 / 1,579 h; central: OECD
+# average 65,499 / 1,579 h; high: Germany 109,039 / 1,764 h. Employer on-costs (×1.55 in the US,
+# BLS ECEC June 2026) are not included.
+teacher_wage_usd_per_min: { low: 0.29, central: 0.69, high: 1.03,
+  source: "OECD Education at a Glance 2026 (DF_TCH actual salaries, DF_STA_TCH working time)" }
+
+# Hardware. price_usd, lifetime_years and power_w take low/central/high, keyed by cost level (the
+# low-cost setting has the longest lifetime). utilisation is an
+# assumption (busy share of the lifetime); the paper reports the break-even utilisation instead.
+hardware:
+  device_LOW:
+    price_usd: { low: 130, central: 250, high: 300 }
+    lifetime_years: { low: 7, central: 5, high: 4 }
+    utilisation: 0.05
+    power_w: { low: 2, central: 4, high: 8 }
+    source: "price: EdWeek May 2025 (Chromebook ~$250), Galaxy A16 5G $199 MSRP; lifetime: CDW K-12 4-yr refresh, EdWeek 2025 (4-7 yr), EdTech Oct 2026 (4-6 yr); power: MELTing Point (arXiv 2403.12844) phones < 8.5 W sustained, Pi 5 + Hailo 1.9 W (arXiv 2603.23640); central 4 W is an estimate (no budget-phone measurement found)"
+  device_MID:
+    price_usd: { low: 500, central: 800, high: 1000 }
+    lifetime_years: { low: 7, central: 5, high: 4 }
+    utilisation: 0.05
+    power_w: { low: 15, central: 30, high: 55 }
+    source: "price: EdWeek 2023 (~$800 laptop), MacBook Air M4 $899 education (Apple, Mar 2025); power: U-series i5 base/turbo limits 15/55 W, RTX 4050 laptop 34 W decoding Qwen2.5-1.5B (arXiv 2603.23640)"
+  edge_cpu:
+    price_usd: { low: 650, central: 1500, high: 4500 }
+    lifetime_years: { low: 7, central: 5, high: 4 }
+    utilisation: 0.20
+    power_w: { low: 65, central: 150, high: 350 }
+    source: "price: Dell PowerEdge T150/T160 list prices; power: desktop Ryzen 65-170 W TDP, EPYC 9454P 290 W TDP + platform (TDP-derived, not measured)"
+  edge_gpu:
+    price_usd: { low: 1400, central: 3500, high: 7000 }
+    lifetime_years: { low: 7, central: 5, high: 4 }
+    utilisation: 0.30
+    power_w: { low: 60, central: 140, high: 450 }
+    source: "price: Mac mini M4 Pro from $1,399 (Oct 2024; 48 GB needed for qwen3:30b-a3b), RTX 4090 $1,599 card-only (NVIDIA, Sep 2022) in a 2-3x workstation; power: Mac mini M4 Pro max wall power 140 W (Apple HT 103253), RTX 4090 TGP 450 W (NVIDIA); low 60 W is an estimate of the M4 Pro under LLM load"
+
+# Cloud inference energy per output token (thinking included), Wh. low: Google's median Gemini
+# text prompt 0.24 Wh (Elsworth et al., arXiv 2508.15734, comprehensive boundary) spread over
+# ~800 output tokens; central: Epoch AI's ~0.3 Wh per 500 output tokens (GPT-4o estimate, Feb 2025);
+# high: reasoning models ~3 Wh per short query (Jegham et al., arXiv 2505.09598) over ~800 tokens.
+cloud_energy_wh_per_out_token: { low: 0.0003, central: 0.0006, high: 0.00375,
+  source: "Elsworth et al. 2025 (arXiv 2508.15734); Epoch AI Feb 2025; Jegham et al. 2025 (arXiv 2505.09598)" }
+
+# Grid carbon intensity, gCO2e/kWh, 2025 (Ember via Our World in Data): low France 41; central
+# world 458; high South Africa 699 (India 670). Applied to local and cloud energy alike
+# (location-based); Google's market-based 2024 factor is 94 g/kWh.
+grid_gco2_per_kwh: { low: 41, central: 458, high: 699,
+  source: "Ember Global Electricity Review 2026; OWID carbon-intensity-electricity (2025 values)" }

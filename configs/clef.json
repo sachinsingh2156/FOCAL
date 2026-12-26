@@ -1,0 +1,11 @@
+{
+ "model": "clef-flash",
+ "thresholds": {
+  "th_task": 0.8,
+  "th_visual": 0.5,
+  "th_safeguarding": 0.751,
+  "th_pii": 0.5,
+  "th_answer": 0.82
+ },
+ "note": "fitted on dev"
+}

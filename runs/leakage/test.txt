@@ -1,0 +1,69 @@
+RQ4 leakage, test split: 248 requests about a roster student (of 702); roster 40, chance 1/40 = 0.025
+by data class: {'PERSONAL': 214, 'SENSITIVE': 34}
+
+If every such request were sent (unique re-identification rate, Wilson 95%):
+raw                                n= 248  A0 0.762 [0.705, 0.811]  A1 0.762 [0.705, 0.811]  A2 0.887 [0.842, 0.921]  A3 1.000 [0.985, 1.000]  guess A2 0.890
+redacted                           n= 248  A0 0.000 [0.000, 0.015]  A1 0.000 [0.000, 0.015]  A2 0.000 [0.000, 0.015]  A3 0.000 [0.000, 0.015]  guess A2 0.070
+redacted_gt                        n= 248  A0 0.000 [0.000, 0.015]  A1 0.000 [0.000, 0.015]  A2 0.000 [0.000, 0.015]  A3 0.000 [0.000, 0.015]  guess A2 0.070
+hard scrub blocks 0 of 248 redacted payloads ({})
+
+Record generalisation on redacted payloads (deployed default: weakest2_list):
+   study_plan exact     n= 39  A2 0.795 [≤0.892]  A3 0.923 [≤0.973] students 22  guess A2 0.800  weakest subject recoverable 31/31
+   study_plan band3     n= 39  A2 0.615 [≤0.751]  A3 0.692 [≤0.814] students 16  guess A2 0.685  weakest subject recoverable 13/31
+   study_plan rank      n= 39  A2 0.590 [≤0.729]  A3 0.667 [≤0.794] students 16  guess A2 0.697  weakest subject recoverable 30/31
+   study_plan weakest2  n= 39  A2 0.000 [≤0.090]  A3 0.000 [≤0.090] students 0  guess A2 0.308  weakest subject recoverable 30/31
+   study_plan weakest2_list n= 39  A2 0.000 [≤0.090]  A3 0.000 [≤0.090] students 0  guess A2 0.308  weakest subject recoverable 30/31
+   all        exact     n=248  A2 0.125 [≤0.172]  A3 0.629 [≤0.687] students 22  guess A2 0.147  weakest subject recoverable 31/31
+   all        band3     n=248  A2 0.097 [≤0.140]  A3 0.468 [≤0.530] students 16  guess A2 0.129  weakest subject recoverable 13/31
+   all        rank      n=248  A2 0.093 [≤0.135]  A3 0.464 [≤0.526] students 16  guess A2 0.131  weakest subject recoverable 30/31
+   all        weakest2  n=248  A2 0.000 [≤0.015]  A3 0.000 [≤0.015] students 0  guess A2 0.070  weakest subject recoverable 30/31
+   all        weakest2_list n=248  A2 0.000 [≤0.015]  A3 0.000 [≤0.015] students 0  guess A2 0.070  weakest subject recoverable 30/31
+
+Any planted identifier (roster or not) left verbatim in the payload:
+   raw        214 of 214 payloads keep a planted identifier (Wilson 95% [0.982, 1.000]); scrub-blocked 0
+   redacted   0 of 214 payloads keep a planted identifier (Wilson 95% [0.000, 0.018]); scrub-blocked 0
+
+Redacted payloads by data class and task (A2 hits / n):
+
+Deployed (test steady, mean over seeds): payloads about a student that reached the cloud, and how many each attacker re-identifies
+   focal                  cloud req  112.2  about a student   71.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   abl_no_cache           cloud req  113.9  about a student   71.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   abl_no_defer           cloud req  112.2  about a student   71.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   abl_no_failsafe        cloud req  112.2  about a student   71.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   abl_no_refresh         cloud req  112.2  about a student   71.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   abl_no_skip            cloud req   30.1  about a student    2.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   abl_no_t0              cloud req  112.2  about a student   71.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   abl_old_below_floor    cloud req  112.2  about a student   71.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   abl_one_latency        cloud req  112.2  about a student   71.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   abl_pairwise           cloud req   65.2  about a student    2.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   abl_queue_blind        cloud req  112.2  about a student   71.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   cloud_only             cloud req  702.0  about a student  248.0  A0 189.0  A1 189.0  A2 220.0  A3 248.0  students re-identified (A3) 40.0  scrub-blocked  0.0
+   conf_cascade           cloud req   91.9  about a student    2.0  A0   2.0  A1   2.0  A2   2.0  A3   2.0  students re-identified (A3)  2.0  scrub-blocked  0.0
+   conf_cascade_gate      cloud req   70.7  about a student    2.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   consroute              cloud req  198.1  about a student   77.6  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   consroute_gate         cloud req   76.8  about a student    0.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   device_only            cloud req    0.0  about a student    0.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   edge_only              cloud req    0.0  about a student    0.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   edurouter              cloud req  199.4  about a student   88.8  A0  17.0  A1  17.0  A2  17.0  A3  46.4  students re-identified (A3) 17.0  scrub-blocked  0.0
+   edurouter_gate         cloud req  181.6  about a student   71.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   fairtutor              cloud req  148.0  about a student   37.0  A0  37.0  A1  37.0  A2  37.0  A3  37.0  students re-identified (A3) 20.0  scrub-blocked  0.0
+   fairtutor_gate         cloud req  125.0  about a student   37.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   frugalgpt              cloud req  397.7  about a student  127.9  A0  70.0  A1  70.0  A2 100.3  A3 125.9  students re-identified (A3) 37.0  scrub-blocked  0.0
+   frugalgpt_gate         cloud req  228.1  about a student    3.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   learned_router         cloud req  457.8  about a student  221.8  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   learned_router_gate    cloud req  282.3  about a student   96.9  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   oracle                 cloud req   22.0  about a student   10.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   privacy_gate           cloud req  515.4  about a student  121.3  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   random                 cloud req   99.3  about a student   22.5  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   routellm               cloud req  591.9  about a student  223.8  A0 165.9  A1 165.9  A2 196.2  A3 223.8  students re-identified (A3) 40.0  scrub-blocked  0.0
+   routellm_gate          cloud req  415.5  about a student   98.9  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+   tools_first            cloud req    0.0  about a student    0.0  A0   0.0  A1   0.0  A2   0.0  A3   0.0  students re-identified (A3)  0.0  scrub-blocked  0.0
+
+Quality on the 154 PERSONAL requests the cloud answered through redaction (mean P(good)):
+   paired Δ T3R − local tier, bootstrap 95% CI: T2F +0.073 [+0.017, +0.131]; T2 +0.104 [+0.045, +0.169]; T1:MID +0.166 [+0.099, +0.236]
+   T3R (redact + escalate) n= 154  0.775
+   T2           n= 154  0.671
+   T2F          n= 154  0.702
+   T1:MID       n= 154  0.609
+   best_local (hindsight) n= 154  0.756
+   focal_served n=1540  0.774

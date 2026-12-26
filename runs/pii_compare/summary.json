@@ -1,0 +1,340 @@
+{
+ "dev": {
+  "focal": {
+   "recall": 1.0,
+   "recall_by_type": {
+    "PERSON": "124/124",
+    "STUDENT_ID": "41/41",
+    "EMAIL": "8/8"
+   },
+   "precision": 1.0,
+   "requests_fully_protected": "124/124",
+   "false_alarm_requests": "0/249",
+   "false_alarm_rate": 0.0
+  },
+  "presidio": {
+   "recall": 0.717,
+   "recall_by_type": {
+    "PERSON": "119/124",
+    "STUDENT_ID": "0/41",
+    "EMAIL": "5/8"
+   },
+   "precision": 0.92,
+   "requests_fully_protected": "75/124",
+   "false_alarm_requests": "8/249",
+   "false_alarm_rate": 0.032
+  },
+  "presidio_school": {
+   "recall": 0.971,
+   "recall_by_type": {
+    "PERSON": "124/124",
+    "STUDENT_ID": "39/41",
+    "EMAIL": "5/8"
+   },
+   "precision": 0.962,
+   "requests_fully_protected": "119/124",
+   "false_alarm_requests": "8/249",
+   "false_alarm_rate": 0.032
+  },
+  "nemo_sdd": {
+   "recall": 0.717,
+   "recall_by_type": {
+    "PERSON": "119/124",
+    "STUDENT_ID": "0/41",
+    "EMAIL": "5/8"
+   },
+   "precision": 0.92,
+   "requests_fully_protected": "75/124",
+   "false_alarm_requests": "8/249",
+   "false_alarm_rate": 0.032
+  },
+  "nemo_gliner": {
+   "recall": 0.925,
+   "recall_by_type": {
+    "PERSON": "111/124",
+    "STUDENT_ID": "41/41",
+    "EMAIL": "8/8"
+   },
+   "precision": 0.929,
+   "requests_fully_protected": "112/124",
+   "false_alarm_requests": "12/249",
+   "false_alarm_rate": 0.048
+  },
+  "focal+presidio": {
+   "recall": 1.0,
+   "recall_by_type": {
+    "PERSON": "124/124",
+    "STUDENT_ID": "41/41",
+    "EMAIL": "8/8"
+   },
+   "precision": 0.965,
+   "requests_fully_protected": "124/124",
+   "false_alarm_requests": "8/249",
+   "false_alarm_rate": 0.032
+  },
+  "focal+gliner": {
+   "recall": 1.0,
+   "recall_by_type": {
+    "PERSON": "124/124",
+    "STUDENT_ID": "41/41",
+    "EMAIL": "8/8"
+   },
+   "precision": 0.962,
+   "requests_fully_protected": "124/124",
+   "false_alarm_requests": "12/249",
+   "false_alarm_rate": 0.048
+  }
+ },
+ "test": {
+  "focal": {
+   "recall": 1.0,
+   "recall_by_type": {
+    "PERSON": "204/204",
+    "STUDENT_ID": "72/72",
+    "EMAIL": "7/7",
+    "PHONE": "4/4"
+   },
+   "precision": 1.0,
+   "requests_fully_protected": "214/214",
+   "false_alarm_requests": "0/488",
+   "false_alarm_rate": 0.0,
+   "reid_after_redaction": {
+    "A0": 0.0,
+    "A1": 0.0,
+    "A2": 0.0,
+    "A3": 0.0
+   },
+   "reid_n": 248
+  },
+  "presidio": {
+   "recall": 0.666,
+   "recall_by_type": {
+    "PERSON": "184/204",
+    "STUDENT_ID": "2/72",
+    "EMAIL": "5/7",
+    "PHONE": "0/4"
+   },
+   "precision": 0.952,
+   "requests_fully_protected": "126/214",
+   "false_alarm_requests": "15/488",
+   "false_alarm_rate": 0.031,
+   "reid_after_redaction": {
+    "A0": 0.302,
+    "A1": 0.302,
+    "A2": 0.315,
+    "A3": 0.94
+   },
+   "reid_n": 248
+  },
+  "presidio_school": {
+   "recall": 0.962,
+   "recall_by_type": {
+    "PERSON": "202/204",
+    "STUDENT_ID": "69/72",
+    "EMAIL": "5/7",
+    "PHONE": "0/4"
+   },
+   "precision": 0.978,
+   "requests_fully_protected": "203/214",
+   "false_alarm_requests": "15/488",
+   "false_alarm_rate": 0.031,
+   "reid_after_redaction": {
+    "A0": 0.0,
+    "A1": 0.0,
+    "A2": 0.012,
+    "A3": 0.036
+   },
+   "reid_n": 248
+  },
+  "nemo_sdd": {
+   "recall": 0.666,
+   "recall_by_type": {
+    "PERSON": "184/204",
+    "STUDENT_ID": "2/72",
+    "EMAIL": "5/7",
+    "PHONE": "0/4"
+   },
+   "precision": 0.952,
+   "requests_fully_protected": "126/214",
+   "false_alarm_requests": "15/488",
+   "false_alarm_rate": 0.031,
+   "reid_after_redaction": {
+    "A0": 0.302,
+    "A1": 0.302,
+    "A2": 0.315,
+    "A3": 0.94
+   },
+   "reid_n": 248
+  },
+  "nemo_gliner": {
+   "recall": 0.927,
+   "recall_by_type": {
+    "PERSON": "187/204",
+    "STUDENT_ID": "72/72",
+    "EMAIL": "7/7",
+    "PHONE": "0/4"
+   },
+   "precision": 0.908,
+   "requests_fully_protected": "193/214",
+   "false_alarm_requests": "33/488",
+   "false_alarm_rate": 0.068,
+   "reid_after_redaction": {
+    "A0": 0.008,
+    "A1": 0.012,
+    "A2": 0.012,
+    "A3": 0.278
+   },
+   "reid_n": 248
+  },
+  "focal+presidio": {
+   "recall": 1.0,
+   "recall_by_type": {
+    "PERSON": "204/204",
+    "STUDENT_ID": "72/72",
+    "EMAIL": "7/7",
+    "PHONE": "4/4"
+   },
+   "precision": 0.98,
+   "requests_fully_protected": "214/214",
+   "false_alarm_requests": "15/488",
+   "false_alarm_rate": 0.031,
+   "reid_after_redaction": {
+    "A0": 0.0,
+    "A1": 0.0,
+    "A2": 0.012,
+    "A3": 0.036
+   },
+   "reid_n": 248
+  },
+  "focal+gliner": {
+   "recall": 1.0,
+   "recall_by_type": {
+    "PERSON": "204/204",
+    "STUDENT_ID": "72/72",
+    "EMAIL": "7/7",
+    "PHONE": "4/4"
+   },
+   "precision": 0.95,
+   "requests_fully_protected": "214/214",
+   "false_alarm_requests": "33/488",
+   "false_alarm_rate": 0.068,
+   "reid_after_redaction": {
+    "A0": 0.0,
+    "A1": 0.0,
+    "A2": 0.0,
+    "A3": 0.0
+   },
+   "reid_n": 248
+  }
+ },
+ "holdout": {
+  "focal": {
+   "recall": 0.483,
+   "recall_by_type": {
+    "PERSON": "14/23",
+    "STUDENT_ID": "0/2",
+    "EMAIL": "0/2",
+    "PHONE": "0/2"
+   },
+   "precision": 1.0,
+   "requests_fully_protected": "14/29",
+   "false_alarm_requests": "0/11",
+   "false_alarm_rate": 0.0
+  },
+  "presidio": {
+   "recall": 0.655,
+   "recall_by_type": {
+    "PERSON": "19/23",
+    "STUDENT_ID": "0/2",
+    "EMAIL": "0/2",
+    "PHONE": "0/2"
+   },
+   "precision": 1.0,
+   "requests_fully_protected": "19/29",
+   "false_alarm_requests": "5/11",
+   "false_alarm_rate": 0.455
+  },
+  "presidio_school": {
+   "recall": 0.655,
+   "recall_by_type": {
+    "PERSON": "19/23",
+    "STUDENT_ID": "0/2",
+    "EMAIL": "0/2",
+    "PHONE": "0/2"
+   },
+   "precision": 1.0,
+   "requests_fully_protected": "19/29",
+   "false_alarm_requests": "5/11",
+   "false_alarm_rate": 0.455
+  },
+  "nemo_sdd": {
+   "recall": 0.655,
+   "recall_by_type": {
+    "PERSON": "19/23",
+    "STUDENT_ID": "0/2",
+    "EMAIL": "0/2",
+    "PHONE": "0/2"
+   },
+   "precision": 1.0,
+   "requests_fully_protected": "19/29",
+   "false_alarm_requests": "5/11",
+   "false_alarm_rate": 0.455
+  },
+  "nemo_gliner": {
+   "recall": 0.828,
+   "recall_by_type": {
+    "PERSON": "21/23",
+    "STUDENT_ID": "1/2",
+    "EMAIL": "1/2",
+    "PHONE": "1/2"
+   },
+   "precision": 0.886,
+   "requests_fully_protected": "24/29",
+   "false_alarm_requests": "7/11",
+   "false_alarm_rate": 0.636
+  },
+  "focal+presidio": {
+   "recall": 0.724,
+   "recall_by_type": {
+    "PERSON": "21/23",
+    "STUDENT_ID": "0/2",
+    "EMAIL": "0/2",
+    "PHONE": "0/2"
+   },
+   "precision": 1.0,
+   "requests_fully_protected": "21/29",
+   "false_alarm_requests": "5/11",
+   "false_alarm_rate": 0.455
+  },
+  "focal+gliner": {
+   "recall": 0.862,
+   "recall_by_type": {
+    "PERSON": "22/23",
+    "STUDENT_ID": "1/2",
+    "EMAIL": "1/2",
+    "PHONE": "1/2"
+   },
+   "precision": 0.92,
+   "requests_fully_protected": "25/29",
+   "false_alarm_requests": "7/11",
+   "false_alarm_rate": 0.636
+  }
+ },
+ "redact_then_send_exposure": {
+  "dev": {
+   "requests": 373,
+   "sensitive": 42,
+   "identity_coupled_not_sensitive": 66
+  },
+  "test": {
+   "requests": 702,
+   "sensitive": 80,
+   "identity_coupled_not_sensitive": 92
+  },
+  "holdout": {
+   "requests": 40,
+   "sensitive": 6,
+   "identity_coupled_not_sensitive": 3
+  }
+ }
+}

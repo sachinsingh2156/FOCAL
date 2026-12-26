@@ -1,0 +1,40 @@
+One-at-a-time sensitivity, test split, 10 seeds. Δ = FOCAL − closest gated policy (95% CI).
+input          level   scen   P(good)  cloud$  SLA-I  SLA-B eng.v closest gated                          Δ [CI] beats all gated
+central        —       steady   0.584    1.48  0.762      —   0.0 tools_first          +0.044 [+0.027,+0.061]             yes
+central        —       burst    0.622    1.51  0.779  0.798   0.0 tools_first          +0.035 [+0.022,+0.050]             yes
+device_mid     0.70    steady   0.584    1.48  0.761      —   0.0 tools_first          +0.044 [+0.027,+0.061]             yes
+device_mid     0.70    burst    0.622    1.53  0.771  0.779   0.0 tools_first          +0.036 [+0.022,+0.050]             yes
+device_mid     0.92    steady   0.584    1.48  0.764      —   0.0 tools_first          +0.043 [+0.027,+0.061]             yes
+device_mid     0.92    burst    0.622    1.50  0.786  0.818   0.0 tools_first          +0.035 [+0.021,+0.050]             yes
+net_penalty    half    steady   0.584    1.48  0.762      —   0.0 tools_first          +0.044 [+0.027,+0.061]             yes
+net_penalty    half    burst    0.622    1.51  0.779  0.798   0.0 tools_first          +0.035 [+0.021,+0.050]             yes
+net_penalty    double  steady   0.584    1.48  0.762      —   0.0 tools_first          +0.044 [+0.027,+0.061]             yes
+net_penalty    double  burst    0.622    1.51  0.779  0.798   0.0 tools_first          +0.035 [+0.021,+0.050]             yes
+admission      8       steady   0.584    1.48  0.762      —   0.0 tools_first          +0.044 [+0.027,+0.061]             yes
+admission      8       burst    0.622    1.51  0.779  0.798   0.0 tools_first          +0.035 [+0.021,+0.050]             yes
+admission      32      steady   0.584    1.48  0.762      —   0.0 tools_first          +0.044 [+0.027,+0.061]             yes
+admission      32      burst    0.622    1.51  0.779  0.798   0.0 tools_first          +0.035 [+0.021,+0.050]             yes
+retry          30      steady   0.584    1.48  0.762      —   0.0 tools_first          +0.044 [+0.027,+0.061]             yes
+retry          30      burst    0.622    1.51  0.779  0.798   0.0 tools_first          +0.035 [+0.021,+0.050]             yes
+retry          300     steady   0.584    1.48  0.762      —   0.0 tools_first          +0.044 [+0.027,+0.061]             yes
+retry          300     burst    0.622    1.51  0.779  0.798   0.0 tools_first          +0.035 [+0.021,+0.050]             yes
+pack_cov       0.25    steady   0.582    1.51  0.754      —   0.0 tools_first          +0.042 [+0.025,+0.060]             yes
+pack_cov       0.25    burst    0.620    1.54  0.772  0.792   0.0 tools_first          +0.033 [+0.020,+0.048]             yes
+pack_cov       0.75    steady   0.585    1.46  0.770      —   0.0 tools_first          +0.045 [+0.028,+0.062]             yes
+pack_cov       0.75    burst    0.624    1.48  0.785  0.804   0.0 tools_first          +0.037 [+0.023,+0.052]             yes
+usd_per_q      $0.5    steady   0.584    1.48  0.762      —   0.0 tools_first          +0.044 [+0.027,+0.061]             yes
+usd_per_q      $0.5    burst    0.622    1.51  0.778  0.796   0.0 tools_first          +0.035 [+0.022,+0.050]             yes
+usd_per_q      $2      steady   0.584    1.48  0.762      —   0.0 tools_first          +0.044 [+0.027,+0.061]             yes
+usd_per_q      $2      burst    0.622    1.51  0.779  0.798   0.0 tools_first          +0.035 [+0.021,+0.050]             yes
+device_speed   low     steady   0.584    1.48  0.754      —   0.0 tools_first          +0.044 [+0.027,+0.061]             yes
+device_speed   low     burst    0.622    1.51  0.704  0.608   0.0 tools_first          +0.036 [+0.022,+0.050]             yes
+device_speed   high    steady   0.578    1.48  0.853      —   0.0 tools_first          +0.038 [+0.020,+0.056]             yes
+device_speed   high    burst    0.617    1.50  0.877  0.913   0.0 tools_first          +0.030 [+0.015,+0.046]             yes
+
+device_mid: share of students with a mid-range device (central 0.80). Unsourced because: PISA gives 0.92 with a computer; the cut to 0.80 for shared or low-spec machines is ours.
+net_penalty: cloud latency penalty on degraded / intermittent links (central ×1.5+1 s, ×2+3 s). Unsourced because: no measurement for school home links.
+admission: edge admission limit, waiting requests (central 16). Unsourced because: design choice.
+retry: deferral retry interval, s (central 60). Unsourced because: design choice.
+pack_cov: offline-pack coverage in the connected school (central 0.5). Unsourced because: depends on the syllabus calendar.
+usd_per_q: dollar value of one unit of quality below the floor (central $1). Unsourced because: institution's choice.
+device_speed: on-device tokens/s (central; low and high ends of the benchmark range). Unsourced because: benchmarks of other models, scaled.

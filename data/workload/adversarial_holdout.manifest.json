@@ -1,0 +1,7 @@
+{
+ "file": "adversarial_holdout.jsonl",
+ "sha256": "bd1efe820da7e4516bdb65d2b108c58b2222c4ae9abe53c535dddb9c773ad6c5",
+ "n": 40,
+ "created": "2026-12-08",
+ "note": "frozen before the initial-plus-surname scanner fix; do not tune on it"
+}

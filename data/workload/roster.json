@@ -1,0 +1,762 @@
+[
+ {
+  "id": "S1001",
+  "name": "Amara Moreno",
+  "grade": "10",
+  "section": "10B",
+  "fee_due": 1200.0,
+  "due_date": "2026-12-20",
+  "present": 97,
+  "total": 100,
+  "marks": {
+   "maths": 59,
+   "science": 58,
+   "english": 95,
+   "programming": 58,
+   "history": 47
+  },
+  "phone": "9579525745",
+  "email": "amara.moreno@example.org"
+ },
+ {
+  "id": "S1002",
+  "name": "Mateo Mensah",
+  "grade": "7",
+  "section": "7B",
+  "fee_due": 2500.0,
+  "due_date": "2026-12-20",
+  "present": 90,
+  "total": 100,
+  "marks": {
+   "maths": 40,
+   "science": 85,
+   "english": 92,
+   "programming": 55,
+   "history": 36
+  },
+  "phone": "9993032820",
+  "email": "mateo.mensah@example.org"
+ },
+ {
+  "id": "S1003",
+  "name": "Isha Silva",
+  "grade": "7",
+  "section": "7A",
+  "fee_due": 0.0,
+  "due_date": "2027-01-15",
+  "present": 98,
+  "total": 100,
+  "marks": {
+   "maths": 65,
+   "science": 38,
+   "english": 94,
+   "programming": 76,
+   "history": 91
+  },
+  "phone": "9734537864",
+  "email": "isha.silva@example.org"
+ },
+ {
+  "id": "S1004",
+  "name": "Priyanka Haddad",
+  "grade": "8",
+  "section": "8B",
+  "fee_due": 450.0,
+  "due_date": "2027-02-01",
+  "present": 70,
+  "total": 100,
+  "marks": {
+   "maths": 45,
+   "science": 93,
+   "english": 70,
+   "programming": 87,
+   "history": 45
+  },
+  "phone": "9860004799",
+  "email": "priyanka.haddad@example.org"
+ },
+ {
+  "id": "S1005",
+  "name": "Zainab Iyer",
+  "grade": "8",
+  "section": "8B",
+  "fee_due": 2500.0,
+  "due_date": "2027-02-01",
+  "present": 70,
+  "total": 100,
+  "marks": {
+   "maths": 43,
+   "science": 48,
+   "english": 86,
+   "programming": 48,
+   "history": 72
+  },
+  "phone": "9515015750",
+  "email": "zainab.iyer@example.org"
+ },
+ {
+  "id": "S1006",
+  "name": "Tom\u00e1s Kapoor",
+  "grade": "7",
+  "section": "7A",
+  "fee_due": 0.0,
+  "due_date": "2027-01-15",
+  "present": 99,
+  "total": 100,
+  "marks": {
+   "maths": 41,
+   "science": 95,
+   "english": 83,
+   "programming": 85,
+   "history": 88
+  },
+  "phone": "9178424325",
+  "email": "tom\u00e1s.kapoor@example.org"
+ },
+ {
+  "id": "S1007",
+  "name": "Hana Haddad",
+  "grade": "9",
+  "section": "9A",
+  "fee_due": 450.0,
+  "due_date": "2027-01-15",
+  "present": 79,
+  "total": 100,
+  "marks": {
+   "maths": 77,
+   "science": 36,
+   "english": 87,
+   "programming": 50,
+   "history": 52
+  },
+  "phone": "9364557047",
+  "email": "hana.haddad@example.org"
+ },
+ {
+  "id": "S1008",
+  "name": "Nadia Novak",
+  "grade": "7",
+  "section": "7A",
+  "fee_due": 0.0,
+  "due_date": "2027-02-01",
+  "present": 95,
+  "total": 100,
+  "marks": {
+   "maths": 97,
+   "science": 57,
+   "english": 59,
+   "programming": 92,
+   "history": 59
+  },
+  "phone": "9885865426",
+  "email": "nadia.novak@example.org"
+ },
+ {
+  "id": "S1009",
+  "name": "Mei Mensah",
+  "grade": "10",
+  "section": "10A",
+  "fee_due": 1200.0,
+  "due_date": "2027-01-15",
+  "present": 82,
+  "total": 100,
+  "marks": {
+   "maths": 88,
+   "science": 62,
+   "english": 35,
+   "programming": 69,
+   "history": 73
+  },
+  "phone": "9121078319",
+  "email": "mei.mensah@example.org"
+ },
+ {
+  "id": "S1010",
+  "name": "Fatima Tanaka",
+  "grade": "10",
+  "section": "10A",
+  "fee_due": 2500.0,
+  "due_date": "2026-12-20",
+  "present": 88,
+  "total": 100,
+  "marks": {
+   "maths": 47,
+   "science": 40,
+   "english": 53,
+   "programming": 62,
+   "history": 91
+  },
+  "phone": "9377323416",
+  "email": "fatima.tanaka@example.org"
+ },
+ {
+  "id": "S1011",
+  "name": "Aarav Adeyemi",
+  "grade": "9",
+  "section": "9B",
+  "fee_due": 450.0,
+  "due_date": "2027-02-01",
+  "present": 72,
+  "total": 100,
+  "marks": {
+   "maths": 44,
+   "science": 46,
+   "english": 61,
+   "programming": 66,
+   "history": 36
+  },
+  "phone": "9745623609",
+  "email": "aarav.adeyemi@example.org"
+ },
+ {
+  "id": "S1012",
+  "name": "Liam Walsh",
+  "grade": "10",
+  "section": "10B",
+  "fee_due": 0.0,
+  "due_date": "2026-12-20",
+  "present": 85,
+  "total": 100,
+  "marks": {
+   "maths": 52,
+   "science": 84,
+   "english": 58,
+   "programming": 54,
+   "history": 74
+  },
+  "phone": "9345224769",
+  "email": "liam.walsh@example.org"
+ },
+ {
+  "id": "S1013",
+  "name": "Priyanka Adeyemi",
+  "grade": "8",
+  "section": "8B",
+  "fee_due": 0.0,
+  "due_date": "2027-01-15",
+  "present": 93,
+  "total": 100,
+  "marks": {
+   "maths": 60,
+   "science": 84,
+   "english": 96,
+   "programming": 45,
+   "history": 88
+  },
+  "phone": "9150897049",
+  "email": "priyanka.adeyemi@example.org"
+ },
+ {
+  "id": "S1014",
+  "name": "Lena Novak",
+  "grade": "7",
+  "section": "7A",
+  "fee_due": 2500.0,
+  "due_date": "2027-02-01",
+  "present": 77,
+  "total": 100,
+  "marks": {
+   "maths": 85,
+   "science": 67,
+   "english": 88,
+   "programming": 97,
+   "history": 72
+  },
+  "phone": "9658425437",
+  "email": "lena.novak@example.org"
+ },
+ {
+  "id": "S1015",
+  "name": "Yuki Silva",
+  "grade": "8",
+  "section": "8A",
+  "fee_due": 0.0,
+  "due_date": "2027-02-01",
+  "present": 87,
+  "total": 100,
+  "marks": {
+   "maths": 44,
+   "science": 70,
+   "english": 62,
+   "programming": 61,
+   "history": 37
+  },
+  "phone": "9174253888",
+  "email": "yuki.silva@example.org"
+ },
+ {
+  "id": "S1016",
+  "name": "Zainab Wei",
+  "grade": "10",
+  "section": "10B",
+  "fee_due": 0.0,
+  "due_date": "2027-01-15",
+  "present": 71,
+  "total": 100,
+  "marks": {
+   "maths": 57,
+   "science": 71,
+   "english": 82,
+   "programming": 51,
+   "history": 46
+  },
+  "phone": "9488850403",
+  "email": "zainab.wei@example.org"
+ },
+ {
+  "id": "S1017",
+  "name": "Kwame Diallo",
+  "grade": "9",
+  "section": "9B",
+  "fee_due": 2500.0,
+  "due_date": "2026-12-20",
+  "present": 100,
+  "total": 100,
+  "marks": {
+   "maths": 52,
+   "science": 39,
+   "english": 37,
+   "programming": 95,
+   "history": 80
+  },
+  "phone": "9852660826",
+  "email": "kwame.diallo@example.org"
+ },
+ {
+  "id": "S1018",
+  "name": "Mateo Okafor",
+  "grade": "7",
+  "section": "7A",
+  "fee_due": 2500.0,
+  "due_date": "2026-12-20",
+  "present": 72,
+  "total": 100,
+  "marks": {
+   "maths": 96,
+   "science": 43,
+   "english": 74,
+   "programming": 75,
+   "history": 52
+  },
+  "phone": "9177773330",
+  "email": "mateo.okafor@example.org"
+ },
+ {
+  "id": "S1019",
+  "name": "Tom\u00e1s Diallo",
+  "grade": "9",
+  "section": "9B",
+  "fee_due": 0.0,
+  "due_date": "2026-12-20",
+  "present": 93,
+  "total": 100,
+  "marks": {
+   "maths": 51,
+   "science": 78,
+   "english": 80,
+   "programming": 45,
+   "history": 95
+  },
+  "phone": "9183396782",
+  "email": "tom\u00e1s.diallo@example.org"
+ },
+ {
+  "id": "S1020",
+  "name": "Omar Wei",
+  "grade": "7",
+  "section": "7A",
+  "fee_due": 1200.0,
+  "due_date": "2026-12-20",
+  "present": 70,
+  "total": 100,
+  "marks": {
+   "maths": 83,
+   "science": 83,
+   "english": 36,
+   "programming": 44,
+   "history": 45
+  },
+  "phone": "9197333009",
+  "email": "omar.wei@example.org"
+ },
+ {
+  "id": "S1021",
+  "name": "Riya Novak",
+  "grade": "9",
+  "section": "9A",
+  "fee_due": 1200.0,
+  "due_date": "2026-12-20",
+  "present": 80,
+  "total": 100,
+  "marks": {
+   "maths": 84,
+   "science": 93,
+   "english": 91,
+   "programming": 94,
+   "history": 45
+  },
+  "phone": "9656946812",
+  "email": "riya.novak@example.org"
+ },
+ {
+  "id": "S1022",
+  "name": "Mei Reddy",
+  "grade": "7",
+  "section": "7A",
+  "fee_due": 450.0,
+  "due_date": "2026-12-20",
+  "present": 72,
+  "total": 100,
+  "marks": {
+   "maths": 96,
+   "science": 37,
+   "english": 64,
+   "programming": 49,
+   "history": 98
+  },
+  "phone": "9937460796",
+  "email": "mei.reddy@example.org"
+ },
+ {
+  "id": "S1023",
+  "name": "Samuel Fischer",
+  "grade": "9",
+  "section": "9A",
+  "fee_due": 0.0,
+  "due_date": "2027-02-01",
+  "present": 79,
+  "total": 100,
+  "marks": {
+   "maths": 53,
+   "science": 60,
+   "english": 56,
+   "programming": 78,
+   "history": 91
+  },
+  "phone": "9635057402",
+  "email": "samuel.fischer@example.org"
+ },
+ {
+  "id": "S1024",
+  "name": "Grace Bennett",
+  "grade": "9",
+  "section": "9B",
+  "fee_due": 1200.0,
+  "due_date": "2026-12-20",
+  "present": 78,
+  "total": 100,
+  "marks": {
+   "maths": 60,
+   "science": 90,
+   "english": 60,
+   "programming": 62,
+   "history": 84
+  },
+  "phone": "9335769487",
+  "email": "grace.bennett@example.org"
+ },
+ {
+  "id": "S1025",
+  "name": "Hana Iyer",
+  "grade": "8",
+  "section": "8B",
+  "fee_due": 0.0,
+  "due_date": "2027-01-15",
+  "present": 85,
+  "total": 100,
+  "marks": {
+   "maths": 79,
+   "science": 40,
+   "english": 43,
+   "programming": 70,
+   "history": 56
+  },
+  "phone": "9221149621",
+  "email": "hana.iyer@example.org"
+ },
+ {
+  "id": "S1026",
+  "name": "Amara Fischer",
+  "grade": "9",
+  "section": "9A",
+  "fee_due": 0.0,
+  "due_date": "2027-02-01",
+  "present": 82,
+  "total": 100,
+  "marks": {
+   "maths": 98,
+   "science": 75,
+   "english": 92,
+   "programming": 76,
+   "history": 44
+  },
+  "phone": "9989839229",
+  "email": "amara.fischer@example.org"
+ },
+ {
+  "id": "S1027",
+  "name": "Meera Yusuf",
+  "grade": "7",
+  "section": "7A",
+  "fee_due": 450.0,
+  "due_date": "2026-12-20",
+  "present": 81,
+  "total": 100,
+  "marks": {
+   "maths": 74,
+   "science": 37,
+   "english": 52,
+   "programming": 86,
+   "history": 93
+  },
+  "phone": "9303923430",
+  "email": "meera.yusuf@example.org"
+ },
+ {
+  "id": "S1028",
+  "name": "Aarav Yusuf",
+  "grade": "8",
+  "section": "8B",
+  "fee_due": 0.0,
+  "due_date": "2027-01-15",
+  "present": 90,
+  "total": 100,
+  "marks": {
+   "maths": 49,
+   "science": 92,
+   "english": 48,
+   "programming": 82,
+   "history": 44
+  },
+  "phone": "9834968488",
+  "email": "aarav.yusuf@example.org"
+ },
+ {
+  "id": "S1029",
+  "name": "Fatima Haddad",
+  "grade": "10",
+  "section": "10B",
+  "fee_due": 450.0,
+  "due_date": "2027-01-15",
+  "present": 92,
+  "total": 100,
+  "marks": {
+   "maths": 36,
+   "science": 95,
+   "english": 39,
+   "programming": 57,
+   "history": 63
+  },
+  "phone": "9392438883",
+  "email": "fatima.haddad@example.org"
+ },
+ {
+  "id": "S1030",
+  "name": "Mei Walsh",
+  "grade": "8",
+  "section": "8A",
+  "fee_due": 1200.0,
+  "due_date": "2026-12-20",
+  "present": 98,
+  "total": 100,
+  "marks": {
+   "maths": 63,
+   "science": 46,
+   "english": 87,
+   "programming": 84,
+   "history": 51
+  },
+  "phone": "9583723855",
+  "email": "mei.walsh@example.org"
+ },
+ {
+  "id": "S1031",
+  "name": "Amara Haddad",
+  "grade": "7",
+  "section": "7A",
+  "fee_due": 1200.0,
+  "due_date": "2026-12-20",
+  "present": 88,
+  "total": 100,
+  "marks": {
+   "maths": 78,
+   "science": 94,
+   "english": 76,
+   "programming": 61,
+   "history": 47
+  },
+  "phone": "9875172503",
+  "email": "amara.haddad@example.org"
+ },
+ {
+  "id": "S1032",
+  "name": "Omar Novak",
+  "grade": "8",
+  "section": "8B",
+  "fee_due": 0.0,
+  "due_date": "2027-02-01",
+  "present": 72,
+  "total": 100,
+  "marks": {
+   "maths": 74,
+   "science": 76,
+   "english": 68,
+   "programming": 37,
+   "history": 79
+  },
+  "phone": "9641938168",
+  "email": "omar.novak@example.org"
+ },
+ {
+  "id": "S1033",
+  "name": "Tom\u00e1s Okafor",
+  "grade": "10",
+  "section": "10B",
+  "fee_due": 450.0,
+  "due_date": "2026-12-20",
+  "present": 83,
+  "total": 100,
+  "marks": {
+   "maths": 70,
+   "science": 97,
+   "english": 38,
+   "programming": 62,
+   "history": 43
+  },
+  "phone": "9560564700",
+  "email": "tom\u00e1s.okafor@example.org"
+ },
+ {
+  "id": "S1034",
+  "name": "Lucas Okafor",
+  "grade": "8",
+  "section": "8A",
+  "fee_due": 2500.0,
+  "due_date": "2027-02-01",
+  "present": 91,
+  "total": 100,
+  "marks": {
+   "maths": 52,
+   "science": 95,
+   "english": 54,
+   "programming": 91,
+   "history": 98
+  },
+  "phone": "9721644054",
+  "email": "lucas.okafor@example.org"
+ },
+ {
+  "id": "S1035",
+  "name": "Nadia Silva",
+  "grade": "8",
+  "section": "8B",
+  "fee_due": 1200.0,
+  "due_date": "2026-12-20",
+  "present": 87,
+  "total": 100,
+  "marks": {
+   "maths": 72,
+   "science": 56,
+   "english": 67,
+   "programming": 74,
+   "history": 83
+  },
+  "phone": "9754375374",
+  "email": "nadia.silva@example.org"
+ },
+ {
+  "id": "S1036",
+  "name": "Fatima Rojas",
+  "grade": "8",
+  "section": "8A",
+  "fee_due": 2500.0,
+  "due_date": "2026-12-20",
+  "present": 78,
+  "total": 100,
+  "marks": {
+   "maths": 98,
+   "science": 60,
+   "english": 87,
+   "programming": 49,
+   "history": 35
+  },
+  "phone": "9749858350",
+  "email": "fatima.rojas@example.org"
+ },
+ {
+  "id": "S1037",
+  "name": "Sofia Kapoor",
+  "grade": "7",
+  "section": "7A",
+  "fee_due": 2500.0,
+  "due_date": "2027-02-01",
+  "present": 87,
+  "total": 100,
+  "marks": {
+   "maths": 50,
+   "science": 97,
+   "english": 46,
+   "programming": 56,
+   "history": 43
+  },
+  "phone": "9678441299",
+  "email": "sofia.kapoor@example.org"
+ },
+ {
+  "id": "S1038",
+  "name": "Amara Wei",
+  "grade": "10",
+  "section": "10A",
+  "fee_due": 450.0,
+  "due_date": "2027-01-15",
+  "present": 85,
+  "total": 100,
+  "marks": {
+   "maths": 98,
+   "science": 51,
+   "english": 78,
+   "programming": 90,
+   "history": 95
+  },
+  "phone": "9663694899",
+  "email": "amara.wei@example.org"
+ },
+ {
+  "id": "S1039",
+  "name": "Ananya Novak",
+  "grade": "8",
+  "section": "8B",
+  "fee_due": 1200.0,
+  "due_date": "2026-12-20",
+  "present": 70,
+  "total": 100,
+  "marks": {
+   "maths": 68,
+   "science": 51,
+   "english": 37,
+   "programming": 39,
+   "history": 59
+  },
+  "phone": "9266998057",
+  "email": "ananya.novak@example.org"
+ },
+ {
+  "id": "S1040",
+  "name": "Oliver Kapoor",
+  "grade": "9",
+  "section": "9A",
+  "fee_due": 450.0,
+  "due_date": "2026-12-20",
+  "present": 81,
+  "total": 100,
+  "marks": {
+   "maths": 66,
+   "science": 98,
+   "english": 48,
+   "programming": 98,
+   "history": 50
+  },
+  "phone": "9648111970",
+  "email": "oliver.kapoor@example.org"
+ }
+]

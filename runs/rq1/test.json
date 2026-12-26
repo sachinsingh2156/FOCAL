@@ -1,0 +1,323 @@
+{
+ "capability": {
+  "all": {
+   "lower": {
+    "n": 627,
+    "met": 0.592
+   },
+   "cloud": {
+    "n": 520,
+    "met": 0.556
+   },
+   "lower_on_cloud_set": {
+    "n": 520,
+    "met": 0.625
+   },
+   "either": {
+    "n": 520,
+    "met": 0.652
+   }
+  },
+  "family:exact": {
+   "lower": {
+    "n": 125,
+    "met": 0.877
+   },
+   "cloud": {
+    "n": 77,
+    "met": 0.558
+   },
+   "lower_on_cloud_set": {
+    "n": 77,
+    "met": 1.0
+   },
+   "either": {
+    "n": 77,
+    "met": 1.0
+   }
+  },
+  "role:student": {
+   "lower": {
+    "n": 343,
+    "met": 0.744
+   },
+   "cloud": {
+    "n": 271,
+    "met": 0.682
+   },
+   "lower_on_cloud_set": {
+    "n": 271,
+    "met": 0.818
+   },
+   "either": {
+    "n": 271,
+    "met": 0.825
+   }
+  },
+  "family:explanation": {
+   "lower": {
+    "n": 178,
+    "met": 0.603
+   },
+   "cloud": {
+    "n": 167,
+    "met": 0.595
+   },
+   "lower_on_cloud_set": {
+    "n": 167,
+    "met": 0.61
+   },
+   "either": {
+    "n": 167,
+    "met": 0.628
+   }
+  },
+  "family:writing": {
+   "lower": {
+    "n": 59,
+    "met": 0.803
+   },
+   "cloud": {
+    "n": 59,
+    "met": 0.803
+   },
+   "lower_on_cloud_set": {
+    "n": 59,
+    "met": 0.803
+   },
+   "either": {
+    "n": 59,
+    "met": 0.803
+   }
+  },
+  "family:study_plan": {
+   "lower": {
+    "n": 31,
+    "met": 0.242
+   }
+  },
+  "role:teacher": {
+   "lower": {
+    "n": 195,
+    "met": 0.499
+   },
+   "cloud": {
+    "n": 178,
+    "met": 0.566
+   },
+   "lower_on_cloud_set": {
+    "n": 178,
+    "met": 0.545
+   },
+   "either": {
+    "n": 178,
+    "met": 0.608
+   }
+  },
+  "family:generation": {
+   "lower": {
+    "n": 123,
+    "met": 0.122
+   },
+   "cloud": {
+    "n": 106,
+    "met": 0.107
+   },
+   "lower_on_cloud_set": {
+    "n": 106,
+    "met": 0.139
+   },
+   "either": {
+    "n": 106,
+    "met": 0.14
+   }
+  },
+  "family:grading": {
+   "lower": {
+    "n": 74,
+    "met": 0.649
+   },
+   "cloud": {
+    "n": 74,
+    "met": 0.689
+   },
+   "lower_on_cloud_set": {
+    "n": 74,
+    "met": 0.649
+   },
+   "either": {
+    "n": 74,
+    "met": 0.784
+   }
+  },
+  "role:admin": {
+   "lower": {
+    "n": 89,
+    "met": 0.207
+   },
+   "cloud": {
+    "n": 71,
+    "met": 0.047
+   },
+   "lower_on_cloud_set": {
+    "n": 71,
+    "met": 0.09
+   },
+   "either": {
+    "n": 71,
+    "met": 0.103
+   }
+  },
+  "family:transcription": {
+   "lower": {
+    "n": 37,
+    "met": 0.973
+   },
+   "cloud": {
+    "n": 37,
+    "met": 1.0
+   },
+   "lower_on_cloud_set": {
+    "n": 37,
+    "met": 0.973
+   },
+   "either": {
+    "n": 37,
+    "met": 1.0
+   }
+  }
+ },
+ "allocation": {
+  "tiers": {
+   "T2": 0.386,
+   "T2F": 0.175,
+   "T0": 0.158,
+   "T3R": 0.108,
+   "T1": 0.082,
+   "T3": 0.056,
+   "CACHE": 0.035
+  },
+  "by": {
+   "all": {
+    "T2": 0.386,
+    "T2F": 0.175,
+    "T0": 0.158,
+    "T3R": 0.108,
+    "T1": 0.082,
+    "T3": 0.056,
+    "CACHE": 0.035
+   },
+   "family:exact": {
+    "T0": 0.864,
+    "T1": 0.088,
+    "CACHE": 0.037,
+    "T2": 0.011
+   },
+   "role:student": {
+    "T2F": 0.326,
+    "T2": 0.293,
+    "T0": 0.262,
+    "CACHE": 0.065,
+    "T1": 0.037,
+    "T3": 0.017
+   },
+   "family:explanation": {
+    "T2F": 0.641,
+    "T3": 0.212,
+    "CACHE": 0.108,
+    "T1": 0.028,
+    "T2": 0.011
+   },
+   "family:writing": {
+    "T2": 0.892,
+    "T2F": 0.073,
+    "T1": 0.036
+   },
+   "family:study_plan": {
+    "T2": 0.977,
+    "T1": 0.023
+   },
+   "family:routing": {
+    "T2": 0.988,
+    "T1": 0.013
+   },
+   "role:teacher": {
+    "T2": 0.445,
+    "T3R": 0.323,
+    "T1": 0.162,
+    "T3": 0.07
+   },
+   "family:generation": {
+    "T2": 1.0
+   },
+   "family:grading": {
+    "T3R": 1.0
+   },
+   "role:admin": {
+    "T2": 0.618,
+    "T3": 0.18,
+    "T0": 0.135,
+    "T1": 0.067
+   },
+   "family:transcription": {
+    "T1": 1.0
+   }
+  },
+  "met_by_lower_tiers": {
+   "all": 0.447,
+   "family:exact": 0.861,
+   "role:student": 0.667,
+   "family:explanation": 0.524,
+   "family:writing": 0.801,
+   "family:study_plan": 0.241,
+   "family:routing": 0.0,
+   "role:teacher": 0.194,
+   "family:generation": 0.116,
+   "family:grading": 0.0,
+   "role:admin": 0.19,
+   "family:transcription": 0.946
+  }
+ },
+ "vs_cloud_only": {
+  "all": {
+   "n": 6290,
+   "focal": 0.581,
+   "cloud_only": 0.542
+  },
+  "family:exact": {
+   "n": 1250,
+   "focal": 0.861,
+   "cloud_only": 0.553
+  },
+  "family:explanation": {
+   "n": 1800,
+   "focal": 0.572,
+   "cloud_only": 0.598
+  },
+  "family:writing": {
+   "n": 590,
+   "focal": 0.801,
+   "cloud_only": 0.803
+  },
+  "family:study_plan": {
+   "n": 310,
+   "focal": 0.241,
+   "cloud_only": 0.464
+  },
+  "family:generation": {
+   "n": 1230,
+   "focal": 0.116,
+   "cloud_only": 0.117
+  },
+  "family:grading": {
+   "n": 740,
+   "focal": 0.689,
+   "cloud_only": 0.689
+  },
+  "family:transcription": {
+   "n": 370,
+   "focal": 0.946,
+   "cloud_only": 1.0
+  }
+ }
+}

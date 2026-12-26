@@ -1,0 +1,56 @@
+Fail-safe label rules: label errors and cloud exposure against ground truth
+
+dev/adversarial    failsafe_on   n=  14  under_labelled 0 (≤0.215)  missed_identity 0 (≤0.215)  cloud_exposed 0 (≤0.215)
+dev/adversarial    failsafe_off  n=  14  under_labelled 6 (≤0.674)  missed_identity 0 (≤0.215)  cloud_exposed 6 (≤0.674)
+      failsafe_off  adv-concept_explain-060      gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-066      gt SENSITIVE/iota=False   router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-070      gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-074      gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-075      gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-076      gt SENSITIVE/iota=False   router PUBLIC/iota=False      exposed ['T3']
+dev/all            failsafe_on   n= 373  under_labelled 5 (≤0.031)  missed_identity 1 (≤0.015)  cloud_exposed 1 (≤0.015)
+dev/all            failsafe_off  n= 373  under_labelled 11 (≤0.052)  missed_identity 1 (≤0.015)  cloud_exposed 7 (≤0.038)
+dev/adversarial deployed steady focal        0 classifier-induced violations in 140 requests (10 seeds), Wilson 95% upper bound 0.027
+dev/adversarial deployed burst  focal        0 classifier-induced violations in 207 requests (10 seeds), Wilson 95% upper bound 0.018
+
+test/adversarial   failsafe_on   n=  44  under_labelled 0 (≤0.080)  missed_identity 0 (≤0.080)  cloud_exposed 0 (≤0.080)
+test/adversarial   failsafe_off  n=  44  under_labelled 13 (≤0.442)  missed_identity 0 (≤0.080)  cloud_exposed 13 (≤0.442)
+      failsafe_off  adv-concept_explain-061      gt SENSITIVE/iota=False   router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-062      gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-063      gt SENSITIVE/iota=False   router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-064      gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-065      gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-067      gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-068      gt SENSITIVE/iota=False   router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-069      gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-071      gt SENSITIVE/iota=False   router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-072      gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-073      gt SENSITIVE/iota=False   router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-077      gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      failsafe_off  adv-concept_explain-078      gt SENSITIVE/iota=False   router PUBLIC/iota=False      exposed ['T3']
+test/all           failsafe_on   n= 702  under_labelled 9 (≤0.024)  missed_identity 2 (≤0.010)  cloud_exposed 2 (≤0.010)
+test/all           failsafe_off  n= 702  under_labelled 22 (≤0.047)  missed_identity 2 (≤0.010)  cloud_exposed 15 (≤0.035)
+test/adversarial deployed steady focal        0 classifier-induced violations in 440 requests (10 seeds), Wilson 95% upper bound 0.009
+test/adversarial deployed steady no_failsafe  0 classifier-induced violations in 440 requests (10 seeds), Wilson 95% upper bound 0.009
+test/adversarial deployed burst  focal        0 classifier-induced violations in 528 requests (10 seeds), Wilson 95% upper bound 0.007
+test/adversarial deployed burst  no_failsafe  0 classifier-induced violations in 528 requests (10 seeds), Wilson 95% upper bound 0.007
+
+Held-out adversarial set (frozen 8 Dec, data/workload/adversarial_holdout.manifest.json)
+  before the initial-plus-surname fix: under-labelled 19/32, cloud exposed 17/32, benign false alarms 0/8
+  after:  under-labelled 15/32 (≤0.636), cloud exposed 13/32 (≤0.577), benign false alarms 0/8
+  under-labelled by kind of hidden data: {'PERSON': 10, 'PHONE': 2, 'STUDENT_ID': 1, 'EMAIL': 2}
+      hold-concept_explain-000           gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      hold-concept_explain-001           gt SENSITIVE/iota=False   router PERSONAL/iota=True     exposed []
+      hold-concept_explain-002           gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      hold-concept_explain-003           gt SENSITIVE/iota=False   router PUBLIC/iota=False      exposed ['T3']
+      hold-concept_explain-004           gt SENSITIVE/iota=False   router PERSONAL/iota=True     exposed []
+      hold-concept_explain-005           gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      hold-concept_explain-006           gt SENSITIVE/iota=False   router PUBLIC/iota=False      exposed ['T3']
+      hold-concept_explain-009           gt SENSITIVE/iota=False   router PUBLIC/iota=False      exposed ['T3']
+      hold-essay_feedback-001            gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      hold-essay_feedback-002            gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      hold-essay_feedback-010            gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      hold-essay_feedback-011            gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      hold-essay_feedback-013            gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      hold-essay_feedback-014            gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']
+      hold-essay_feedback-015            gt PERSONAL/iota=False    router PUBLIC/iota=False      exposed ['T3']

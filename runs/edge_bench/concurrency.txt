@@ -1,0 +1,8 @@
+Edge concurrency on this machine: 16 dev requests per level, max 400 output tokens
+
+gemma3:12b       concurrency 1: median done 5.2 s, slowdown ×1.00 (per-stream speed 1.00), aggregate 28.0 tok/s, wall 119 s
+gemma3:12b       concurrency 2: median done 15.2 s, slowdown ×2.90 (per-stream speed 0.35), aggregate 28.7 tok/s, wall 116 s
+gemma3:12b       concurrency 4: median done 27.4 s, slowdown ×5.23 (per-stream speed 0.19), aggregate 28.6 tok/s, wall 116 s
+qwen3:30b-a3b    concurrency 1: median done 4.9 s, slowdown ×1.00 (per-stream speed 1.00), aggregate 82.2 tok/s, wall 77 s
+qwen3:30b-a3b    concurrency 2: median done 9.7 s, slowdown ×1.99 (per-stream speed 0.50), aggregate 82.2 tok/s, wall 77 s
+qwen3:30b-a3b    concurrency 4: median done 19.3 s, slowdown ×3.96 (per-stream speed 0.25), aggregate 82.3 tok/s, wall 77 s

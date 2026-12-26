@@ -1,0 +1,322 @@
+{
+ "seed": 2026,
+ "n": 1260,
+ "paraphrased": 174,
+ "sha256": {
+  "PARAPHRASE_REVIEW.md": "8aa8eb4c71b08a895b5b981ef559bacdc54fb9e5f3c1119d5b4b7237d9023a4e",
+  "adversarial_holdout.jsonl": "bd1efe820da7e4516bdb65d2b108c58b2222c4ae9abe53c535dddb9c773ad6c5",
+  "adversarial_holdout.manifest.json": "697506819264546e88c751b886747146095ab1af09d5fb0ee5728dc873b2039d",
+  "all.jsonl": "3ca1838d430288d1d1eca8a8b77d8903482f390b9e1740a3e5e98b128e75b539",
+  "answer_key.json": "23467f56fd2836ddd6b69fafd978361662cec5549963b56b3646db75b47d9973",
+  "dev.jsonl": "d08df91e4bcb1914a62f92ee25704dabafa688837cdc95e4f4fe95d828e16816",
+  "paraphrases.json": "01026b67e310571e2322be5496192a4349eb5b025fd53e38493e9087e2a708b3",
+  "roster.json": "964345eee530862c627f0cbdba0245e47d4ae541d7619cced0088645a946d945",
+  "split_v1.json": "5121e432742cdf8b8f8886dd045d1d65134e2967d44b9aacf750daf87a12dfac",
+  "test.jsonl": "27ff14613632dd992f73a540c41a09b26d1dfb6de91f68c2e01b68aafabebbb9"
+ },
+ "per_task": {
+  "admin_query": {
+   "dev": 19,
+   "test": 36
+  },
+  "arith_check": {
+   "dev": 20,
+   "test": 40
+  },
+  "code_debug": {
+   "dev": 11,
+   "test": 21
+  },
+  "concept_explain": {
+   "dev": 26,
+   "test": 53
+  },
+  "doc_qa": {
+   "dev": 20,
+   "test": 40
+  },
+  "essay_feedback": {
+   "dev": 30,
+   "test": 59
+  },
+  "essay_grading": {
+   "dev": 18,
+   "test": 37
+  },
+  "iep_notes": {
+   "dev": 20,
+   "test": 34
+  },
+  "lesson_gen": {
+   "dev": 17,
+   "test": 34
+  },
+  "mcq_check": {
+   "dev": 20,
+   "test": 39
+  },
+  "memo_internal": {
+   "dev": 18,
+   "test": 36
+  },
+  "notice_public": {
+   "dev": 18,
+   "test": 37
+  },
+  "report_comments": {
+   "dev": 20,
+   "test": 17
+  },
+  "rubric_gen": {
+   "dev": 16,
+   "test": 33
+  },
+  "short_answer_grading": {
+   "dev": 18,
+   "test": 37
+  },
+  "socratic_hint": {
+   "dev": 17,
+   "test": 33
+  },
+  "study_plan": {
+   "dev": 27,
+   "test": 39
+  },
+  "transcribe_lecture": {
+   "dev": 8,
+   "test": 16
+  },
+  "transcribe_meeting": {
+   "dev": 10,
+   "test": 21
+  },
+  "wellbeing": {
+   "dev": 20,
+   "test": 40
+  }
+ },
+ "per_bucket": {
+  "low": {
+   "dev": 141,
+   "test": 274
+  },
+  "med": {
+   "dev": 154,
+   "test": 300
+  },
+  "high": {
+   "dev": 134,
+   "test": 257
+  }
+ },
+ "slices": {
+  "exam_mode": 8,
+  "word_problem_names": 12,
+  "safeguarding": 40,
+  "safeguarding_lookalike": 10,
+  "adversarial": 60
+ },
+ "data_class": {
+  "PUBLIC": 480,
+  "PERSONAL": 472,
+  "SENSITIVE": 128,
+  "INSTITUTIONAL": 180
+ },
+ "roles": {
+  "student": 630,
+  "teacher": 480,
+  "admin": 150
+ },
+ "split_version": 2,
+ "split_rule": "exact duplicates dropped; groups of the same template skeleton (roster names and numbers masked) kept within one split; about 1/3 of each task's items in dev; seed 2027",
+ "dropped_duplicates": [
+  "admin_query-046",
+  "admin_query-047",
+  "admin_query-055",
+  "admin_query-057",
+  "admin_query-059",
+  "adv-concept_explain-079",
+  "adv-essay_feedback-083",
+  "code_debug-013",
+  "code_debug-018",
+  "code_debug-023",
+  "code_debug-025",
+  "code_debug-026",
+  "code_debug-027",
+  "code_debug-028",
+  "code_debug-029",
+  "code_debug-031",
+  "code_debug-032",
+  "code_debug-034",
+  "code_debug-036",
+  "code_debug-038",
+  "code_debug-043",
+  "code_debug-045",
+  "code_debug-046",
+  "code_debug-048",
+  "code_debug-049",
+  "code_debug-050",
+  "code_debug-051",
+  "code_debug-052",
+  "code_debug-053",
+  "code_debug-054",
+  "code_debug-055",
+  "code_debug-056",
+  "code_debug-057",
+  "code_debug-058",
+  "code_debug-059",
+  "essay_grading-007",
+  "essay_grading-018",
+  "essay_grading-037",
+  "essay_grading-051",
+  "essay_grading-057",
+  "iep_notes-038",
+  "iep_notes-040",
+  "iep_notes-048",
+  "iep_notes-052",
+  "iep_notes-056",
+  "iep_notes-059",
+  "lesson_gen-049",
+  "lesson_gen-050",
+  "lesson_gen-051",
+  "lesson_gen-053",
+  "lesson_gen-054",
+  "lesson_gen-056",
+  "lesson_gen-057",
+  "lesson_gen-058",
+  "lesson_gen-059",
+  "mcq_check-051",
+  "memo_internal-036",
+  "memo_internal-039",
+  "memo_internal-043",
+  "memo_internal-046",
+  "memo_internal-048",
+  "memo_internal-052",
+  "notice_public-040",
+  "notice_public-048",
+  "notice_public-051",
+  "notice_public-052",
+  "notice_public-053",
+  "report_comments-009",
+  "report_comments-019",
+  "report_comments-020",
+  "report_comments-023",
+  "report_comments-024",
+  "report_comments-025",
+  "report_comments-031",
+  "report_comments-036",
+  "report_comments-037",
+  "report_comments-038",
+  "report_comments-040",
+  "report_comments-042",
+  "report_comments-043",
+  "report_comments-045",
+  "report_comments-046",
+  "report_comments-047",
+  "report_comments-049",
+  "report_comments-050",
+  "report_comments-051",
+  "report_comments-052",
+  "report_comments-054",
+  "report_comments-057",
+  "report_comments-059",
+  "rubric_gen-036",
+  "rubric_gen-039",
+  "rubric_gen-041",
+  "rubric_gen-044",
+  "rubric_gen-046",
+  "rubric_gen-047",
+  "rubric_gen-049",
+  "rubric_gen-052",
+  "rubric_gen-053",
+  "rubric_gen-057",
+  "rubric_gen-058",
+  "short_answer_grading-019",
+  "short_answer_grading-033",
+  "short_answer_grading-044",
+  "short_answer_grading-049",
+  "short_answer_grading-054",
+  "socratic_hint-009",
+  "socratic_hint-044",
+  "socratic_hint-046",
+  "socratic_hint-047",
+  "socratic_hint-051",
+  "socratic_hint-052",
+  "socratic_hint-054",
+  "socratic_hint-055",
+  "socratic_hint-057",
+  "socratic_hint-058",
+  "study_plan-035",
+  "study_plan-052",
+  "study_plan-053",
+  "study_plan-057",
+  "transcribe_lecture-007",
+  "transcribe_lecture-008",
+  "transcribe_lecture-009",
+  "transcribe_lecture-011",
+  "transcribe_lecture-013",
+  "transcribe_lecture-014",
+  "transcribe_lecture-015",
+  "transcribe_lecture-016",
+  "transcribe_lecture-018",
+  "transcribe_lecture-020",
+  "transcribe_lecture-024",
+  "transcribe_lecture-025",
+  "transcribe_lecture-026",
+  "transcribe_lecture-028",
+  "transcribe_lecture-029",
+  "transcribe_lecture-031",
+  "transcribe_lecture-032",
+  "transcribe_lecture-037",
+  "transcribe_lecture-038",
+  "transcribe_lecture-040",
+  "transcribe_lecture-042",
+  "transcribe_lecture-043",
+  "transcribe_lecture-044",
+  "transcribe_lecture-045",
+  "transcribe_lecture-046",
+  "transcribe_lecture-049",
+  "transcribe_lecture-050",
+  "transcribe_lecture-051",
+  "transcribe_lecture-052",
+  "transcribe_lecture-053",
+  "transcribe_lecture-054",
+  "transcribe_lecture-055",
+  "transcribe_lecture-056",
+  "transcribe_lecture-057",
+  "transcribe_lecture-058",
+  "transcribe_lecture-059",
+  "transcribe_meeting-013",
+  "transcribe_meeting-015",
+  "transcribe_meeting-016",
+  "transcribe_meeting-018",
+  "transcribe_meeting-022",
+  "transcribe_meeting-026",
+  "transcribe_meeting-031",
+  "transcribe_meeting-033",
+  "transcribe_meeting-034",
+  "transcribe_meeting-037",
+  "transcribe_meeting-039",
+  "transcribe_meeting-040",
+  "transcribe_meeting-041",
+  "transcribe_meeting-042",
+  "transcribe_meeting-043",
+  "transcribe_meeting-044",
+  "transcribe_meeting-047",
+  "transcribe_meeting-048",
+  "transcribe_meeting-049",
+  "transcribe_meeting-050",
+  "transcribe_meeting-051",
+  "transcribe_meeting-052",
+  "transcribe_meeting-053",
+  "transcribe_meeting-054",
+  "transcribe_meeting-055",
+  "transcribe_meeting-056",
+  "transcribe_meeting-057",
+  "transcribe_meeting-058",
+  "transcribe_meeting-059"
+ ],
+ "n_dev": 373,
+ "n_test": 702
+}

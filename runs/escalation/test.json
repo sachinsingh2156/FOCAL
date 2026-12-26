@@ -1,0 +1,656 @@
+{
+ "split": "test",
+ "bar": 0.5,
+ "boundaries": {
+  "T1->T2F": {
+   "n": 627,
+   "pos_rate": {
+    "T1_needs_escalation": 0.072,
+    "T2_untrustworthy": 0.584,
+    "T3_large_success": 0.45
+   },
+   "always_small": 0.405,
+   "always_large": 0.434,
+   "oracle": 0.469,
+   "headroom": 0.034,
+   "verifier_escalation_rate": 0.684,
+   "signals": {
+    "conf": {
+     "T1_needs_escalation": [
+      0.525,
+      0.441,
+      0.607
+     ],
+     "T2_untrustworthy": [
+      0.707,
+      0.662,
+      0.749
+     ],
+     "T3_large_success": [
+      0.328,
+      0.283,
+      0.371
+     ],
+     "T2_within_family": 0.808,
+     "p_good_at_r": 0.433
+    },
+    "verifier": {
+     "T1_needs_escalation": [
+      0.55,
+      0.48,
+      0.609
+     ],
+     "T2_untrustworthy": [
+      0.676,
+      0.64,
+      0.711
+     ],
+     "T3_large_success": [
+      0.362,
+      0.325,
+      0.396
+     ],
+     "T2_within_family": 0.735,
+     "p_good_at_r": 0.439
+    },
+    "length": {
+     "T1_needs_escalation": [
+      0.301,
+      0.239,
+      0.364
+     ],
+     "T2_untrustworthy": [
+      0.647,
+      0.602,
+      0.69
+     ],
+     "T3_large_success": [
+      0.326,
+      0.285,
+      0.368
+     ],
+     "T2_within_family": 0.51,
+     "p_good_at_r": 0.415
+    },
+    "difficulty_raw": {
+     "T1_needs_escalation": [
+      0.75,
+      0.68,
+      0.816
+     ],
+     "T2_untrustworthy": [
+      0.25,
+      0.213,
+      0.289
+     ],
+     "T3_large_success": [
+      0.793,
+      0.758,
+      0.827
+     ],
+     "T2_within_family": 0.207,
+     "p_good_at_r": 0.433
+    },
+    "difficulty_cal": {
+     "T1_needs_escalation": [
+      0.362,
+      0.298,
+      0.429
+     ],
+     "T2_untrustworthy": [
+      0.753,
+      0.713,
+      0.788
+     ],
+     "T3_large_success": [
+      0.223,
+      0.19,
+      0.26
+     ],
+     "T2_within_family": 0.5,
+     "p_good_at_r": 0.411
+    },
+    "task_conf": {
+     "T1_needs_escalation": [
+      0.525,
+      0.441,
+      0.61
+     ],
+     "T2_untrustworthy": [
+      0.562,
+      0.519,
+      0.604
+     ],
+     "T3_large_success": [
+      0.448,
+      0.405,
+      0.492
+     ],
+     "T2_within_family": 0.768,
+     "p_good_at_r": 0.426
+    }
+   },
+   "random_at_r": 0.425
+  },
+  "T2F->T2": {
+   "n": 622,
+   "pos_rate": {
+    "T1_needs_escalation": 0.037,
+    "T2_untrustworthy": 0.547,
+    "T3_large_success": 0.436
+   },
+   "always_small": 0.438,
+   "always_large": 0.426,
+   "oracle": 0.477,
+   "headroom": 0.051,
+   "verifier_escalation_rate": 0.201,
+   "signals": {
+    "conf": {
+     "T1_needs_escalation": [
+      0.402,
+      0.3,
+      0.504
+     ],
+     "T2_untrustworthy": [
+      0.708,
+      0.665,
+      0.745
+     ],
+     "T3_large_success": [
+      0.313,
+      0.272,
+      0.354
+     ],
+     "T2_within_family": 0.775,
+     "p_good_at_r": 0.441
+    },
+    "verifier": {
+     "T1_needs_escalation": [
+      0.509,
+      0.426,
+      0.599
+     ],
+     "T2_untrustworthy": [
+      0.554,
+      0.524,
+      0.586
+     ],
+     "T3_large_success": [
+      0.436,
+      0.406,
+      0.465
+     ],
+     "T2_within_family": 0.648,
+     "p_good_at_r": 0.428
+    },
+    "length": {
+     "T1_needs_escalation": [
+      0.344,
+      0.251,
+      0.436
+     ],
+     "T2_untrustworthy": [
+      0.715,
+      0.675,
+      0.757
+     ],
+     "T3_large_success": [
+      0.311,
+      0.271,
+      0.353
+     ],
+     "T2_within_family": 0.652,
+     "p_good_at_r": 0.446
+    },
+    "difficulty_raw": {
+     "T1_needs_escalation": [
+      0.675,
+      0.578,
+      0.757
+     ],
+     "T2_untrustworthy": [
+      0.207,
+      0.172,
+      0.242
+     ],
+     "T3_large_success": [
+      0.798,
+      0.762,
+      0.831
+     ],
+     "T2_within_family": 0.157,
+     "p_good_at_r": 0.432
+    },
+    "difficulty_cal": {
+     "T1_needs_escalation": [
+      0.437,
+      0.345,
+      0.522
+     ],
+     "T2_untrustworthy": [
+      0.773,
+      0.737,
+      0.806
+     ],
+     "T3_large_success": [
+      0.268,
+      0.231,
+      0.305
+     ],
+     "T2_within_family": 0.5,
+     "p_good_at_r": 0.447
+    },
+    "task_conf": {
+     "T1_needs_escalation": [
+      0.487,
+      0.372,
+      0.604
+     ],
+     "T2_untrustworthy": [
+      0.551,
+      0.508,
+      0.592
+     ],
+     "T3_large_success": [
+      0.407,
+      0.367,
+      0.45
+     ],
+     "T2_within_family": 0.789,
+     "p_good_at_r": 0.428
+    }
+   },
+   "random_at_r": 0.435
+  },
+  "T2->T3": {
+   "n": 520,
+   "pos_rate": {
+    "T1_needs_escalation": 0.09,
+    "T2_untrustworthy": 0.49,
+    "T3_large_success": 0.579
+   },
+   "always_small": 0.486,
+   "always_large": 0.546,
+   "oracle": 0.57,
+   "headroom": 0.023,
+   "verifier_escalation_rate": 0.24,
+   "signals": {
+    "conf": {
+     "T1_needs_escalation": [
+      0.485,
+      0.392,
+      0.574
+     ],
+     "T2_untrustworthy": [
+      0.746,
+      0.703,
+      0.786
+     ],
+     "T3_large_success": [
+      0.248,
+      0.207,
+      0.289
+     ],
+     "T2_within_family": 0.773,
+     "p_good_at_r": 0.499
+    },
+    "verifier": {
+     "T1_needs_escalation": [
+      0.602,
+      0.529,
+      0.674
+     ],
+     "T2_untrustworthy": [
+      0.607,
+      0.572,
+      0.643
+     ],
+     "T3_large_success": [
+      0.416,
+      0.377,
+      0.454
+     ],
+     "T2_within_family": 0.702,
+     "p_good_at_r": 0.514
+    },
+    "length": {
+     "T1_needs_escalation": [
+      0.631,
+      0.55,
+      0.706
+     ],
+     "T2_untrustworthy": [
+      0.691,
+      0.646,
+      0.736
+     ],
+     "T3_large_success": [
+      0.352,
+      0.302,
+      0.405
+     ],
+     "T2_within_family": 0.598,
+     "p_good_at_r": 0.507
+    },
+    "difficulty_raw": {
+     "T1_needs_escalation": [
+      0.596,
+      0.503,
+      0.684
+     ],
+     "T2_untrustworthy": [
+      0.237,
+      0.195,
+      0.28
+     ],
+     "T3_large_success": [
+      0.79,
+      0.748,
+      0.831
+     ],
+     "T2_within_family": 0.195,
+     "p_good_at_r": 0.511
+    },
+    "difficulty_cal": {
+     "T1_needs_escalation": [
+      0.338,
+      0.28,
+      0.399
+     ],
+     "T2_untrustworthy": [
+      0.742,
+      0.699,
+      0.782
+     ],
+     "T3_large_success": [
+      0.2,
+      0.164,
+      0.24
+     ],
+     "T2_within_family": 0.5,
+     "p_good_at_r": 0.481
+    },
+    "task_conf": {
+     "T1_needs_escalation": [
+      0.663,
+      0.598,
+      0.723
+     ],
+     "T2_untrustworthy": [
+      0.671,
+      0.628,
+      0.713
+     ],
+     "T3_large_success": [
+      0.378,
+      0.335,
+      0.422
+     ],
+     "T2_within_family": 0.827,
+     "p_good_at_r": 0.513
+    }
+   },
+   "random_at_r": 0.5
+  },
+  "T1->T2": {
+   "n": 627,
+   "pos_rate": {
+    "T1_needs_escalation": 0.053,
+    "T2_untrustworthy": 0.584,
+    "T3_large_success": 0.432
+   },
+   "always_small": 0.405,
+   "always_large": 0.424,
+   "oracle": 0.458,
+   "headroom": 0.034,
+   "verifier_escalation_rate": 0.684,
+   "signals": {
+    "conf": {
+     "T1_needs_escalation": [
+      0.496,
+      0.402,
+      0.587
+     ],
+     "T2_untrustworthy": [
+      0.707,
+      0.663,
+      0.751
+     ],
+     "T3_large_success": [
+      0.338,
+      0.297,
+      0.38
+     ],
+     "T2_within_family": 0.808,
+     "p_good_at_r": 0.434
+    },
+    "verifier": {
+     "T1_needs_escalation": [
+      0.523,
+      0.441,
+      0.603
+     ],
+     "T2_untrustworthy": [
+      0.676,
+      0.639,
+      0.712
+     ],
+     "T3_large_success": [
+      0.365,
+      0.33,
+      0.402
+     ],
+     "T2_within_family": 0.735,
+     "p_good_at_r": 0.437
+    },
+    "length": {
+     "T1_needs_escalation": [
+      0.394,
+      0.322,
+      0.468
+     ],
+     "T2_untrustworthy": [
+      0.647,
+      0.606,
+      0.689
+     ],
+     "T3_large_success": [
+      0.375,
+      0.331,
+      0.418
+     ],
+     "T2_within_family": 0.51,
+     "p_good_at_r": 0.437
+    },
+    "difficulty_raw": {
+     "T1_needs_escalation": [
+      0.688,
+      0.601,
+      0.772
+     ],
+     "T2_untrustworthy": [
+      0.25,
+      0.213,
+      0.288
+     ],
+     "T3_large_success": [
+      0.797,
+      0.763,
+      0.831
+     ],
+     "T2_within_family": 0.207,
+     "p_good_at_r": 0.425
+    },
+    "difficulty_cal": {
+     "T1_needs_escalation": [
+      0.384,
+      0.307,
+      0.458
+     ],
+     "T2_untrustworthy": [
+      0.753,
+      0.717,
+      0.787
+     ],
+     "T3_large_success": [
+      0.265,
+      0.227,
+      0.307
+     ],
+     "T2_within_family": 0.5,
+     "p_good_at_r": 0.426
+    },
+    "task_conf": {
+     "T1_needs_escalation": [
+      0.473,
+      0.388,
+      0.563
+     ],
+     "T2_untrustworthy": [
+      0.562,
+      0.52,
+      0.606
+     ],
+     "T3_large_success": [
+      0.407,
+      0.367,
+      0.447
+     ],
+     "T2_within_family": 0.768,
+     "p_good_at_r": 0.408
+    }
+   },
+   "random_at_r": 0.418
+  },
+  "T2F->T3": {
+   "n": 515,
+   "pos_rate": {
+    "T1_needs_escalation": 0.066,
+    "T2_untrustworthy": 0.464,
+    "T3_large_success": 0.584
+   },
+   "always_small": 0.504,
+   "always_large": 0.55,
+   "oracle": 0.565,
+   "headroom": 0.015,
+   "verifier_escalation_rate": 0.231,
+   "signals": {
+    "conf": {
+     "T1_needs_escalation": [
+      0.447,
+      0.375,
+      0.524
+     ],
+     "T2_untrustworthy": [
+      0.704,
+      0.659,
+      0.749
+     ],
+     "T3_large_success": [
+      0.284,
+      0.242,
+      0.328
+     ],
+     "T2_within_family": 0.757,
+     "p_good_at_r": 0.51
+    },
+    "verifier": {
+     "T1_needs_escalation": [
+      0.534,
+      0.454,
+      0.615
+     ],
+     "T2_untrustworthy": [
+      0.612,
+      0.575,
+      0.647
+     ],
+     "T3_large_success": [
+      0.39,
+      0.351,
+      0.43
+     ],
+     "T2_within_family": 0.696,
+     "p_good_at_r": 0.518
+    },
+    "length": {
+     "T1_needs_escalation": [
+      0.351,
+      0.275,
+      0.425
+     ],
+     "T2_untrustworthy": [
+      0.703,
+      0.656,
+      0.751
+     ],
+     "T3_large_success": [
+      0.272,
+      0.222,
+      0.322
+     ],
+     "T2_within_family": 0.659,
+     "p_good_at_r": 0.511
+    },
+    "difficulty_raw": {
+     "T1_needs_escalation": [
+      0.655,
+      0.563,
+      0.741
+     ],
+     "T2_untrustworthy": [
+      0.24,
+      0.199,
+      0.285
+     ],
+     "T3_large_success": [
+      0.791,
+      0.746,
+      0.83
+     ],
+     "T2_within_family": 0.173,
+     "p_good_at_r": 0.522
+    },
+    "difficulty_cal": {
+     "T1_needs_escalation": [
+      0.393,
+      0.314,
+      0.475
+     ],
+     "T2_untrustworthy": [
+      0.779,
+      0.74,
+      0.815
+     ],
+     "T3_large_success": [
+      0.192,
+      0.158,
+      0.226
+     ],
+     "T2_within_family": 0.5,
+     "p_good_at_r": 0.51
+    },
+    "task_conf": {
+     "T1_needs_escalation": [
+      0.525,
+      0.434,
+      0.615
+     ],
+     "T2_untrustworthy": [
+      0.624,
+      0.577,
+      0.666
+     ],
+     "T3_large_success": [
+      0.378,
+      0.336,
+      0.425
+     ],
+     "T2_within_family": 0.779,
+     "p_good_at_r": 0.518
+    }
+   },
+   "random_at_r": 0.514
+  }
+ }
+}

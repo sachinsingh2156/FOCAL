@@ -1,0 +1,52 @@
+RQ5 escalation signals, dev split (correct = calibrated P(good) ≥ 0.5); AUROC [bootstrap 95% CI], higher signal = escalate
+
+== T1 → T2F: n=389; correct small 0.35, large 0.40; needs-escalation 0.09
+   P(good): always-small 0.390, always-large 0.439, oracle 0.475, headroom (oracle − always-large) +0.036
+   at the verifier's escalation rate r = 0.54: random 0.416
+   conf            T1 0.444 [0.35,0.54]  T2 0.817 [0.77,0.86]  T3 0.204 [0.16,0.25]  T2 within-family 0.728  P(good)@r 0.413
+   verifier        T1 0.560 [0.48,0.64]  T2 0.687 [0.64,0.74]  T3 0.362 [0.31,0.41]  T2 within-family 0.676  P(good)@r 0.435
+   length          T1 0.304 [0.23,0.39]  T2 0.789 [0.74,0.83]  T3 0.194 [0.15,0.24]  T2 within-family 0.62  P(good)@r 0.407
+   difficulty_raw  T1 0.709 [0.61,0.80]  T2 0.420 [0.37,0.48]  T3 0.630 [0.57,0.69]  T2 within-family 0.353  P(good)@r 0.432
+   difficulty_cal  T1 0.416 [0.33,0.50]  T2 0.840 [0.80,0.88]  T3 0.174 [0.14,0.22]  T2 within-family 0.474  P(good)@r 0.425
+   task_conf       T1 0.496 [0.40,0.59]  T2 0.491 [0.44,0.55]  T3 0.508 [0.45,0.56]  T2 within-family 0.681  P(good)@r 0.414
+
+== T2F → T2: n=383; correct small 0.41, large 0.39; needs-escalation 0.06
+   P(good): always-small 0.446, always-large 0.436, oracle 0.501, headroom (oracle − always-large) +0.065
+   at the verifier's escalation rate r = 0.17: random 0.444
+   conf            T1 0.338 [0.25,0.44]  T2 0.834 [0.79,0.87]  T3 0.189 [0.15,0.23]  T2 within-family 0.73  P(good)@r 0.447
+   verifier        T1 0.613 [0.51,0.73]  T2 0.506 [0.47,0.54]  T3 0.527 [0.49,0.57]  T2 within-family 0.638  P(good)@r 0.459
+   length          T1 0.290 [0.21,0.37]  T2 0.822 [0.78,0.86]  T3 0.191 [0.15,0.23]  T2 within-family 0.673  P(good)@r 0.450
+   difficulty_raw  T1 0.526 [0.37,0.67]  T2 0.371 [0.32,0.43]  T3 0.619 [0.56,0.67]  T2 within-family 0.267  P(good)@r 0.440
+   difficulty_cal  T1 0.427 [0.34,0.52]  T2 0.852 [0.81,0.89]  T3 0.223 [0.18,0.27]  T2 within-family 0.462  P(good)@r 0.450
+   task_conf       T1 0.347 [0.24,0.46]  T2 0.489 [0.43,0.55]  T3 0.426 [0.37,0.48]  T2 within-family 0.736  P(good)@r 0.431
+
+== T2 → T3: n=313; correct small 0.46, large 0.52; needs-escalation 0.10
+   P(good): always-small 0.496, always-large 0.548, oracle 0.594, headroom (oracle − always-large) +0.046
+   at the verifier's escalation rate r = 0.35: random 0.514
+   conf            T1 0.478 [0.36,0.61]  T2 0.776 [0.72,0.83]  T3 0.229 [0.18,0.29]  T2 within-family 0.729  P(good)@r 0.509
+   verifier        T1 0.708 [0.62,0.79]  T2 0.498 [0.44,0.55]  T3 0.545 [0.49,0.59]  T2 within-family 0.714  P(good)@r 0.541
+   length          T1 0.683 [0.59,0.77]  T2 0.711 [0.65,0.77]  T3 0.385 [0.32,0.45]  T2 within-family 0.615  P(good)@r 0.539
+   difficulty_raw  T1 0.582 [0.48,0.69]  T2 0.444 [0.38,0.51]  T3 0.591 [0.53,0.65]  T2 within-family 0.237  P(good)@r 0.515
+   difficulty_cal  T1 0.230 [0.16,0.30]  T2 0.776 [0.72,0.82]  T3 0.123 [0.09,0.16]  T2 within-family 0.5  P(good)@r 0.490
+   task_conf       T1 0.669 [0.60,0.74]  T2 0.644 [0.58,0.70]  T3 0.439 [0.38,0.50]  T2 within-family 0.772  P(good)@r 0.529
+
+== T1 → T2: n=389; correct small 0.35, large 0.39; needs-escalation 0.08
+   P(good): always-small 0.390, always-large 0.431, oracle 0.475, headroom (oracle − always-large) +0.044
+   at the verifier's escalation rate r = 0.54: random 0.412
+   conf            T1 0.352 [0.28,0.44]  T2 0.817 [0.77,0.86]  T3 0.207 [0.16,0.25]  T2 within-family 0.728  P(good)@r 0.408
+   verifier        T1 0.480 [0.39,0.57]  T2 0.687 [0.64,0.73]  T3 0.350 [0.30,0.40]  T2 within-family 0.676  P(good)@r 0.426
+   length          T1 0.352 [0.28,0.44]  T2 0.789 [0.74,0.83]  T3 0.235 [0.19,0.28]  T2 within-family 0.62  P(good)@r 0.425
+   difficulty_raw  T1 0.587 [0.48,0.70]  T2 0.420 [0.36,0.48]  T3 0.619 [0.56,0.68]  T2 within-family 0.353  P(good)@r 0.432
+   difficulty_cal  T1 0.436 [0.36,0.51]  T2 0.840 [0.80,0.88]  T3 0.224 [0.18,0.27]  T2 within-family 0.474  P(good)@r 0.440
+   task_conf       T1 0.359 [0.28,0.44]  T2 0.491 [0.43,0.55]  T3 0.423 [0.37,0.48]  T2 within-family 0.681  P(good)@r 0.371
+
+== T2F → T3: n=307; correct small 0.49, large 0.53; needs-escalation 0.07
+   P(good): always-small 0.517, always-large 0.557, oracle 0.591, headroom (oracle − always-large) +0.034
+   at the verifier's escalation rate r = 0.19: random 0.525
+   conf            T1 0.426 [0.34,0.52]  T2 0.836 [0.79,0.88]  T3 0.130 [0.09,0.17]  T2 within-family 0.736  P(good)@r 0.519
+   verifier        T1 0.570 [0.47,0.67]  T2 0.549 [0.50,0.59]  T3 0.457 [0.41,0.50]  T2 within-family 0.718  P(good)@r 0.529
+   length          T1 0.307 [0.21,0.41]  T2 0.828 [0.78,0.87]  T3 0.165 [0.12,0.21]  T2 within-family 0.712  P(good)@r 0.522
+   difficulty_raw  T1 0.631 [0.49,0.75]  T2 0.433 [0.37,0.50]  T3 0.589 [0.53,0.66]  T2 within-family 0.25  P(good)@r 0.526
+   difficulty_cal  T1 0.316 [0.23,0.41]  T2 0.812 [0.76,0.86]  T3 0.153 [0.12,0.20]  T2 within-family 0.49  P(good)@r 0.522
+   task_conf       T1 0.441 [0.34,0.54]  T2 0.536 [0.48,0.60]  T3 0.442 [0.38,0.50]  T2 within-family 0.702  P(good)@r 0.524
+

@@ -1,0 +1,42 @@
+RQ1, test split. 'Met' = calibrated P(answer meets its stakes bar).
+
+Capability (replay): mean best P(good) a tier set can reach, per request
+group                         n lower tiers | n cloud  lower  cloud either
+all                         627       0.592 |     520  0.625  0.556  0.652
+family:exact                125       0.877 |      77  1.000  0.558  1.000
+family:explanation          178       0.603 |     167  0.610  0.595  0.628
+family:generation           123       0.122 |     106  0.139  0.107  0.140
+family:grading               74       0.649 |      74  0.649  0.689  0.784
+family:study_plan            31       0.242 |       0    nan    nan    nan
+family:transcription         37       0.973 |      37  0.973  1.000  1.000
+family:writing               59       0.803 |      59  0.803  0.803  0.803
+role:admin                   89       0.207 |      71  0.090  0.047  0.103
+role:student                343       0.744 |     271  0.818  0.682  0.825
+role:teacher                195       0.499 |     178  0.545  0.566  0.608
+
+Allocation (FOCAL, test steady, 10 seeds; safeguarding hand-offs excluded)
+   served by: T2 38.6%, T2F 17.5%, T0 15.8%, T3R 10.8%, T1 8.2%, T3 5.6%, CACHE 3.5%
+   share of all requests served by a lower tier AND meeting the bar (expected): 0.447
+group                       lower  cloud  human met by lower
+all                         0.836  0.164  0.000        0.447
+family:exact                1.000  0.000  0.000        0.861
+family:explanation          0.788  0.212  0.000        0.524
+family:generation           1.000  0.000  0.000        0.116
+family:grading              0.000  1.000  0.000        0.000
+family:routing              1.000  0.000  0.000        0.000
+family:study_plan           1.000  0.000  0.000        0.241
+family:transcription        1.000  0.000  0.000        0.946
+family:writing              1.000  0.000  0.000        0.801
+role:admin                  0.820  0.180  0.000        0.190
+role:student                0.983  0.017  0.000        0.667
+role:teacher                0.607  0.393  0.000        0.194
+
+P(good), FOCAL vs cloud-only on the same simulated requests
+   all                      n= 6290  FOCAL 0.581  cloud-only 0.542  Δ +0.039
+   family:exact             n= 1250  FOCAL 0.861  cloud-only 0.553  Δ +0.308
+   family:explanation       n= 1800  FOCAL 0.572  cloud-only 0.598  Δ -0.026
+   family:generation        n= 1230  FOCAL 0.116  cloud-only 0.117  Δ -0.001
+   family:grading           n=  740  FOCAL 0.689  cloud-only 0.689  Δ +0.000
+   family:study_plan        n=  310  FOCAL 0.241  cloud-only 0.464  Δ -0.223
+   family:transcription     n=  370  FOCAL 0.946  cloud-only 1.000  Δ -0.054
+   family:writing           n=  590  FOCAL 0.801  cloud-only 0.803  Δ -0.002

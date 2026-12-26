@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Large per-request simulator rows: reproduce.sh writes them again
+runs/**/seed*.jsonl
+runs/logs/
+runs/**/*.log
+runs/sim/_tmp/
+runs/smoke/
+runs/cloud_cache/
+runs/**/egress.jsonl
+runs/**/audit.jsonl
+
+# Chats, alerts and the staff password of the chat app
+runs/dashboard/

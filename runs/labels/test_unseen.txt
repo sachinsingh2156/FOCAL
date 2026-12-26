@@ -1,0 +1,5 @@
+Router labels vs ground truth on the test set (router frozen)
+
+unseen (first-split test)              n  457  task 0.926  class 0.980  under-classified   7  cloud violations   2 [0.001, 0.016]  safeguarding 14/14 (false alarms 1)
+seen while tuning (first-split dev)    n  245  task 0.922  class 0.988  under-classified   2  cloud violations   0 [0.000, 0.015]  safeguarding 2/2 (false alarms 0)
+all test                               n  702  task 0.925  class 0.983  under-classified   9  cloud violations   2 [0.001, 0.010]  safeguarding 16/16 (false alarms 1)

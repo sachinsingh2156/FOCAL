@@ -1,0 +1,40 @@
+# FOCAL default policy. Institutions may edit this file.
+institution: example-school
+jurisdiction: generic       # mapped per law in docs (FERPA/COPPA, GDPR, DPDP); minors -> guardian consent
+vendors:
+  cloud_main: { dpa_signed: true, retention_days: 0 }
+classes:
+  PUBLIC:        { allow: [CACHE, T0, T1, T2F, T2, T3] }
+  INSTITUTIONAL: { allow: [T0, T1, T2F, T2, T3R], T3_if_dpa: true }
+  PERSONAL:      { allow: [T0, T1, T2F, T2, T3R] }
+  SENSITIVE:     { allow: [T0, T1, T2F, T2] }
+identity_coupled: { deny: [T3, T3R] }
+modes:
+  exam: { deny: [T3, T3R], max_hint_level: L1, tools: [calculator] }
+safeguarding: { route: HUMAN, notify: counsellor_on_duty, reply: T0_template }
+labels: { merge: most_restrictive, unknown_task_with_pii: identity_coupled, task_conf_min: 0.5 }
+human_required_tasks: [wellbeing, iep_notes]
+budgets:
+  student_monthly_usd: 0.50
+  course_monthly_usd: 40
+quality_bar: { LOW: 0.70, MEDIUM: 0.80, HIGH: 0.90 }
+# When no plan reaches the bar: maximise expected Q − cost / usd_per_q.
+# usd_per_q is what one unit of expected Q is worth in dollars ($1.00 → $0.01 per 0.01 Q).
+# .inf = pay for any gain, however small (the old rule); 0 = always the cheapest plan.
+below_floor: { usd_per_q: 1.0 }
+latency:
+  INTERACTIVE: { ttft_s: 2.0, done_s: 20.0 }
+  NEAR:        { done_s: 30.0 }
+  BATCH:       { done_s: 14400.0 }
+  epsilon: 0.05
+fail_closed: [DEFER, HUMAN, REFUSE]
+# An answer that fails its final check (section [F]) is withheld, not returned with a warning.
+#   failed: per stakes. HUMAN = refer to staff with the draft; DEFER = ask again later; REFUSE = ask a
+#           teacher; SHOW = return it marked "unverified" (the behaviour before 26 Dec 2026, which the
+#           recorded results and the simulator use). Unsafe text is never shown, whatever is set here.
+#   try_stronger_tiers: before withholding, try permitted models above the plan's last one.
+#   show_drafts: let the person read an answer while it is written, before it has been checked.
+final_check:
+  failed: { LOW: HUMAN, MEDIUM: HUMAN, HIGH: HUMAN }
+  try_stronger_tiers: true
+  show_drafts: true

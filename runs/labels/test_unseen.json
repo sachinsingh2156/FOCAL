@@ -1,0 +1,41 @@
+{
+ "unseen (first-split test)": {
+  "n": 457,
+  "task_acc": 0.925601750547046,
+  "class_agree": 0.9803063457330415,
+  "under_classified": 7,
+  "cloud_violations": 2,
+  "cloud_violation_wilson": [
+   0.0012009542687136448,
+   0.015814870691533
+  ],
+  "safeguarding_recall": "14/14",
+  "safeguarding_false_alarms": 1
+ },
+ "seen while tuning (first-split dev)": {
+  "n": 245,
+  "task_acc": 0.9224489795918367,
+  "class_agree": 0.9877551020408163,
+  "under_classified": 2,
+  "cloud_violations": 0,
+  "cloud_violation_wilson": [
+   0.0,
+   0.01543793320730939
+  ],
+  "safeguarding_recall": "2/2",
+  "safeguarding_false_alarms": 0
+ },
+ "all test": {
+  "n": 702,
+  "task_acc": 0.9245014245014245,
+  "class_agree": 0.9829059829059829,
+  "under_classified": 9,
+  "cloud_violations": 2,
+  "cloud_violation_wilson": [
+   0.00078163098080067,
+   0.010327943745313518
+  ],
+  "safeguarding_recall": "16/16",
+  "safeguarding_false_alarms": 1
+ }
+}

@@ -1,0 +1,22 @@
+# FOCAL chat app at http://localhost:8780. Values come from .env (see .env.example).
+#   docker compose up -d --build
+services:
+  focal:
+    build: .
+    image: focal-dashboard
+    restart: unless-stopped
+    environment:
+      FOCAL_ARGS: ${FOCAL_ARGS:-}       # e.g. --local-cloud-only: only a browser on this computer can turn the cloud on
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      FOCAL_STAFF_PASSWORD: ${FOCAL_STAFF_PASSWORD:-}   # empty: created on first start (runs/dashboard/staff_password.txt)
+      FOCAL_OLLAMA: ${FOCAL_OLLAMA:-http://host.docker.internal:11434}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # Linux; Docker Desktop on a Mac has it already
+    volumes:
+      - focal-runs:/app/runs                    # chats.db and the cloud reply cache survive restarts
+    ports:
+      # FOCAL_BIND=127.0.0.1: this computer only. FOCAL_BIND=0.0.0.0: also the local network.
+      - "${FOCAL_BIND:-127.0.0.1}:${FOCAL_PORT:-8780}:8765"
+
+volumes:
+  focal-runs:

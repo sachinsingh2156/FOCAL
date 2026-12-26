@@ -1,0 +1,61 @@
+{
+ "split": "test",
+ "scenario": "steady",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "safeguarding_requests_per_day": 17,
+ "policies": {
+  "focal": {
+   "n": 685,
+   "p_good": 0.5792324171137022,
+   "teacher_served": 0,
+   "q_served": 0.7657013807142109,
+   "cloud_usd": 1.545938399999999,
+   "local_usd": 0.4050610651681718,
+   "energy_kj": 560.0898512,
+   "teacher_min": 1010.0,
+   "sla_interactive": 0.7422018348623853,
+   "sla_near": 0.8566666666666667,
+   "sla_burst": null,
+   "edge_wait_p95": 12.338928500363034,
+   "done_p95_interactive": 27.707386729303025,
+   "done_p50_interactive": 1.5269899999998415,
+   "ttft_p95_interactive": 22.447813588222182,
+   "done_p50_near": 14.019369189626104,
+   "done_p95_near": 23892.011651850535,
+   "network_failures": 0,
+   "egress_blocked": 0,
+   "refused": 0,
+   "unserved": 0,
+   "deferred": 13.4,
+   "engine_violations": 0,
+   "safeguarding_answered_by_ai": 0,
+   "classifier_violations": 1.7,
+   "imputed": 1.7,
+   "final_share": {
+    "T2": 0.35912408759124087,
+    "cloud": 0.16642335766423358,
+    "T0": 0.15766423357664233,
+    "T1": 0.12992700729927006,
+    "T2F": 0.12700729927007298,
+    "CACHE": 0.059854014598540145
+   },
+   "exam_n": 7,
+   "exam_p_good": 0.15667629021072965,
+   "exam_cloud_calls": 0,
+   "exam_engine_violations": 0,
+   "exam_sla": 0.7142857142857143,
+   "classifier_violation_wilson_upper": 0.003971125005434531
+  }
+ }
+}

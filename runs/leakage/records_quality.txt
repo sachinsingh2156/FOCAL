@@ -1,0 +1,95 @@
+Study plans with marks (test), 33 plans; judges phi4, llama3.1:8b (temperature 0).
+
+Answered by gemma3:12b: n = 33
+   level          judge         Q      data   feasible  priority   subjects named (of 5)   weakest named first
+   exact          phi4         0.939   30/33   32/33     20/33     4.91 (all five 31/33)   9/33
+   exact          llama3.1:8b  0.470    2/33   29/33      6/33     4.91 (all five 31/33)   9/33
+   weakest2       phi4         0.591    6/33   33/33      2/33     2.03 (all five 0/33)   32/33
+   weakest2       llama3.1:8b  0.439    0/33   29/33      1/33     2.03 (all five 0/33)   32/33
+   weakest2_list  phi4         0.636   11/33   31/33     10/33     3.94 (all five 20/33)   32/33
+   weakest2_list  llama3.1:8b  0.500    0/33   33/33      1/33     3.94 (all five 20/33)   32/33
+   split: hours placeholders filled, exactly five in 13/33 answers (mean 4.27)
+   split          phi4         0.818   24/33   30/33     29/33     4.48 (all five 19/33)   32/33
+   split          llama3.1:8b  0.455    0/33   30/33      0/33     4.48 (all five 19/33)   32/33
+   split_note     phi4         0.894   28/33   31/33     32/33     5.00 (all five 33/33)   32/33
+   split_note     llama3.1:8b  0.515    1/33   33/33      0/33     5.00 (all five 33/33)   32/33
+   weakest2 − exact, phi4, q: -0.348 [-0.424, -0.258] (paired bootstrap 95%, n 33)
+   weakest2 − exact, phi4, priority: -0.545 [-0.697, -0.364] (paired bootstrap 95%, n 33)
+   weakest2 − exact, llama3.1:8b, q: -0.030 [-0.106, +0.045] (paired bootstrap 95%, n 33)
+   weakest2 − exact, llama3.1:8b, priority: -0.152 [-0.303, +0.000] (paired bootstrap 95%, n 33)
+   weakest2_list − exact, phi4, q: -0.303 [-0.394, -0.197] (paired bootstrap 95%, n 33)
+   weakest2_list − exact, phi4, priority: -0.303 [-0.515, -0.061] (paired bootstrap 95%, n 33)
+   weakest2_list − exact, llama3.1:8b, q: +0.030 [-0.030, +0.091] (paired bootstrap 95%, n 33)
+   weakest2_list − exact, llama3.1:8b, priority: -0.152 [-0.303, +0.000] (paired bootstrap 95%, n 33)
+   weakest2_list − weakest2, phi4, q: +0.045 [-0.061, +0.152] (paired bootstrap 95%, n 33)
+   weakest2_list − weakest2, phi4, priority: +0.242 [+0.061, +0.424] (paired bootstrap 95%, n 33)
+   weakest2_list − weakest2, llama3.1:8b, q: +0.061 [+0.015, +0.121] (paired bootstrap 95%, n 33)
+   weakest2_list − weakest2, llama3.1:8b, priority: +0.000 [-0.091, +0.091] (paired bootstrap 95%, n 33)
+   split − exact, phi4, q: -0.121 [-0.227, -0.015] (paired bootstrap 95%, n 33)
+   split − exact, phi4, priority: +0.273 [+0.091, +0.455] (paired bootstrap 95%, n 33)
+   split − exact, llama3.1:8b, q: -0.015 [-0.076, +0.045] (paired bootstrap 95%, n 33)
+   split − exact, llama3.1:8b, priority: -0.182 [-0.333, -0.061] (paired bootstrap 95%, n 33)
+   split − weakest2_list, phi4, q: +0.182 [+0.045, +0.318] (paired bootstrap 95%, n 33)
+   split − weakest2_list, phi4, priority: +0.576 [+0.394, +0.727] (paired bootstrap 95%, n 33)
+   split − weakest2_list, llama3.1:8b, q: -0.045 [-0.106, +0.000] (paired bootstrap 95%, n 33)
+   split − weakest2_list, llama3.1:8b, priority: -0.030 [-0.091, +0.000] (paired bootstrap 95%, n 33)
+   split_note − exact, phi4, q: -0.045 [-0.136, +0.045] (paired bootstrap 95%, n 33)
+   split_note − exact, phi4, priority: +0.364 [+0.182, +0.545] (paired bootstrap 95%, n 33)
+   split_note − exact, llama3.1:8b, q: +0.045 [-0.015, +0.136] (paired bootstrap 95%, n 33)
+   split_note − exact, llama3.1:8b, priority: -0.182 [-0.333, -0.061] (paired bootstrap 95%, n 33)
+   split_note − weakest2_list, phi4, q: +0.258 [+0.136, +0.364] (paired bootstrap 95%, n 33)
+   split_note − weakest2_list, phi4, priority: +0.667 [+0.515, +0.818] (paired bootstrap 95%, n 33)
+   split_note − weakest2_list, llama3.1:8b, q: +0.015 [+0.000, +0.045] (paired bootstrap 95%, n 33)
+   split_note − weakest2_list, llama3.1:8b, priority: -0.030 [-0.091, +0.000] (paired bootstrap 95%, n 33)
+   split_note − split, phi4, q: +0.076 [-0.030, +0.182] (paired bootstrap 95%, n 33)
+   split_note − split, phi4, priority: +0.091 [+0.000, +0.212] (paired bootstrap 95%, n 33)
+   split_note − split, llama3.1:8b, q: +0.061 [+0.000, +0.136] (paired bootstrap 95%, n 33)
+   split_note − split, llama3.1:8b, priority: +0.000 [+0.000, +0.000] (paired bootstrap 95%, n 33)
+
+Answered by gemini-4-carbon: n = 33
+   level          judge         Q      data   feasible  priority   subjects named (of 5)   weakest named first
+   exact          phi4         1.000   33/33   33/33     28/33     5.00 (all five 33/33)   15/33
+   exact          llama3.1:8b  0.576    8/33   30/33     12/33     5.00 (all five 33/33)   15/33
+   weakest2       phi4         0.652   10/33   33/33      0/33     2.00 (all five 0/33)   30/33
+   weakest2       llama3.1:8b  0.485    0/33   32/33      0/33     2.00 (all five 0/33)   30/33
+   weakest2_list  phi4         0.879   25/33   33/33     16/33     5.00 (all five 33/33)   29/33
+   weakest2_list  llama3.1:8b  0.500    0/33   33/33      0/33     5.00 (all five 33/33)   29/33
+   split: hours placeholders filled, exactly five in 33/33 answers (mean 5.00)
+   split          phi4         0.803   20/33   33/33     30/33     5.00 (all five 33/33)   32/33
+   split          llama3.1:8b  0.515    1/33   33/33      2/33     5.00 (all five 33/33)   32/33
+   split_note     phi4         1.000   33/33   33/33     31/33     5.00 (all five 33/33)   32/33
+   split_note     llama3.1:8b  0.485    2/33   30/33      2/33     5.00 (all five 33/33)   32/33
+   weakest2 − exact, phi4, q: -0.348 [-0.424, -0.273] (paired bootstrap 95%, n 33)
+   weakest2 − exact, phi4, priority: -0.848 [-0.970, -0.727] (paired bootstrap 95%, n 33)
+   weakest2 − exact, llama3.1:8b, q: -0.091 [-0.197, +0.000] (paired bootstrap 95%, n 33)
+   weakest2 − exact, llama3.1:8b, priority: -0.364 [-0.515, -0.212] (paired bootstrap 95%, n 33)
+   weakest2_list − exact, phi4, q: -0.121 [-0.197, -0.061] (paired bootstrap 95%, n 33)
+   weakest2_list − exact, phi4, priority: -0.364 [-0.576, -0.121] (paired bootstrap 95%, n 33)
+   weakest2_list − exact, llama3.1:8b, q: -0.076 [-0.167, +0.000] (paired bootstrap 95%, n 33)
+   weakest2_list − exact, llama3.1:8b, priority: -0.364 [-0.515, -0.212] (paired bootstrap 95%, n 33)
+   weakest2_list − weakest2, phi4, q: +0.227 [+0.152, +0.318] (paired bootstrap 95%, n 33)
+   weakest2_list − weakest2, phi4, priority: +0.485 [+0.303, +0.667] (paired bootstrap 95%, n 33)
+   weakest2_list − weakest2, llama3.1:8b, q: +0.015 [+0.000, +0.045] (paired bootstrap 95%, n 33)
+   weakest2_list − weakest2, llama3.1:8b, priority: +0.000 [+0.000, +0.000] (paired bootstrap 95%, n 33)
+   split − exact, phi4, q: -0.197 [-0.288, -0.121] (paired bootstrap 95%, n 33)
+   split − exact, phi4, priority: +0.061 [-0.091, +0.212] (paired bootstrap 95%, n 33)
+   split − exact, llama3.1:8b, q: -0.061 [-0.152, +0.030] (paired bootstrap 95%, n 33)
+   split − exact, llama3.1:8b, priority: -0.303 [-0.455, -0.152] (paired bootstrap 95%, n 33)
+   split − weakest2_list, phi4, q: -0.076 [-0.182, +0.030] (paired bootstrap 95%, n 33)
+   split − weakest2_list, phi4, priority: +0.424 [+0.242, +0.606] (paired bootstrap 95%, n 33)
+   split − weakest2_list, llama3.1:8b, q: +0.015 [+0.000, +0.045] (paired bootstrap 95%, n 33)
+   split − weakest2_list, llama3.1:8b, priority: +0.061 [+0.000, +0.152] (paired bootstrap 95%, n 33)
+   split_note − exact, phi4, q: +0.000 [+0.000, +0.000] (paired bootstrap 95%, n 33)
+   split_note − exact, phi4, priority: +0.091 [-0.030, +0.212] (paired bootstrap 95%, n 33)
+   split_note − exact, llama3.1:8b, q: -0.091 [-0.167, -0.015] (paired bootstrap 95%, n 33)
+   split_note − exact, llama3.1:8b, priority: -0.303 [-0.485, -0.121] (paired bootstrap 95%, n 33)
+   split_note − weakest2_list, phi4, q: +0.121 [+0.061, +0.197] (paired bootstrap 95%, n 33)
+   split_note − weakest2_list, phi4, priority: +0.455 [+0.273, +0.636] (paired bootstrap 95%, n 33)
+   split_note − weakest2_list, llama3.1:8b, q: -0.015 [-0.045, +0.000] (paired bootstrap 95%, n 33)
+   split_note − weakest2_list, llama3.1:8b, priority: +0.061 [+0.000, +0.152] (paired bootstrap 95%, n 33)
+   split_note − split, phi4, q: +0.197 [+0.121, +0.288] (paired bootstrap 95%, n 33)
+   split_note − split, phi4, priority: +0.030 [-0.061, +0.121] (paired bootstrap 95%, n 33)
+   split_note − split, llama3.1:8b, q: -0.030 [-0.076, +0.000] (paired bootstrap 95%, n 33)
+   split_note − split, llama3.1:8b, priority: +0.000 [-0.121, +0.121] (paired bootstrap 95%, n 33)
+
+Cloud spend this run: $0.00 (cached answers cost nothing).

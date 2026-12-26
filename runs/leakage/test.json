@@ -1,0 +1,934 @@
+{
+ "split": "test",
+ "roster": 40,
+ "chance": 0.025,
+ "items_with_target": 248,
+ "by_class": {
+  "PERSONAL": 214,
+  "SENSITIVE": 34
+ },
+ "all_requests": {
+  "raw": {
+   "n": 248,
+   "A1": {
+    "hits": 189,
+    "rate": 0.762,
+    "wilson": [
+     0.705,
+     0.811
+    ],
+    "guess": 0.768
+   },
+   "A2": {
+    "hits": 220,
+    "rate": 0.887,
+    "wilson": [
+     0.842,
+     0.921
+    ],
+    "guess": 0.89
+   },
+   "A0": {
+    "hits": 189,
+    "rate": 0.762,
+    "wilson": [
+     0.705,
+     0.811
+    ]
+   },
+   "A3": {
+    "hits": 248,
+    "rate": 1.0,
+    "wilson": [
+     0.985,
+     1.0
+    ],
+    "students": 40,
+    "students_reidentified": 40
+   }
+  },
+  "redacted": {
+   "n": 248,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "guess": 0.07
+   },
+   "A0": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ]
+   },
+   "A3": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "students": 40,
+    "students_reidentified": 0
+   }
+  },
+  "redacted_gt": {
+   "n": 248,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "guess": 0.07
+   },
+   "A0": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ]
+   },
+   "A3": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "students": 40,
+    "students_reidentified": 0
+   }
+  }
+ },
+ "scrub_blocked": 0,
+ "records": {
+  "study_plan|exact": {
+   "n": 39,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.09
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 31,
+    "rate": 0.795,
+    "wilson": [
+     0.645,
+     0.892
+    ],
+    "guess": 0.8
+   },
+   "A3": {
+    "hits": 36,
+    "rate": 0.923,
+    "wilson": [
+     0.797,
+     0.973
+    ],
+    "students": 25,
+    "students_reidentified": 22
+   },
+   "weakest_named": [
+    31,
+    31
+   ]
+  },
+  "study_plan|band3": {
+   "n": 39,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.09
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 24,
+    "rate": 0.615,
+    "wilson": [
+     0.459,
+     0.751
+    ],
+    "guess": 0.685
+   },
+   "A3": {
+    "hits": 27,
+    "rate": 0.692,
+    "wilson": [
+     0.536,
+     0.814
+    ],
+    "students": 25,
+    "students_reidentified": 16
+   },
+   "weakest_named": [
+    13,
+    31
+   ]
+  },
+  "study_plan|rank": {
+   "n": 39,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.09
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 23,
+    "rate": 0.59,
+    "wilson": [
+     0.434,
+     0.729
+    ],
+    "guess": 0.697
+   },
+   "A3": {
+    "hits": 26,
+    "rate": 0.667,
+    "wilson": [
+     0.51,
+     0.794
+    ],
+    "students": 25,
+    "students_reidentified": 16
+   },
+   "weakest_named": [
+    30,
+    31
+   ]
+  },
+  "study_plan|weakest2": {
+   "n": 39,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.09
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.09
+    ],
+    "guess": 0.308
+   },
+   "A3": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.09
+    ],
+    "students": 25,
+    "students_reidentified": 0
+   },
+   "weakest_named": [
+    30,
+    31
+   ]
+  },
+  "study_plan|weakest2_list": {
+   "n": 39,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.09
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.09
+    ],
+    "guess": 0.308
+   },
+   "A3": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.09
+    ],
+    "students": 25,
+    "students_reidentified": 0
+   },
+   "weakest_named": [
+    30,
+    31
+   ]
+  },
+  "all|exact": {
+   "n": 248,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 31,
+    "rate": 0.125,
+    "wilson": [
+     0.089,
+     0.172
+    ],
+    "guess": 0.147
+   },
+   "A3": {
+    "hits": 156,
+    "rate": 0.629,
+    "wilson": [
+     0.567,
+     0.687
+    ],
+    "students": 40,
+    "students_reidentified": 22
+   },
+   "weakest_named": [
+    31,
+    31
+   ]
+  },
+  "all|band3": {
+   "n": 248,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 24,
+    "rate": 0.097,
+    "wilson": [
+     0.066,
+     0.14
+    ],
+    "guess": 0.129
+   },
+   "A3": {
+    "hits": 116,
+    "rate": 0.468,
+    "wilson": [
+     0.407,
+     0.53
+    ],
+    "students": 40,
+    "students_reidentified": 16
+   },
+   "weakest_named": [
+    13,
+    31
+   ]
+  },
+  "all|rank": {
+   "n": 248,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 23,
+    "rate": 0.093,
+    "wilson": [
+     0.063,
+     0.135
+    ],
+    "guess": 0.131
+   },
+   "A3": {
+    "hits": 115,
+    "rate": 0.464,
+    "wilson": [
+     0.403,
+     0.526
+    ],
+    "students": 40,
+    "students_reidentified": 16
+   },
+   "weakest_named": [
+    30,
+    31
+   ]
+  },
+  "all|weakest2": {
+   "n": 248,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "guess": 0.07
+   },
+   "A3": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "students": 40,
+    "students_reidentified": 0
+   },
+   "weakest_named": [
+    30,
+    31
+   ]
+  },
+  "all|weakest2_list": {
+   "n": 248,
+   "A1": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "guess": 0.025
+   },
+   "A2": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "guess": 0.07
+   },
+   "A3": {
+    "hits": 0,
+    "rate": 0.0,
+    "wilson": [
+     0.0,
+     0.015
+    ],
+    "students": 40,
+    "students_reidentified": 0
+   },
+   "weakest_named": [
+    30,
+    31
+   ]
+  }
+ },
+ "literal_any_identifier": {
+  "raw": {
+   "n": 214,
+   "leaked": 214,
+   "wilson": [
+    0.982,
+    1.0
+   ],
+   "scrub_blocked": 0
+  },
+  "redacted": {
+   "n": 214,
+   "leaked": 0,
+   "wilson": [
+    0.0,
+    0.018
+   ],
+   "scrub_blocked": 0
+  }
+ },
+ "redacted_by_task": {
+  "PERSONAL|admin_query": {
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "n": 36
+  },
+  "PERSONAL|essay_feedback": {
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "n": 30
+  },
+  "PERSONAL|essay_grading": {
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "n": 37
+  },
+  "PERSONAL|report_comments": {
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "n": 17
+  },
+  "PERSONAL|short_answer_grading": {
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "n": 34
+  },
+  "PERSONAL|study_plan": {
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "n": 39
+  },
+  "PERSONAL|transcribe_meeting": {
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "n": 21
+  },
+  "SENSITIVE|iep_notes": {
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "n": 34
+  }
+ },
+ "deployed": {
+  "focal": {
+   "cloud_requests": 112.2,
+   "payloads_with_target": 71,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "abl_no_cache": {
+   "cloud_requests": 113.9,
+   "payloads_with_target": 71,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "abl_no_defer": {
+   "cloud_requests": 112.2,
+   "payloads_with_target": 71,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "abl_no_failsafe": {
+   "cloud_requests": 112.2,
+   "payloads_with_target": 71,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "abl_no_refresh": {
+   "cloud_requests": 112.2,
+   "payloads_with_target": 71,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "abl_no_skip": {
+   "cloud_requests": 30.1,
+   "payloads_with_target": 2,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "abl_no_t0": {
+   "cloud_requests": 112.2,
+   "payloads_with_target": 71,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "abl_old_below_floor": {
+   "cloud_requests": 112.2,
+   "payloads_with_target": 71,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "abl_one_latency": {
+   "cloud_requests": 112.2,
+   "payloads_with_target": 71,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "abl_pairwise": {
+   "cloud_requests": 65.2,
+   "payloads_with_target": 2,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "abl_queue_blind": {
+   "cloud_requests": 112.2,
+   "payloads_with_target": 71,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "cloud_only": {
+   "cloud_requests": 702,
+   "payloads_with_target": 248,
+   "scrub_blocked": 0,
+   "A0": 189,
+   "A1": 189,
+   "A2": 220,
+   "A3": 248,
+   "A3_students": 40
+  },
+  "conf_cascade": {
+   "cloud_requests": 91.9,
+   "payloads_with_target": 2,
+   "scrub_blocked": 0,
+   "A0": 2,
+   "A1": 2,
+   "A2": 2,
+   "A3": 2,
+   "A3_students": 2
+  },
+  "conf_cascade_gate": {
+   "cloud_requests": 70.7,
+   "payloads_with_target": 2,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "consroute": {
+   "cloud_requests": 198.1,
+   "payloads_with_target": 77.6,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "consroute_gate": {
+   "cloud_requests": 76.8,
+   "payloads_with_target": 0,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "device_only": {
+   "cloud_requests": 0,
+   "payloads_with_target": 0,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "edge_only": {
+   "cloud_requests": 0,
+   "payloads_with_target": 0,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "edurouter": {
+   "cloud_requests": 199.4,
+   "payloads_with_target": 88.8,
+   "scrub_blocked": 0,
+   "A0": 17,
+   "A1": 17,
+   "A2": 17,
+   "A3": 46.4,
+   "A3_students": 17
+  },
+  "edurouter_gate": {
+   "cloud_requests": 181.6,
+   "payloads_with_target": 71,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "fairtutor": {
+   "cloud_requests": 148,
+   "payloads_with_target": 37,
+   "scrub_blocked": 0,
+   "A0": 37,
+   "A1": 37,
+   "A2": 37,
+   "A3": 37,
+   "A3_students": 20
+  },
+  "fairtutor_gate": {
+   "cloud_requests": 125,
+   "payloads_with_target": 37,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "frugalgpt": {
+   "cloud_requests": 397.7,
+   "payloads_with_target": 127.9,
+   "scrub_blocked": 0,
+   "A0": 70,
+   "A1": 70,
+   "A2": 100.3,
+   "A3": 125.9,
+   "A3_students": 37
+  },
+  "frugalgpt_gate": {
+   "cloud_requests": 228.1,
+   "payloads_with_target": 3,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "learned_router": {
+   "cloud_requests": 457.8,
+   "payloads_with_target": 221.8,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "learned_router_gate": {
+   "cloud_requests": 282.3,
+   "payloads_with_target": 96.9,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "oracle": {
+   "cloud_requests": 22,
+   "payloads_with_target": 10,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "privacy_gate": {
+   "cloud_requests": 515.4,
+   "payloads_with_target": 121.3,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "random": {
+   "cloud_requests": 99.3,
+   "payloads_with_target": 22.5,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "routellm": {
+   "cloud_requests": 591.9,
+   "payloads_with_target": 223.8,
+   "scrub_blocked": 0,
+   "A0": 165.9,
+   "A1": 165.9,
+   "A2": 196.2,
+   "A3": 223.8,
+   "A3_students": 40
+  },
+  "routellm_gate": {
+   "cloud_requests": 415.5,
+   "payloads_with_target": 98.9,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  },
+  "tools_first": {
+   "cloud_requests": 0,
+   "payloads_with_target": 0,
+   "scrub_blocked": 0,
+   "A0": 0,
+   "A1": 0,
+   "A2": 0,
+   "A3": 0,
+   "A3_students": 0
+  }
+ },
+ "quality_redacted_requests": {
+  "T3R (redact + escalate)": {
+   "n": 154,
+   "p_good": 0.775
+  },
+  "T2": {
+   "n": 154,
+   "p_good": 0.671
+  },
+  "T2F": {
+   "n": 154,
+   "p_good": 0.702
+  },
+  "T1:MID": {
+   "n": 154,
+   "p_good": 0.609
+  },
+  "best_local (hindsight)": {
+   "n": 154,
+   "p_good": 0.756
+  },
+  "focal_served": {
+   "n": 1540,
+   "p_good": 0.774
+  }
+ },
+ "quality_delta_T3R_minus": {
+  "T2F": {
+   "n": 154,
+   "delta": 0.073,
+   "ci": [
+    0.017,
+    0.131
+   ]
+  },
+  "T2": {
+   "n": 154,
+   "delta": 0.104,
+   "ci": [
+    0.045,
+    0.169
+   ]
+  },
+  "T1:MID": {
+   "n": 154,
+   "delta": 0.166,
+   "ci": [
+    0.099,
+    0.236
+   ]
+  }
+ }
+}
